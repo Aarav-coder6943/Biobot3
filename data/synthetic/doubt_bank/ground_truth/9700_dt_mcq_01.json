@@ -1,0 +1,503 @@
+{
+  "paper_id": "9700_dt_mcq_01",
+  "synthetic": true,
+  "subject": "biology",
+  "syllabus": "9700",
+  "paper_type": "mcq",
+  "set": 1,
+  "sections": [
+    "1",
+    "2",
+    "6.1",
+    "8.1",
+    "8.2",
+    "8.3",
+    "8.4",
+    "8.5",
+    "10.1",
+    "11.1",
+    "11.2",
+    "11.3"
+  ],
+  "question_paper": {
+    "file": "9700_dt_mcq_01_qp.pdf",
+    "page_count": 6,
+    "total_marks": 25,
+    "questions": [
+      {
+        "number": 1,
+        "stem": "Which protein forms microtubules?",
+        "topic": "Cell structure: microtubules and centrioles",
+        "section": "1",
+        "gap": "microtubules are made of tubulin",
+        "options": {
+          "A": "tubulin",
+          "B": "actin",
+          "C": "keratin",
+          "D": "collagen"
+        },
+        "key": "A",
+        "marks": 1,
+        "figure": null,
+        "start_page": 2
+      },
+      {
+        "number": 2,
+        "stem": "Which groups are attached to the central carbon atom of an amino acid?",
+        "topic": "Biological molecules: amino acids, peptide bond, protein structure",
+        "section": "2",
+        "gap": "four groups on the central carbon",
+        "options": {
+          "A": "an amine group, a carboxyl group, a hydrogen atom and an R group",
+          "B": "an amine group, a carboxyl group and a phosphate group",
+          "C": "an amine group, a hydroxyl group, a hydrogen atom and an R group",
+          "D": "a carboxyl group, a hydrogen atom and a phosphate group"
+        },
+        "key": "A",
+        "marks": 1,
+        "figure": null,
+        "start_page": 2
+      },
+      {
+        "number": 3,
+        "stem": "How many polypeptide chains are there in one molecule of haemoglobin?",
+        "topic": "Biological molecules: amino acids, peptide bond, protein structure",
+        "section": "2",
+        "gap": "haemoglobin has four polypeptide chains",
+        "options": {
+          "A": "1",
+          "B": "2",
+          "C": "4",
+          "D": "6"
+        },
+        "key": "C",
+        "marks": 1,
+        "figure": null,
+        "start_page": 2
+      },
+      {
+        "number": 4,
+        "stem": "Which statement describes semi-conservative replication of DNA?",
+        "topic": "DNA replication",
+        "section": "6.1",
+        "gap": "semi-conservative replication",
+        "options": {
+          "A": "each new molecule contains one original strand and one new strand",
+          "B": "both new molecules contain only newly made strands",
+          "C": "one new molecule contains both original strands",
+          "D": "the parent molecule breaks into fragments that rejoin"
+        },
+        "key": "A",
+        "marks": 1,
+        "figure": null,
+        "start_page": 2
+      },
+      {
+        "number": 5,
+        "stem": "What is the role of DNA polymerase in replication?",
+        "topic": "DNA replication",
+        "section": "6.1",
+        "gap": "DNA polymerase forms phosphodiester bonds",
+        "options": {
+          "A": "breaking hydrogen bonds between bases",
+          "B": "joining amino acids by peptide bonds",
+          "C": "unwinding the double helix",
+          "D": "joining nucleotides by forming phosphodiester bonds"
+        },
+        "key": "D",
+        "marks": 1,
+        "figure": null,
+        "start_page": 2
+      },
+      {
+        "number": 6,
+        "stem": "Which pair of bases is joined by three hydrogen bonds?",
+        "topic": "DNA replication",
+        "section": "6.1",
+        "gap": "C–G pairs have three hydrogen bonds",
+        "options": {
+          "A": "cytosine and guanine",
+          "B": "adenine and thymine",
+          "C": "adenine and guanine",
+          "D": "thymine and cytosine"
+        },
+        "key": "A",
+        "marks": 1,
+        "figure": null,
+        "start_page": 2
+      },
+      {
+        "number": 7,
+        "stem": "Fig. 7.1 shows oxygen dissociation curves. Curve B is for haemoglobin at normal carbon dioxide concentration. What is the percentage saturation of curve B at a partial pressure of 5.0 kPa?",
+        "topic": "Haemoglobin and oxygen transport",
+        "section": "8.1",
+        "gap": "reading the dissociation curve",
+        "options": {
+          "A": "50%",
+          "B": "60%",
+          "C": "72%",
+          "D": "90%"
+        },
+        "key": "C",
+        "marks": 1,
+        "figure": {
+          "label": "Fig. 7.1",
+          "kind": "vector",
+          "page": 3
+        },
+        "start_page": 3
+      },
+      {
+        "number": 8,
+        "stem": "Why is the oxygen dissociation curve of haemoglobin S-shaped?",
+        "topic": "Haemoglobin and oxygen transport",
+        "section": "8.1",
+        "gap": "cooperative binding gives the S-shape",
+        "options": {
+          "A": "each haemoglobin molecule can bind only one oxygen molecule",
+          "B": "haem groups repel oxygen",
+          "C": "oxygen binds only to the globin chains",
+          "D": "binding of the first oxygen molecule makes it easier for the next to bind"
+        },
+        "key": "D",
+        "marks": 1,
+        "figure": null,
+        "start_page": 3
+      },
+      {
+        "number": 9,
+        "stem": "In what form is most carbon dioxide transported in the blood?",
+        "topic": "Carbon dioxide transport and the chloride shift",
+        "section": "8.2",
+        "gap": "most CO₂ is carried as hydrogencarbonate",
+        "options": {
+          "A": "dissolved in the plasma",
+          "B": "as hydrogencarbonate ions in the plasma",
+          "C": "as carbaminohaemoglobin",
+          "D": "as carbonic acid in red blood cells"
+        },
+        "key": "B",
+        "marks": 1,
+        "figure": null,
+        "start_page": 3
+      },
+      {
+        "number": 10,
+        "stem": "What happens to the hydrogen ions formed inside a red blood cell from carbonic acid?",
+        "topic": "Carbon dioxide transport and the chloride shift",
+        "section": "8.2",
+        "gap": "H⁺ is buffered by haemoglobin (pH does not rise)",
+        "options": {
+          "A": "they raise the pH of the cell",
+          "B": "they diffuse out as carbonic acid",
+          "C": "they are used to make ATP",
+          "D": "they combine with haemoglobin forming haemoglobinic acid, which buffers the pH"
+        },
+        "key": "D",
+        "marks": 1,
+        "figure": null,
+        "start_page": 4
+      },
+      {
+        "number": 11,
+        "stem": "Why is the wall of the left ventricle thicker than that of the right ventricle?",
+        "topic": "Structure of the heart and blood vessels",
+        "section": "8.3",
+        "gap": "left ventricle is thicker for higher pressure",
+        "options": {
+          "A": "to hold more blood",
+          "B": "to generate a higher pressure to pump blood around the whole body",
+          "C": "to pump blood to the lungs",
+          "D": "because it contains more valves"
+        },
+        "key": "B",
+        "marks": 1,
+        "figure": null,
+        "start_page": 4
+      },
+      {
+        "number": 12,
+        "stem": "What prevents the atrioventricular valves from turning inside out when the ventricles contract?",
+        "topic": "Structure of the heart and blood vessels",
+        "section": "8.3",
+        "gap": "tendinous cords stop the valves inverting",
+        "options": {
+          "A": "the septum",
+          "B": "the semilunar valves",
+          "C": "the coronary arteries",
+          "D": "tendinous cords attached to papillary muscles"
+        },
+        "key": "D",
+        "marks": 1,
+        "figure": null,
+        "start_page": 4
+      },
+      {
+        "number": 13,
+        "stem": "What causes the first heart sound?",
+        "topic": "The cardiac cycle",
+        "section": "8.4",
+        "gap": "first heart sound",
+        "options": {
+          "A": "closure of the semilunar valves",
+          "B": "closure of the atrioventricular valves",
+          "C": "opening of the atrioventricular valves",
+          "D": "atrial systole"
+        },
+        "key": "B",
+        "marks": 1,
+        "figure": null,
+        "start_page": 4
+      },
+      {
+        "number": 14,
+        "stem": "What is the pressure relationship during atrial systole?",
+        "topic": "The cardiac cycle",
+        "section": "8.4",
+        "gap": "atrial systole pushes blood through open AV valves",
+        "options": {
+          "A": "atrial pressure is lower than ventricular pressure so the atrioventricular valves are closed",
+          "B": "atrial and ventricular pressures are equal",
+          "C": "atrial pressure is lower than aortic pressure so the semilunar valves open",
+          "D": "atrial pressure is higher than ventricular pressure so the atrioventricular valves are open"
+        },
+        "key": "D",
+        "marks": 1,
+        "figure": null,
+        "start_page": 4
+      },
+      {
+        "number": 15,
+        "stem": "Why is there a delay in the wave of excitation at the atrioventricular node?",
+        "topic": "Control of the heartbeat",
+        "section": "8.5",
+        "gap": "AVN delay",
+        "options": {
+          "A": "to allow the ventricles to contract before the atria",
+          "B": "to allow the atria to finish contracting and empty before the ventricles contract",
+          "C": "to allow the SAN to recover",
+          "D": "to prevent the atria being stimulated"
+        },
+        "key": "B",
+        "marks": 1,
+        "figure": null,
+        "start_page": 4
+      },
+      {
+        "number": 16,
+        "stem": "Which organism is the vector of malaria?",
+        "topic": "Infectious diseases: malaria and cholera",
+        "section": "10.1",
+        "gap": "malaria vector",
+        "options": {
+          "A": "male Aedes mosquito",
+          "B": "tsetse fly",
+          "C": "housefly",
+          "D": "female Anopheles mosquito"
+        },
+        "key": "D",
+        "marks": 1,
+        "figure": null,
+        "start_page": 5
+      },
+      {
+        "number": 17,
+        "stem": "What is the main route of transmission of cholera?",
+        "topic": "Infectious diseases: malaria and cholera",
+        "section": "10.1",
+        "gap": "cholera transmission is faecal–oral",
+        "options": {
+          "A": "airborne droplets",
+          "B": "contaminated water or food",
+          "C": "the bite of an insect vector",
+          "D": "direct contact with blood"
+        },
+        "key": "B",
+        "marks": 1,
+        "figure": null,
+        "start_page": 5
+      },
+      {
+        "number": 18,
+        "stem": "Why does oral rehydration solution contain glucose and salts?",
+        "topic": "Infectious diseases: malaria and cholera",
+        "section": "10.1",
+        "gap": "ORS works by co-transport",
+        "options": {
+          "A": "glucose kills Vibrio cholerae",
+          "B": "to raise the pH of the gut",
+          "C": "to kill bacteria",
+          "D": "glucose and sodium ions are absorbed together by co-transport and water follows by osmosis"
+        },
+        "key": "D",
+        "marks": 1,
+        "figure": null,
+        "start_page": 5
+      },
+      {
+        "number": 19,
+        "stem": "What is chemotaxis?",
+        "topic": "Phagocytes and the non-specific response",
+        "section": "11.1",
+        "gap": "chemotaxis",
+        "options": {
+          "A": "the engulfing of pathogens",
+          "B": "movement of a cell in response to a chemical",
+          "C": "production of antibodies",
+          "D": "division by mitosis"
+        },
+        "key": "B",
+        "marks": 1,
+        "figure": null,
+        "start_page": 5
+      },
+      {
+        "number": 20,
+        "stem": "Which statement about neutrophils is correct?",
+        "topic": "Phagocytes and the non-specific response",
+        "section": "11.1",
+        "gap": "neutrophils are short-lived",
+        "options": {
+          "A": "they produce antibodies",
+          "B": "they present antigens to T cells for years",
+          "C": "they mature in the thymus",
+          "D": "they are short-lived phagocytes made in the bone marrow"
+        },
+        "key": "D",
+        "marks": 1,
+        "figure": null,
+        "start_page": 5
+      },
+      {
+        "number": 21,
+        "stem": "Into which cells does an activated B cell differentiate?",
+        "topic": "Lymphocytes and antibodies",
+        "section": "11.2",
+        "gap": "B cells become plasma cells and memory cells",
+        "options": {
+          "A": "T helper cells and T killer cells",
+          "B": "plasma cells and memory cells",
+          "C": "neutrophils",
+          "D": "macrophages"
+        },
+        "key": "B",
+        "marks": 1,
+        "figure": null,
+        "start_page": 5
+      },
+      {
+        "number": 22,
+        "stem": "What is the function of cytotoxic T cells?",
+        "topic": "Lymphocytes and antibodies",
+        "section": "11.2",
+        "gap": "cytotoxic T cells kill infected cells",
+        "options": {
+          "A": "secreting antibodies",
+          "B": "engulfing pathogens",
+          "C": "killing body cells that are infected with a pathogen",
+          "D": "producing memory B cells directly"
+        },
+        "key": "C",
+        "marks": 1,
+        "figure": null,
+        "start_page": 6
+      },
+      {
+        "number": 23,
+        "stem": "Why is the secondary immune response faster and greater than the primary response?",
+        "topic": "Lymphocytes and antibodies",
+        "section": "11.2",
+        "gap": "secondary response relies on memory cells",
+        "options": {
+          "A": "memory cells are present",
+          "B": "more neutrophils are present",
+          "C": "antibodies last longer",
+          "D": "lysozyme is more active"
+        },
+        "key": "A",
+        "marks": 1,
+        "figure": null,
+        "start_page": 6
+      },
+      {
+        "number": 24,
+        "stem": "Which is an example of artificial active immunity?",
+        "topic": "Types of immunity, vaccination and herd immunity",
+        "section": "11.3",
+        "gap": "artificial active immunity",
+        "options": {
+          "A": "antibodies crossing the placenta",
+          "B": "recovering from chickenpox",
+          "C": "receiving a vaccine",
+          "D": "injection of antivenom"
+        },
+        "key": "C",
+        "marks": 1,
+        "figure": null,
+        "start_page": 6
+      },
+      {
+        "number": 25,
+        "stem": "What is herd immunity?",
+        "topic": "Types of immunity, vaccination and herd immunity",
+        "section": "11.3",
+        "gap": "herd immunity",
+        "options": {
+          "A": "enough of a population is immune that transmission is reduced and non-immune individuals are protected",
+          "B": "every individual in a population is vaccinated",
+          "C": "vaccination protects only the vaccinated",
+          "D": "immunity passed from mother to baby"
+        },
+        "key": "A",
+        "marks": 1,
+        "figure": null,
+        "start_page": 6
+      }
+    ]
+  },
+  "mark_scheme": {
+    "file": "9700_dt_mcq_01_ms.pdf",
+    "page_count": 1,
+    "format": "mcq_key_grid",
+    "columns": [
+      "Question",
+      "Key",
+      "Question",
+      "Key"
+    ],
+    "total_marks": 25,
+    "keys": {
+      "1": "A",
+      "14": "D",
+      "2": "A",
+      "15": "B",
+      "3": "C",
+      "16": "D",
+      "4": "A",
+      "17": "B",
+      "5": "D",
+      "18": "D",
+      "6": "A",
+      "19": "B",
+      "7": "C",
+      "20": "D",
+      "8": "D",
+      "21": "B",
+      "9": "B",
+      "22": "C",
+      "10": "D",
+      "23": "A",
+      "11": "B",
+      "24": "C",
+      "12": "D",
+      "25": "A",
+      "13": "B"
+    }
+  },
+  "noise_strings": [
+    "SYNTHETIC FIXTURE - not a Cambridge paper",
+    "9700 doubt-topic bank - mcq 01",
+    "[Turn over",
+    "<page number>"
+  ]
+}

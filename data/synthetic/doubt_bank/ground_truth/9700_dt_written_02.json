@@ -1,0 +1,562 @@
+{
+  "paper_id": "9700_dt_written_02",
+  "synthetic": true,
+  "subject": "biology",
+  "syllabus": "9700",
+  "paper_type": "written",
+  "set": 2,
+  "sections": [
+    "1",
+    "6.1",
+    "8.1",
+    "8.2",
+    "8.3",
+    "8.4",
+    "10.1",
+    "11.1",
+    "11.2",
+    "11.3"
+  ],
+  "question_paper": {
+    "file": "9700_dt_written_02_qp.pdf",
+    "page_count": 4,
+    "total_marks": 27,
+    "questions": [
+      {
+        "number": 1,
+        "stem": "Centrioles are found in animal cells.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "1(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State where centrioles are found in an animal cell.",
+            "marks": 1,
+            "command_word": "State",
+            "stem_chain": [
+              "Centrioles are found in animal cells."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          },
+          {
+            "id": "1(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Describe the structure of a centriole.",
+            "marks": 2,
+            "command_word": "Describe",
+            "stem_chain": [
+              "Centrioles are found in animal cells."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 2,
+        "section": "1",
+        "topic": "Cell structure: microtubules and centrioles",
+        "gap": "centrioles"
+      },
+      {
+        "number": 2,
+        "stem": "DNA replication is semi-conservative.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "2(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State what is meant by semi-conservative replication.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "DNA replication is semi-conservative."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          },
+          {
+            "id": "2(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Explain how complementary base pairing ensures accurate copying.",
+            "marks": 2,
+            "command_word": "Explain",
+            "stem_chain": [
+              "DNA replication is semi-conservative."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 2,
+        "section": "6.1",
+        "topic": "DNA replication",
+        "gap": "semi-conservative replication"
+      },
+      {
+        "number": 3,
+        "stem": "Haemoglobin transports oxygen.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "3(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Explain how haemoglobin is adapted to transport oxygen.",
+            "marks": 3,
+            "command_word": "Explain",
+            "stem_chain": [
+              "Haemoglobin transports oxygen."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 2,
+        "section": "8.1",
+        "topic": "Haemoglobin and oxygen transport",
+        "gap": "adaptations of haemoglobin for oxygen transport"
+      },
+      {
+        "number": 4,
+        "stem": "Carbon dioxide diffuses into red blood cells.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "4(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State the role of carbonic anhydrase.",
+            "marks": 1,
+            "command_word": "State",
+            "stem_chain": [
+              "Carbon dioxide diffuses into red blood cells."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          },
+          {
+            "id": "4(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Write the equations to show how hydrogencarbonate ions are formed.",
+            "marks": 2,
+            "command_word": "Write",
+            "stem_chain": [
+              "Carbon dioxide diffuses into red blood cells."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          }
+        ],
+        "figure": null,
+        "start_page": 3,
+        "end_page": 3,
+        "section": "8.2",
+        "topic": "Carbon dioxide transport and the chloride shift",
+        "gap": "carbonic anhydrase"
+      },
+      {
+        "number": 5,
+        "stem": "The wall of the left ventricle is thicker than that of the right ventricle.",
+        "total_marks": 2,
+        "items": [
+          {
+            "id": "5(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Explain why.",
+            "marks": 2,
+            "command_word": "Explain",
+            "stem_chain": [
+              "The wall of the left ventricle is thicker than that of the right ventricle."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          }
+        ],
+        "figure": null,
+        "start_page": 3,
+        "end_page": 3,
+        "section": "8.3",
+        "topic": "Structure of the heart and blood vessels",
+        "gap": "left ventricle wall"
+      },
+      {
+        "number": 6,
+        "stem": "Two heart sounds can be heard through a stethoscope.",
+        "total_marks": 2,
+        "items": [
+          {
+            "id": "6(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State the cause of the first and second heart sounds.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "Two heart sounds can be heard through a stethoscope."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          }
+        ],
+        "figure": null,
+        "start_page": 3,
+        "end_page": 3,
+        "section": "8.4",
+        "topic": "The cardiac cycle",
+        "gap": "heart sounds"
+      },
+      {
+        "number": 7,
+        "stem": "Control of malaria involves several measures.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "7(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Describe three measures used to control malaria.",
+            "marks": 3,
+            "command_word": "Describe",
+            "stem_chain": [
+              "Control of malaria involves several measures."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 4
+          }
+        ],
+        "figure": null,
+        "start_page": 3,
+        "end_page": 4,
+        "section": "10.1",
+        "topic": "Infectious diseases: malaria and cholera",
+        "gap": "malaria control"
+      },
+      {
+        "number": 8,
+        "stem": "Neutrophils and macrophages are phagocytes.",
+        "total_marks": 2,
+        "items": [
+          {
+            "id": "8(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State two differences between neutrophils and macrophages.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "Neutrophils and macrophages are phagocytes."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          }
+        ],
+        "figure": null,
+        "start_page": 4,
+        "end_page": 4,
+        "section": "11.1",
+        "topic": "Phagocytes and the non-specific response",
+        "gap": "neutrophils and macrophages"
+      },
+      {
+        "number": 9,
+        "stem": "T lymphocytes have different roles.",
+        "total_marks": 2,
+        "items": [
+          {
+            "id": "9(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State the roles of T helper cells and cytotoxic T cells.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "T lymphocytes have different roles."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          }
+        ],
+        "figure": null,
+        "start_page": 4,
+        "end_page": 4,
+        "section": "11.2",
+        "topic": "Lymphocytes and antibodies",
+        "gap": "T helper and cytotoxic T cells"
+      },
+      {
+        "number": 10,
+        "stem": "There are four types of immunity.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "10(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State what is meant by active immunity.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "There are four types of immunity."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          },
+          {
+            "id": "10(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Give one example of passive immunity.",
+            "marks": 1,
+            "command_word": "Give",
+            "stem_chain": [
+              "There are four types of immunity."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          }
+        ],
+        "figure": null,
+        "start_page": 4,
+        "end_page": 4,
+        "section": "11.3",
+        "topic": "Types of immunity, vaccination and herd immunity",
+        "gap": "active and passive immunity"
+      }
+    ]
+  },
+  "mark_scheme": {
+    "file": "9700_dt_written_02_ms.pdf",
+    "page_count": 2,
+    "format": "bio_semicolon",
+    "columns": [
+      "Question",
+      "Answer",
+      "Marks"
+    ],
+    "total_marks": 27,
+    "rows": [
+      {
+        "id": "1(a)",
+        "marks": 1,
+        "answer_lines": [
+          "in the centrosome next to the nucleus ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "1(b)",
+        "marks": 2,
+        "answer_lines": [
+          "made of microtubules ;",
+          "nine triplets of microtubules ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "2(a)",
+        "marks": 2,
+        "answer_lines": [
+          "each new DNA molecule has one original strand ;",
+          "and one newly synthesised strand ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "2(b)",
+        "marks": 2,
+        "answer_lines": [
+          "adenine pairs only with thymine and cytosine only with guanine ;",
+          "hydrogen bonds hold the bases together ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "3(a)",
+        "marks": 3,
+        "answer_lines": [
+          "any three from:",
+          "four haem groups so each molecule can bind four oxygen molecules ;",
+          "high affinity for oxygen at a high partial pressure in the lungs ;",
+          "releases oxygen at a low partial pressure in respiring tissues ;",
+          "cooperative binding gives an S-shaped curve ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "4(a)",
+        "marks": 1,
+        "answer_lines": [
+          "catalyses the reaction between carbon dioxide and water ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "4(b)",
+        "marks": 2,
+        "answer_lines": [
+          "CO₂ + H₂O ⇌ H₂CO₃ ;",
+          "H₂CO₃ ⇌ H⁺ + HCO₃⁻ ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "5(a)",
+        "marks": 2,
+        "answer_lines": [
+          "more muscle so it contracts with more force ;",
+          "generates a higher pressure to pump blood around the whole body (the lungs need a lower pressure) ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "6(a)",
+        "marks": 2,
+        "answer_lines": [
+          "first sound: closure of the atrioventricular valves ;",
+          "second sound: closure of the semilunar valves ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "7(a)",
+        "marks": 3,
+        "answer_lines": [
+          "any three from:",
+          "insecticide-treated bed nets ;",
+          "draining standing water where larvae develop ;",
+          "spraying insecticide ;",
+          "antimalarial drugs for prophylaxis ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "8(a)",
+        "marks": 2,
+        "answer_lines": [
+          "any two from:",
+          "neutrophils are short-lived, macrophages longer-lived ;",
+          "macrophages develop from monocytes ;",
+          "macrophages present antigens on their surface ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "9(a)",
+        "marks": 2,
+        "answer_lines": [
+          "T helper cells release cytokines that stimulate B cells and cytotoxic T cells ;",
+          "cytotoxic T cells kill infected body cells ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "10(a)",
+        "marks": 2,
+        "answer_lines": [
+          "the body makes its own antibodies ;",
+          "after exposure to an antigen, producing memory cells ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "10(b)",
+        "marks": 1,
+        "answer_lines": [
+          "antibodies passed from mother to baby across the placenta or in breast milk ;",
+          "accept injection of antibodies, e.g. antivenom"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      }
+    ]
+  },
+  "noise_strings": [
+    "SYNTHETIC FIXTURE - not a Cambridge paper",
+    "9700 doubt-topic bank - written 02",
+    "[Turn over",
+    "<page number>",
+    "[Total: n]",
+    "answer = ........"
+  ]
+}

@@ -1,0 +1,40 @@
+# Secrets
+.env
+
+# Generated
+vector_db/
+var/
+data/processed/
+data/figures/
+eval/runs/
+
+# Source PDFs and notes: Cambridge papers are copyrighted, notes are personal. Keep both local.
+data/raw/**
+!data/raw/**/
+!data/raw/**/.gitkeep
+data/notes/**
+!data/notes/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.pytest_cache/
+
+# macOS
+.DS_Store
+__MACOSX/
+._*
+
+
+# The archives the generated papers arrived in. The extracted sets under
+# data/synthetic/ are what the project actually reads.
+biobot3_*.zip
+
+# Spec screenshots: 17MB of pictures of text. The contract they describe is in
+# the agent manual, AGENTS.md and docs/architecture.md.
+specifications/

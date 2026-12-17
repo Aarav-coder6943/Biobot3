@@ -1,0 +1,538 @@
+{
+  "paper_id": "9700_dt_written_04",
+  "synthetic": true,
+  "subject": "biology",
+  "syllabus": "9700",
+  "paper_type": "written",
+  "set": 4,
+  "sections": [
+    "2",
+    "6.1",
+    "8.1",
+    "8.2",
+    "8.4",
+    "8.5",
+    "10.1",
+    "11.1",
+    "11.2",
+    "11.3"
+  ],
+  "question_paper": {
+    "file": "9700_dt_written_04_qp.pdf",
+    "page_count": 5,
+    "total_marks": 28,
+    "questions": [
+      {
+        "number": 1,
+        "stem": "Two amino acids join together to form a dipeptide.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "1(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Describe how a peptide bond is formed.",
+            "marks": 3,
+            "command_word": "Describe",
+            "stem_chain": [
+              "Two amino acids join together to form a dipeptide."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          },
+          {
+            "id": "1(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "State the name of the bond formed.",
+            "marks": 1,
+            "command_word": "State",
+            "stem_chain": [
+              "Two amino acids join together to form a dipeptide."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 2,
+        "section": "2",
+        "topic": "Biological molecules: amino acids, peptide bond, protein structure",
+        "gap": "peptide bond formation"
+      },
+      {
+        "number": 2,
+        "stem": "DNA polymerase is needed for replication.",
+        "total_marks": 2,
+        "items": [
+          {
+            "id": "2(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State two roles of DNA polymerase.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "DNA polymerase is needed for replication."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 2,
+        "section": "6.1",
+        "topic": "DNA replication",
+        "gap": "DNA polymerase"
+      },
+      {
+        "number": 3,
+        "stem": "Fig. 3.1 shows curve A for myoglobin and curve B for haemoglobin.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "3(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State why curve A has a different shape from curve B.",
+            "marks": 1,
+            "command_word": "State",
+            "stem_chain": [
+              "Fig. 3.1 shows curve A for myoglobin and curve B for haemoglobin."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          },
+          {
+            "id": "3(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Explain the advantage of curve A for myoglobin in muscle.",
+            "marks": 2,
+            "command_word": "Explain",
+            "stem_chain": [
+              "Fig. 3.1 shows curve A for myoglobin and curve B for haemoglobin."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          }
+        ],
+        "figure": {
+          "label": "Fig. 3.1",
+          "kind": "vector",
+          "page": 3
+        },
+        "start_page": 3,
+        "end_page": 3,
+        "section": "8.1",
+        "topic": "Haemoglobin and oxygen transport",
+        "gap": "myoglobin"
+      },
+      {
+        "number": 4,
+        "stem": "Hydrogen ions are produced inside red blood cells.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "4(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Explain why the pH of a red blood cell does not fall greatly and state the effect on oxygen release.",
+            "marks": 3,
+            "command_word": "Explain",
+            "stem_chain": [
+              "Hydrogen ions are produced inside red blood cells."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          }
+        ],
+        "figure": null,
+        "start_page": 3,
+        "end_page": 3,
+        "section": "8.2",
+        "topic": "Carbon dioxide transport and the chloride shift",
+        "gap": "H⁺ is buffered by haemoglobin"
+      },
+      {
+        "number": 5,
+        "stem": "The valves of the heart open and close during the cardiac cycle.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "5(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State the position (open or closed) of the atrioventricular and semilunar valves during atrial systole.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "The valves of the heart open and close during the cardiac cycle."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          },
+          {
+            "id": "5(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "State the position of both sets of valves just after the start of ventricular systole, before blood leaves the ventricle.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "The valves of the heart open and close during the cardiac cycle."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          }
+        ],
+        "figure": null,
+        "start_page": 4,
+        "end_page": 4,
+        "section": "8.4",
+        "topic": "The cardiac cycle",
+        "gap": "valve positions in the cardiac cycle"
+      },
+      {
+        "number": 6,
+        "stem": "A layer of non-conducting tissue lies between the atria and the ventricles.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "6(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Explain the importance of this layer and of the delay at the atrioventricular node.",
+            "marks": 3,
+            "command_word": "Explain",
+            "stem_chain": [
+              "A layer of non-conducting tissue lies between the atria and the ventricles."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          }
+        ],
+        "figure": null,
+        "start_page": 4,
+        "end_page": 4,
+        "section": "8.5",
+        "topic": "Control of the heartbeat",
+        "gap": "AVN delay and non-conducting tissue"
+      },
+      {
+        "number": 7,
+        "stem": "Cholera is an infectious disease.",
+        "total_marks": 2,
+        "items": [
+          {
+            "id": "7(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State the pathogen that causes cholera and how it is transmitted.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "Cholera is an infectious disease."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          }
+        ],
+        "figure": null,
+        "start_page": 4,
+        "end_page": 4,
+        "section": "10.1",
+        "topic": "Infectious diseases: malaria and cholera",
+        "gap": "cholera: cause and transmission"
+      },
+      {
+        "number": 8,
+        "stem": "A macrophage has digested a pathogen.",
+        "total_marks": 2,
+        "items": [
+          {
+            "id": "8(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Describe how the macrophage acts as an antigen-presenting cell.",
+            "marks": 2,
+            "command_word": "Describe",
+            "stem_chain": [
+              "A macrophage has digested a pathogen."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          }
+        ],
+        "figure": null,
+        "start_page": 5,
+        "end_page": 5,
+        "section": "11.1",
+        "topic": "Phagocytes and the non-specific response",
+        "gap": "antigen presentation by macrophages"
+      },
+      {
+        "number": 9,
+        "stem": "Antibodies help to destroy pathogens.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "9(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State three ways in which antibodies help to destroy pathogens.",
+            "marks": 3,
+            "command_word": "State",
+            "stem_chain": [
+              "Antibodies help to destroy pathogens."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          }
+        ],
+        "figure": null,
+        "start_page": 5,
+        "end_page": 5,
+        "section": "11.2",
+        "topic": "Lymphocytes and antibodies",
+        "gap": "antibody functions"
+      },
+      {
+        "number": 10,
+        "stem": "A high proportion of a population is vaccinated.",
+        "total_marks": 2,
+        "items": [
+          {
+            "id": "10(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Explain how herd immunity protects people who are not vaccinated.",
+            "marks": 2,
+            "command_word": "Explain",
+            "stem_chain": [
+              "A high proportion of a population is vaccinated."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          }
+        ],
+        "figure": null,
+        "start_page": 5,
+        "end_page": 5,
+        "section": "11.3",
+        "topic": "Types of immunity, vaccination and herd immunity",
+        "gap": "herd immunity"
+      }
+    ]
+  },
+  "mark_scheme": {
+    "file": "9700_dt_written_04_ms.pdf",
+    "page_count": 2,
+    "format": "bio_semicolon",
+    "columns": [
+      "Question",
+      "Answer",
+      "Marks"
+    ],
+    "total_marks": 28,
+    "rows": [
+      {
+        "id": "1(a)",
+        "marks": 3,
+        "answer_lines": [
+          "condensation reaction ;",
+          "water is removed ;",
+          "between the carboxyl group of one amino acid and the amine group of the other ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "1(b)",
+        "marks": 1,
+        "answer_lines": [
+          "peptide bond ;",
+          "I covalent"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "2(a)",
+        "marks": 2,
+        "answer_lines": [
+          "any two from:",
+          "joins adjacent nucleotides ;",
+          "by forming phosphodiester bonds (condensation reactions) ;",
+          "adds nucleotides to the 3′ end only ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "3(a)",
+        "marks": 1,
+        "answer_lines": [
+          "myoglobin is a single polypeptide with one haem group so there is no cooperative binding ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "3(b)",
+        "marks": 2,
+        "answer_lines": [
+          "higher affinity for oxygen ;",
+          "stores oxygen and releases it only when the partial pressure is very low ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "4(a)",
+        "marks": 3,
+        "answer_lines": [
+          "hydrogen ions combine with haemoglobin forming haemoglobinic acid ;",
+          "which acts as a buffer ;",
+          "this causes haemoglobin to release oxygen (Bohr effect) ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "5(a)",
+        "marks": 2,
+        "answer_lines": [
+          "atrioventricular valves open ;",
+          "semilunar valves closed ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "5(b)",
+        "marks": 2,
+        "answer_lines": [
+          "atrioventricular valves closed ;",
+          "semilunar valves closed ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "6(a)",
+        "marks": 3,
+        "answer_lines": [
+          "the wave of excitation cannot pass directly from atria to ventricles ;",
+          "so it passes only through the AVN ;",
+          "the delay allows the atria to finish contracting and the ventricles to fill ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "7(a)",
+        "marks": 2,
+        "answer_lines": [
+          "Vibrio cholerae (a bacterium) ;",
+          "contaminated water or food (faecal–oral) ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "8(a)",
+        "marks": 2,
+        "answer_lines": [
+          "places antigens from the pathogen on its cell surface membrane ;",
+          "so that T cells can recognise them ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "9(a)",
+        "marks": 3,
+        "answer_lines": [
+          "agglutination of pathogens ;",
+          "neutralising toxins ;",
+          "marking pathogens for phagocytosis ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "10(a)",
+        "marks": 2,
+        "answer_lines": [
+          "most of the population is immune so the pathogen cannot spread easily ;",
+          "so non-immune individuals are less likely to meet an infected person ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      }
+    ]
+  },
+  "noise_strings": [
+    "SYNTHETIC FIXTURE - not a Cambridge paper",
+    "9700 doubt-topic bank - written 04",
+    "[Turn over",
+    "<page number>",
+    "[Total: n]",
+    "answer = ........"
+  ]
+}

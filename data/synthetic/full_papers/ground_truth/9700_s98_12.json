@@ -1,0 +1,765 @@
+{
+  "paper_id": "9700_s98_12",
+  "synthetic": true,
+  "subject": "biology",
+  "syllabus": "9700",
+  "component": "12",
+  "paper_type": "mcq",
+  "series": "s",
+  "year": 2098,
+  "question_paper": {
+    "file": "9700_s98_qp_12.pdf",
+    "page_count": 10,
+    "total_marks": 40,
+    "questions": [
+      {
+        "number": 1,
+        "stem": "Which protein forms microtubules?",
+        "topic": "Cell structure: microtubules and centrioles",
+        "section": "1",
+        "gap": "microtubules are made of tubulin",
+        "options": {
+          "A": "tubulin",
+          "B": "actin",
+          "C": "keratin",
+          "D": "collagen"
+        },
+        "key": "A",
+        "marks": 1,
+        "figure": null,
+        "start_page": 2
+      },
+      {
+        "number": 2,
+        "stem": "What is the role of centrioles in an animal cell?",
+        "topic": "Cell structure: microtubules and centrioles",
+        "section": "1",
+        "gap": "centrioles organise the spindle",
+        "options": {
+          "A": "synthesising ribosomes",
+          "B": "storing genetic information",
+          "C": "releasing lysozyme",
+          "D": "organising the microtubules that form the spindle"
+        },
+        "key": "D",
+        "marks": 1,
+        "figure": null,
+        "start_page": 2
+      },
+      {
+        "number": 3,
+        "stem": "Which groups are attached to the central carbon atom of an amino acid?",
+        "topic": "Biological molecules: amino acids, peptide bond, protein structure",
+        "section": "2",
+        "gap": "four groups on the central carbon",
+        "options": {
+          "A": "an amine group, a carboxyl group, a hydrogen atom and an R group",
+          "B": "an amine group, a carboxyl group and a phosphate group",
+          "C": "an amine group, a hydroxyl group, a hydrogen atom and an R group",
+          "D": "a carboxyl group, a hydrogen atom and a phosphate group"
+        },
+        "key": "A",
+        "marks": 1,
+        "figure": null,
+        "start_page": 2
+      },
+      {
+        "number": 4,
+        "stem": "Which statement about the formation of a peptide bond is correct?",
+        "topic": "Biological molecules: amino acids, peptide bond, protein structure",
+        "section": "2",
+        "gap": "peptide bond: condensation, water removed",
+        "options": {
+          "A": "it is a hydrolysis reaction in which water is added",
+          "B": "it is a condensation reaction in which water is removed",
+          "C": "it is an addition reaction forming a double bond",
+          "D": "it is an oxidation reaction"
+        },
+        "key": "B",
+        "marks": 1,
+        "figure": null,
+        "start_page": 2
+      },
+      {
+        "number": 5,
+        "stem": "Which statement about the haem group in haemoglobin is correct?",
+        "topic": "Biological molecules: amino acids, peptide bond, protein structure",
+        "section": "2",
+        "gap": "haem is a prosthetic group",
+        "options": {
+          "A": "it is a polypeptide chain",
+          "B": "it is an amino acid",
+          "C": "it is a lipid",
+          "D": "it is a non-protein prosthetic group containing iron"
+        },
+        "key": "D",
+        "marks": 1,
+        "figure": null,
+        "start_page": 2
+      },
+      {
+        "number": 6,
+        "stem": "Which statement describes semi-conservative replication of DNA?",
+        "topic": "DNA replication",
+        "section": "6.1",
+        "gap": "semi-conservative replication",
+        "options": {
+          "A": "each new molecule contains one original strand and one new strand",
+          "B": "both new molecules contain only newly made strands",
+          "C": "one new molecule contains both original strands",
+          "D": "the parent molecule breaks into fragments that rejoin"
+        },
+        "key": "A",
+        "marks": 1,
+        "figure": null,
+        "start_page": 2
+      },
+      {
+        "number": 7,
+        "stem": "Which enzyme breaks the hydrogen bonds between complementary bases during DNA replication?",
+        "topic": "DNA replication",
+        "section": "6.1",
+        "gap": "helicase breaks hydrogen bonds",
+        "options": {
+          "A": "RNA polymerase",
+          "B": "DNA helicase",
+          "C": "DNA polymerase",
+          "D": "lysozyme"
+        },
+        "key": "B",
+        "marks": 1,
+        "figure": null,
+        "start_page": 3
+      },
+      {
+        "number": 8,
+        "stem": "What is the role of DNA polymerase in replication?",
+        "topic": "DNA replication",
+        "section": "6.1",
+        "gap": "DNA polymerase forms phosphodiester bonds",
+        "options": {
+          "A": "breaking hydrogen bonds between bases",
+          "B": "joining amino acids by peptide bonds",
+          "C": "unwinding the double helix",
+          "D": "joining nucleotides by forming phosphodiester bonds"
+        },
+        "key": "D",
+        "marks": 1,
+        "figure": null,
+        "start_page": 3
+      },
+      {
+        "number": 9,
+        "stem": "Which pair of bases is joined by three hydrogen bonds?",
+        "topic": "DNA replication",
+        "section": "6.1",
+        "gap": "C–G pairs have three hydrogen bonds",
+        "options": {
+          "A": "cytosine and guanine",
+          "B": "adenine and thymine",
+          "C": "adenine and guanine",
+          "D": "thymine and cytosine"
+        },
+        "key": "A",
+        "marks": 1,
+        "figure": null,
+        "start_page": 3
+      },
+      {
+        "number": 10,
+        "stem": "What is the Bohr effect?",
+        "topic": "Haemoglobin and oxygen transport",
+        "section": "8.1",
+        "gap": "the Bohr effect",
+        "options": {
+          "A": "haemoglobin has a higher affinity for oxygen at low pH",
+          "B": "haemoglobin has a lower affinity for oxygen when the carbon dioxide concentration is high, so more oxygen is released",
+          "C": "carbon dioxide increases the number of haem groups",
+          "D": "oxygen saturation rises with temperature"
+        },
+        "key": "B",
+        "marks": 1,
+        "figure": null,
+        "start_page": 3
+      },
+      {
+        "number": 11,
+        "stem": "Fig. 11.1 shows oxygen dissociation curves. Curve B is for haemoglobin at normal carbon dioxide concentration. What is the percentage saturation of curve B at a partial pressure of 5.0 kPa?",
+        "topic": "Haemoglobin and oxygen transport",
+        "section": "8.1",
+        "gap": "reading the dissociation curve",
+        "options": {
+          "A": "50%",
+          "B": "60%",
+          "C": "72%",
+          "D": "90%"
+        },
+        "key": "C",
+        "marks": 1,
+        "figure": {
+          "label": "Fig. 11.1",
+          "kind": "vector",
+          "page": 4
+        },
+        "start_page": 4
+      },
+      {
+        "number": 12,
+        "stem": "Fig. 12.1 shows curve A for myoglobin and curve B for haemoglobin. What does curve A show?",
+        "topic": "Haemoglobin and oxygen transport",
+        "section": "8.1",
+        "gap": "myoglobin: higher affinity, releases only at very low pO₂",
+        "options": {
+          "A": "myoglobin has a lower affinity for oxygen than haemoglobin",
+          "B": "myoglobin releases oxygen more easily than haemoglobin",
+          "C": "myoglobin has a higher affinity for oxygen and releases it only at very low partial pressures",
+          "D": "myoglobin carries carbon dioxide"
+        },
+        "key": "C",
+        "marks": 1,
+        "figure": {
+          "label": "Fig. 12.1",
+          "kind": "vector",
+          "page": 5
+        },
+        "start_page": 5
+      },
+      {
+        "number": 13,
+        "stem": "Which reaction is catalysed by carbonic anhydrase?",
+        "topic": "Carbon dioxide transport and the chloride shift",
+        "section": "8.2",
+        "gap": "carbonic anhydrase",
+        "options": {
+          "A": "CO₂ + H₂O ⇌ H₂CO₃",
+          "B": "Hb + CO₂ → HbCO₂",
+          "C": "2H₂O₂ → 2H₂O + O₂",
+          "D": "HbO₂ ⇌ Hb + O₂"
+        },
+        "key": "A",
+        "marks": 1,
+        "figure": null,
+        "start_page": 5
+      },
+      {
+        "number": 14,
+        "stem": "In what form is most carbon dioxide transported in the blood?",
+        "topic": "Carbon dioxide transport and the chloride shift",
+        "section": "8.2",
+        "gap": "most CO₂ is carried as hydrogencarbonate",
+        "options": {
+          "A": "dissolved in the plasma",
+          "B": "as hydrogencarbonate ions in the plasma",
+          "C": "as carbaminohaemoglobin",
+          "D": "as carbonic acid in red blood cells"
+        },
+        "key": "B",
+        "marks": 1,
+        "figure": null,
+        "start_page": 5
+      },
+      {
+        "number": 15,
+        "stem": "What is the chloride shift?",
+        "topic": "Carbon dioxide transport and the chloride shift",
+        "section": "8.2",
+        "gap": "the chloride shift",
+        "options": {
+          "A": "chloride ions leave red blood cells as hydrogencarbonate ions enter",
+          "B": "chloride ions bind to haemoglobin",
+          "C": "chloride ions diffuse into red blood cells as hydrogencarbonate ions diffuse out, maintaining electrical balance",
+          "D": "chloride ions are pumped out of red blood cells by active transport"
+        },
+        "key": "C",
+        "marks": 1,
+        "figure": null,
+        "start_page": 6
+      },
+      {
+        "number": 16,
+        "stem": "What happens to the hydrogen ions formed inside a red blood cell from carbonic acid?",
+        "topic": "Carbon dioxide transport and the chloride shift",
+        "section": "8.2",
+        "gap": "H⁺ is buffered by haemoglobin (pH does not rise)",
+        "options": {
+          "A": "they raise the pH of the cell",
+          "B": "they diffuse out as carbonic acid",
+          "C": "they are used to make ATP",
+          "D": "they combine with haemoglobin forming haemoglobinic acid, which buffers the pH"
+        },
+        "key": "D",
+        "marks": 1,
+        "figure": null,
+        "start_page": 6
+      },
+      {
+        "number": 17,
+        "stem": "Why is the wall of the left ventricle thicker than that of the right ventricle?",
+        "topic": "Structure of the heart and blood vessels",
+        "section": "8.3",
+        "gap": "left ventricle is thicker for higher pressure",
+        "options": {
+          "A": "to hold more blood",
+          "B": "to generate a higher pressure to pump blood around the whole body",
+          "C": "to pump blood to the lungs",
+          "D": "because it contains more valves"
+        },
+        "key": "B",
+        "marks": 1,
+        "figure": null,
+        "start_page": 6
+      },
+      {
+        "number": 18,
+        "stem": "Which vessel carries deoxygenated blood from the heart to the lungs?",
+        "topic": "Structure of the heart and blood vessels",
+        "section": "8.3",
+        "gap": "pulmonary artery carries deoxygenated blood away from the heart",
+        "options": {
+          "A": "pulmonary vein",
+          "B": "aorta",
+          "C": "pulmonary artery",
+          "D": "vena cava"
+        },
+        "key": "C",
+        "marks": 1,
+        "figure": null,
+        "start_page": 6
+      },
+      {
+        "number": 19,
+        "stem": "What prevents the atrioventricular valves from turning inside out when the ventricles contract?",
+        "topic": "Structure of the heart and blood vessels",
+        "section": "8.3",
+        "gap": "tendinous cords stop the valves inverting",
+        "options": {
+          "A": "the septum",
+          "B": "the semilunar valves",
+          "C": "the coronary arteries",
+          "D": "tendinous cords attached to papillary muscles"
+        },
+        "key": "D",
+        "marks": 1,
+        "figure": null,
+        "start_page": 6
+      },
+      {
+        "number": 20,
+        "stem": "What causes the semilunar valves to open?",
+        "topic": "The cardiac cycle",
+        "section": "8.4",
+        "gap": "semilunar valves open when ventricular pressure exceeds aortic pressure",
+        "options": {
+          "A": "ventricular pressure becoming higher than the pressure in the aorta",
+          "B": "atrial systole",
+          "C": "atrial pressure becoming higher than ventricular pressure",
+          "D": "ventricular diastole"
+        },
+        "key": "A",
+        "marks": 1,
+        "figure": null,
+        "start_page": 6
+      },
+      {
+        "number": 21,
+        "stem": "Which valve positions are present during most of ventricular diastole?",
+        "topic": "The cardiac cycle",
+        "section": "8.4",
+        "gap": "valve positions in diastole",
+        "options": {
+          "A": "atrioventricular closed, semilunar open",
+          "B": "atrioventricular open, semilunar open",
+          "C": "atrioventricular open, semilunar closed",
+          "D": "atrioventricular closed, semilunar closed"
+        },
+        "key": "C",
+        "marks": 1,
+        "figure": null,
+        "start_page": 7
+      },
+      {
+        "number": 22,
+        "stem": "What is the pressure relationship during atrial systole?",
+        "topic": "The cardiac cycle",
+        "section": "8.4",
+        "gap": "atrial systole pushes blood through open AV valves",
+        "options": {
+          "A": "atrial pressure is lower than ventricular pressure so the atrioventricular valves are closed",
+          "B": "atrial and ventricular pressures are equal",
+          "C": "atrial pressure is lower than aortic pressure so the semilunar valves open",
+          "D": "atrial pressure is higher than ventricular pressure so the atrioventricular valves are open"
+        },
+        "key": "D",
+        "marks": 1,
+        "figure": null,
+        "start_page": 7
+      },
+      {
+        "number": 23,
+        "stem": "Where is the sinoatrial node (SAN) found?",
+        "topic": "Control of the heartbeat",
+        "section": "8.5",
+        "gap": "SAN position",
+        "options": {
+          "A": "the wall of the right atrium",
+          "B": "the wall of the left ventricle",
+          "C": "the septum",
+          "D": "the apex of the heart"
+        },
+        "key": "A",
+        "marks": 1,
+        "figure": null,
+        "start_page": 7
+      },
+      {
+        "number": 24,
+        "stem": "Why is there a delay in the wave of excitation at the atrioventricular node?",
+        "topic": "Control of the heartbeat",
+        "section": "8.5",
+        "gap": "AVN delay",
+        "options": {
+          "A": "to allow the ventricles to contract before the atria",
+          "B": "to allow the atria to finish contracting and empty before the ventricles contract",
+          "C": "to allow the SAN to recover",
+          "D": "to prevent the atria being stimulated"
+        },
+        "key": "B",
+        "marks": 1,
+        "figure": null,
+        "start_page": 7
+      },
+      {
+        "number": 25,
+        "stem": "Which organism is the vector of malaria?",
+        "topic": "Infectious diseases: malaria and cholera",
+        "section": "10.1",
+        "gap": "malaria vector",
+        "options": {
+          "A": "male Aedes mosquito",
+          "B": "tsetse fly",
+          "C": "housefly",
+          "D": "female Anopheles mosquito"
+        },
+        "key": "D",
+        "marks": 1,
+        "figure": null,
+        "start_page": 7
+      },
+      {
+        "number": 26,
+        "stem": "What type of organism is Plasmodium?",
+        "topic": "Infectious diseases: malaria and cholera",
+        "section": "10.1",
+        "gap": "Plasmodium is a protoctist",
+        "options": {
+          "A": "a protoctist",
+          "B": "a virus",
+          "C": "a bacterium",
+          "D": "a fungus"
+        },
+        "key": "A",
+        "marks": 1,
+        "figure": null,
+        "start_page": 7
+      },
+      {
+        "number": 27,
+        "stem": "What is the main route of transmission of cholera?",
+        "topic": "Infectious diseases: malaria and cholera",
+        "section": "10.1",
+        "gap": "cholera transmission is faecal–oral",
+        "options": {
+          "A": "airborne droplets",
+          "B": "contaminated water or food",
+          "C": "the bite of an insect vector",
+          "D": "direct contact with blood"
+        },
+        "key": "B",
+        "marks": 1,
+        "figure": null,
+        "start_page": 8
+      },
+      {
+        "number": 28,
+        "stem": "How does the cholera toxin cause diarrhoea?",
+        "topic": "Infectious diseases: malaria and cholera",
+        "section": "10.1",
+        "gap": "cholera toxin: chloride secretion then osmosis",
+        "options": {
+          "A": "it digests the cells of the gut wall",
+          "B": "it blocks the absorption of glucose",
+          "C": "it causes chloride ions to be secreted into the gut so water leaves the cells by osmosis",
+          "D": "it stops peristalsis"
+        },
+        "key": "C",
+        "marks": 1,
+        "figure": null,
+        "start_page": 8
+      },
+      {
+        "number": 29,
+        "stem": "Which measure reduces the transmission of malaria?",
+        "topic": "Infectious diseases: malaria and cholera",
+        "section": "10.1",
+        "gap": "malaria control measures",
+        "options": {
+          "A": "draining standing water where mosquito larvae develop",
+          "B": "vaccination against Vibrio cholerae",
+          "C": "boiling drinking water",
+          "D": "isolating patients only"
+        },
+        "key": "A",
+        "marks": 1,
+        "figure": null,
+        "start_page": 8
+      },
+      {
+        "number": 30,
+        "stem": "What is chemotaxis?",
+        "topic": "Phagocytes and the non-specific response",
+        "section": "11.1",
+        "gap": "chemotaxis",
+        "options": {
+          "A": "the engulfing of pathogens",
+          "B": "movement of a cell in response to a chemical",
+          "C": "production of antibodies",
+          "D": "division by mitosis"
+        },
+        "key": "B",
+        "marks": 1,
+        "figure": null,
+        "start_page": 8
+      },
+      {
+        "number": 31,
+        "stem": "What do lysosomes do in a phagocyte?",
+        "topic": "Phagocytes and the non-specific response",
+        "section": "11.1",
+        "gap": "lysosomes fuse with the phagocytic vacuole",
+        "options": {
+          "A": "synthesise antibodies",
+          "B": "form the nucleus",
+          "C": "fuse with the phagocytic vacuole and release enzymes that digest the pathogen",
+          "D": "engulf pathogens directly"
+        },
+        "key": "C",
+        "marks": 1,
+        "figure": null,
+        "start_page": 8
+      },
+      {
+        "number": 32,
+        "stem": "Which statement about neutrophils is correct?",
+        "topic": "Phagocytes and the non-specific response",
+        "section": "11.1",
+        "gap": "neutrophils are short-lived",
+        "options": {
+          "A": "they produce antibodies",
+          "B": "they present antigens to T cells for years",
+          "C": "they mature in the thymus",
+          "D": "they are short-lived phagocytes made in the bone marrow"
+        },
+        "key": "D",
+        "marks": 1,
+        "figure": null,
+        "start_page": 8
+      },
+      {
+        "number": 33,
+        "stem": "Into which cells does an activated B cell differentiate?",
+        "topic": "Lymphocytes and antibodies",
+        "section": "11.2",
+        "gap": "B cells become plasma cells and memory cells",
+        "options": {
+          "A": "T helper cells and T killer cells",
+          "B": "plasma cells and memory cells",
+          "C": "neutrophils",
+          "D": "macrophages"
+        },
+        "key": "B",
+        "marks": 1,
+        "figure": null,
+        "start_page": 9
+      },
+      {
+        "number": 34,
+        "stem": "How many polypeptide chains are there in an antibody molecule?",
+        "topic": "Lymphocytes and antibodies",
+        "section": "11.2",
+        "gap": "antibody has four polypeptides",
+        "options": {
+          "A": "1",
+          "B": "2",
+          "C": "4",
+          "D": "6"
+        },
+        "key": "C",
+        "marks": 1,
+        "figure": null,
+        "start_page": 9
+      },
+      {
+        "number": 35,
+        "stem": "What is the function of cytotoxic T cells?",
+        "topic": "Lymphocytes and antibodies",
+        "section": "11.2",
+        "gap": "cytotoxic T cells kill infected cells",
+        "options": {
+          "A": "secreting antibodies",
+          "B": "engulfing pathogens",
+          "C": "killing body cells that are infected with a pathogen",
+          "D": "producing memory B cells directly"
+        },
+        "key": "C",
+        "marks": 1,
+        "figure": null,
+        "start_page": 9
+      },
+      {
+        "number": 36,
+        "stem": "How do T helper cells stimulate B cells?",
+        "topic": "Lymphocytes and antibodies",
+        "section": "11.2",
+        "gap": "helper T cells release cytokines",
+        "options": {
+          "A": "by engulfing them",
+          "B": "by secreting antibodies",
+          "C": "by killing infected cells",
+          "D": "by releasing cytokines"
+        },
+        "key": "D",
+        "marks": 1,
+        "figure": null,
+        "start_page": 9
+      },
+      {
+        "number": 37,
+        "stem": "Which is a function of antibodies?",
+        "topic": "Lymphocytes and antibodies",
+        "section": "11.2",
+        "gap": "agglutination",
+        "options": {
+          "A": "destroying infected cells with perforin",
+          "B": "causing agglutination of pathogens",
+          "C": "producing cytokines",
+          "D": "digesting pathogens with lysozyme"
+        },
+        "key": "B",
+        "marks": 1,
+        "figure": null,
+        "start_page": 9
+      },
+      {
+        "number": 38,
+        "stem": "Which is an example of artificial active immunity?",
+        "topic": "Types of immunity, vaccination and herd immunity",
+        "section": "11.3",
+        "gap": "artificial active immunity",
+        "options": {
+          "A": "antibodies crossing the placenta",
+          "B": "recovering from chickenpox",
+          "C": "receiving a vaccine",
+          "D": "injection of antivenom"
+        },
+        "key": "C",
+        "marks": 1,
+        "figure": null,
+        "start_page": 9
+      },
+      {
+        "number": 39,
+        "stem": "Why is passive immunity short-lived?",
+        "topic": "Types of immunity, vaccination and herd immunity",
+        "section": "11.3",
+        "gap": "passive immunity is short-lived",
+        "options": {
+          "A": "memory cells die quickly",
+          "B": "the antigens are destroyed",
+          "C": "the plasma cells are killed",
+          "D": "no memory cells are produced and the antibodies are broken down"
+        },
+        "key": "D",
+        "marks": 1,
+        "figure": null,
+        "start_page": 10
+      },
+      {
+        "number": 40,
+        "stem": "What is herd immunity?",
+        "topic": "Types of immunity, vaccination and herd immunity",
+        "section": "11.3",
+        "gap": "herd immunity",
+        "options": {
+          "A": "enough of a population is immune that transmission is reduced and non-immune individuals are protected",
+          "B": "every individual in a population is vaccinated",
+          "C": "vaccination protects only the vaccinated",
+          "D": "immunity passed from mother to baby"
+        },
+        "key": "A",
+        "marks": 1,
+        "figure": null,
+        "start_page": 10
+      }
+    ]
+  },
+  "mark_scheme": {
+    "file": "9700_s98_ms_12.pdf",
+    "page_count": 1,
+    "format": "mcq_key_grid",
+    "columns": [
+      "Question",
+      "Key",
+      "Question",
+      "Key"
+    ],
+    "total_marks": 40,
+    "keys": {
+      "1": "A",
+      "21": "C",
+      "2": "D",
+      "22": "D",
+      "3": "A",
+      "23": "A",
+      "4": "B",
+      "24": "B",
+      "5": "D",
+      "25": "D",
+      "6": "A",
+      "26": "A",
+      "7": "B",
+      "27": "B",
+      "8": "D",
+      "28": "C",
+      "9": "A",
+      "29": "A",
+      "10": "B",
+      "30": "B",
+      "11": "C",
+      "31": "C",
+      "12": "C",
+      "32": "D",
+      "13": "A",
+      "33": "B",
+      "14": "B",
+      "34": "C",
+      "15": "C",
+      "35": "C",
+      "16": "D",
+      "36": "D",
+      "17": "B",
+      "37": "B",
+      "18": "C",
+      "38": "C",
+      "19": "D",
+      "39": "D",
+      "20": "A",
+      "40": "A"
+    }
+  },
+  "noise_strings": [
+    "SYNTHETIC FIXTURE - not a Cambridge paper",
+    "9700/12/M/J/98",
+    "[Turn over",
+    "<page number>"
+  ]
+}

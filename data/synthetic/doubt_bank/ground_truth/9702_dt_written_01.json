@@ -1,0 +1,786 @@
+{
+  "paper_id": "9702_dt_written_01",
+  "synthetic": true,
+  "subject": "physics",
+  "syllabus": "9702",
+  "paper_type": "written",
+  "set": 1,
+  "sections": [
+    "1.1–1.3",
+    "3.1",
+    "3.3",
+    "4.1–4.2",
+    "4.3",
+    "5.1–5.2",
+    "7.1–7.3",
+    "8.1–8.4",
+    "9.1–9.3",
+    "10.1–10.3"
+  ],
+  "question_paper": {
+    "file": "9702_dt_written_01_qp.pdf",
+    "page_count": 6,
+    "total_marks": 40,
+    "questions": [
+      {
+        "number": 1,
+        "stem": "Energy and pressure can both be expressed in SI base units.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "1(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Show that the SI base units of the joule are kg m² s⁻².",
+            "marks": 2,
+            "command_word": "Show",
+            "stem_chain": [
+              "Energy and pressure can both be expressed in SI base units."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          },
+          {
+            "id": "1(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Determine the SI base units of pressure. Underline the base units in your answer.",
+            "marks": 2,
+            "command_word": "Determine",
+            "stem_chain": [
+              "Energy and pressure can both be expressed in SI base units."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 2,
+        "section": "1.1–1.3",
+        "topic": "Physical quantities, units, errors and uncertainties",
+        "gap": "joule written as kg m³ s⁻²; deriving base units"
+      },
+      {
+        "number": 2,
+        "stem": "Fig. 2.1 shows a trolley of mass 0.60 kg on a smooth horizontal table, joined by a light string over a smooth pulley to a hanging mass of 0.20 kg. The system is released from rest.",
+        "total_marks": 7,
+        "items": [
+          {
+            "id": "2(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the acceleration of the trolley.",
+            "marks": 3,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "Fig. 2.1 shows a trolley of mass 0.60 kg on a smooth horizontal table, joined by a light string over a smooth pulley to a hanging mass of 0.20 kg. The system is released from rest."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ m s⁻²",
+            "start_page": 2,
+            "end_page": 2
+          },
+          {
+            "id": "2(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Calculate the tension in the string.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "Fig. 2.1 shows a trolley of mass 0.60 kg on a smooth horizontal table, joined by a light string over a smooth pulley to a hanging mass of 0.20 kg. The system is released from rest."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ N",
+            "start_page": 2,
+            "end_page": 3
+          },
+          {
+            "id": "2(c)",
+            "label_path": [
+              "c"
+            ],
+            "text": "State the direction of the acceleration of the hanging mass and explain why the tension is less than its weight.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "Fig. 2.1 shows a trolley of mass 0.60 kg on a smooth horizontal table, joined by a light string over a smooth pulley to a hanging mass of 0.20 kg. The system is released from rest."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          }
+        ],
+        "figure": {
+          "label": "Fig. 2.1",
+          "kind": "vector",
+          "page": 2
+        },
+        "start_page": 2,
+        "end_page": 3,
+        "section": "3.1",
+        "topic": "Dynamics: Newton's laws, connected bodies, lifts",
+        "gap": "the trolley question: acceleration, tension, direction"
+      },
+      {
+        "number": 3,
+        "stem": "A ball of mass 0.15 kg hits a wall at 8.0 m s⁻¹ and rebounds along the same line at 6.0 m s⁻¹. The contact time is 0.020 s.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "3(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the magnitude of the change in momentum of the ball.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A ball of mass 0.15 kg hits a wall at 8.0 m s⁻¹ and rebounds along the same line at 6.0 m s⁻¹. The contact time is 0.020 s."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ kg m s⁻¹",
+            "start_page": 3,
+            "end_page": 3
+          },
+          {
+            "id": "3(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Calculate the average force exerted by the wall on the ball.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A ball of mass 0.15 kg hits a wall at 8.0 m s⁻¹ and rebounds along the same line at 6.0 m s⁻¹. The contact time is 0.020 s."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ N",
+            "start_page": 3,
+            "end_page": 3
+          }
+        ],
+        "figure": null,
+        "start_page": 3,
+        "end_page": 3,
+        "section": "3.3",
+        "topic": "Momentum",
+        "gap": "change in momentum across a reversal is 2mv-type; F = Δp / Δt"
+      },
+      {
+        "number": 4,
+        "stem": "Fig. 4.1 shows a bar of length 0.60 m pivoted at one end. A force F of 20 N acts at the other end at 30° to the bar.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "4(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the moment of F about the pivot.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "Fig. 4.1 shows a bar of length 0.60 m pivoted at one end. A force F of 20 N acts at the other end at 30° to the bar."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ N m",
+            "start_page": 3,
+            "end_page": 4
+          },
+          {
+            "id": "4(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "State the principle of moments.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "Fig. 4.1 shows a bar of length 0.60 m pivoted at one end. A force F of 20 N acts at the other end at 30° to the bar."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          }
+        ],
+        "figure": {
+          "label": "Fig. 4.1",
+          "kind": "vector",
+          "page": 3
+        },
+        "start_page": 3,
+        "end_page": 4,
+        "section": "4.1–4.2",
+        "topic": "Turning effects of forces; equilibrium",
+        "gap": "moment of an angled force; principle of moments"
+      },
+      {
+        "number": 5,
+        "stem": "A cube of side 0.20 m is held fully submerged in water of density 1000 kg m⁻³, with its top face 0.50 m below the surface.",
+        "total_marks": 5,
+        "items": [
+          {
+            "id": "5(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the pressure difference between the bottom face and the top face.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A cube of side 0.20 m is held fully submerged in water of density 1000 kg m⁻³, with its top face 0.50 m below the surface."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ Pa",
+            "start_page": 4,
+            "end_page": 4
+          },
+          {
+            "id": "5(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Calculate the upthrust on the cube.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A cube of side 0.20 m is held fully submerged in water of density 1000 kg m⁻³, with its top face 0.50 m below the surface."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ N",
+            "start_page": 4,
+            "end_page": 4
+          },
+          {
+            "id": "5(c)",
+            "label_path": [
+              "c"
+            ],
+            "text": "State why the upthrust does not change if the cube is lowered further.",
+            "marks": 1,
+            "command_word": "State",
+            "stem_chain": [
+              "A cube of side 0.20 m is held fully submerged in water of density 1000 kg m⁻³, with its top face 0.50 m below the surface."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          }
+        ],
+        "figure": null,
+        "start_page": 4,
+        "end_page": 4,
+        "section": "4.3",
+        "topic": "Density and pressure; upthrust",
+        "gap": "pressure difference and upthrust from ρgh"
+      },
+      {
+        "number": 6,
+        "stem": "A motor of efficiency 85% lifts a load of mass 120 kg at a constant speed of 0.50 m s⁻¹.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "6(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the input power to the motor.",
+            "marks": 3,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A motor of efficiency 85% lifts a load of mass 120 kg at a constant speed of 0.50 m s⁻¹."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ W",
+            "start_page": 4,
+            "end_page": 4
+          }
+        ],
+        "figure": null,
+        "start_page": 4,
+        "end_page": 4,
+        "section": "5.1–5.2",
+        "topic": "Work, energy, power",
+        "gap": "P = Fv; efficiency = useful output / total input"
+      },
+      {
+        "number": 7,
+        "stem": "A small loudspeaker is a point source of sound. At 3.0 m the intensity is 0.40 W m⁻².",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "7(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the intensity at 6.0 m.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A small loudspeaker is a point source of sound. At 3.0 m the intensity is 0.40 W m⁻²."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ W m⁻²",
+            "start_page": 5,
+            "end_page": 5
+          },
+          {
+            "id": "7(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "The amplitude of the wave at 3.0 m is 2.0 mm. Calculate the amplitude at 6.0 m.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A small loudspeaker is a point source of sound. At 3.0 m the intensity is 0.40 W m⁻²."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ mm",
+            "start_page": 5,
+            "end_page": 5
+          }
+        ],
+        "figure": null,
+        "start_page": 4,
+        "end_page": 5,
+        "section": "7.1–7.3",
+        "topic": "Waves",
+        "gap": "intensity ∝ amplitude² and ∝ 1/r²"
+      },
+      {
+        "number": 8,
+        "stem": "In a double-slit experiment the slit separation is 0.30 mm and the screen is 1.50 m from the slits. The distance across six bright fringes (five fringe spacings) is 15.0 mm.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "8(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the fringe spacing.",
+            "marks": 1,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "In a double-slit experiment the slit separation is 0.30 mm and the screen is 1.50 m from the slits. The distance across six bright fringes (five fringe spacings) is 15.0 mm."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ mm",
+            "start_page": 5,
+            "end_page": 5
+          },
+          {
+            "id": "8(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Calculate the wavelength of the light.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "In a double-slit experiment the slit separation is 0.30 mm and the screen is 1.50 m from the slits. The distance across six bright fringes (five fringe spacings) is 15.0 mm."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ m",
+            "start_page": 5,
+            "end_page": 5
+          }
+        ],
+        "figure": null,
+        "start_page": 5,
+        "end_page": 5,
+        "section": "8.1–8.4",
+        "topic": "Superposition",
+        "gap": "λ = ax / D with each symbol pinned"
+      },
+      {
+        "number": 9,
+        "stem": "A wire X of diameter d carries a current I. Wire Y is made of the same material and has diameter 2d. It carries the same current.",
+        "total_marks": 2,
+        "items": [
+          {
+            "id": "9(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Determine the ratio drift velocity in X : drift velocity in Y.",
+            "marks": 2,
+            "command_word": "Determine",
+            "stem_chain": [
+              "A wire X of diameter d carries a current I. Wire Y is made of the same material and has diameter 2d. It carries the same current."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          }
+        ],
+        "figure": null,
+        "start_page": 5,
+        "end_page": 5,
+        "section": "9.1–9.3",
+        "topic": "Current electricity",
+        "gap": "I = Anvq: which quantity changes"
+      },
+      {
+        "number": 10,
+        "stem": "A circuit contains a junction where currents of 2.0 A and 3.0 A enter and a current I leaves.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "10(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State Kirchhoff's first law and use it to find I.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "A circuit contains a junction where currents of 2.0 A and 3.0 A enter and a current I leaves."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 6
+          },
+          {
+            "id": "10(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "State Kirchhoff's second law.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "A circuit contains a junction where currents of 2.0 A and 3.0 A enter and a current I leaves."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 6,
+            "end_page": 6
+          }
+        ],
+        "figure": null,
+        "start_page": 5,
+        "end_page": 6,
+        "section": "10.1–10.3",
+        "topic": "D.C. circuits",
+        "gap": "Kirchhoff's laws stated correctly"
+      }
+    ]
+  },
+  "mark_scheme": {
+    "file": "9702_dt_written_01_ms.pdf",
+    "page_count": 3,
+    "format": "phys_marks_codes",
+    "columns": [
+      "Question",
+      "Answer",
+      "Marks"
+    ],
+    "total_marks": 40,
+    "rows": [
+      {
+        "id": "1(a)",
+        "marks": 2,
+        "answer_lines": [
+          "energy = force × distance and force = mass × acceleration, so N = kg m s⁻²",
+          "J = N m = (kg m s⁻²) × m = kg m² s⁻²"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "1(b)",
+        "marks": 2,
+        "answer_lines": [
+          "p = F / A = (kg m s⁻²) / m²",
+          "base units are kg m⁻¹ s⁻²"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "2(a)",
+        "marks": 3,
+        "answer_lines": [
+          "hanging mass: mg − T = ma; trolley: T = Ma",
+          "a = mg / (M + m) = 0.20 × 9.81 / 0.80",
+          "a = 2.5 m s⁻²"
+        ],
+        "mark_codes": [
+          "C1",
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "2(b)",
+        "marks": 2,
+        "answer_lines": [
+          "T = Ma = 0.60 × 2.45",
+          "T = 1.5 N"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "2(c)",
+        "marks": 2,
+        "answer_lines": [
+          "downwards",
+          "resultant force is downwards so weight > tension"
+        ],
+        "mark_codes": [
+          "B1",
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "3(a)",
+        "marks": 2,
+        "answer_lines": [
+          "Δp = 0.15 × (8.0 + 6.0)",
+          "Δp = 2.1 kg m s⁻¹"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "3(b)",
+        "marks": 2,
+        "answer_lines": [
+          "F = Δp / Δt = 2.1 / 0.020",
+          "F = 100 N"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "4(a)",
+        "marks": 2,
+        "answer_lines": [
+          "perpendicular component of F = 20 sin 30°",
+          "moment = 20 × sin 30° × 0.60 = 6.0 N m"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "4(b)",
+        "marks": 2,
+        "answer_lines": [
+          "for a body in equilibrium the sum of the clockwise moments about any point",
+          "equals the sum of the anticlockwise moments about the same point"
+        ],
+        "mark_codes": [
+          "B1",
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "5(a)",
+        "marks": 2,
+        "answer_lines": [
+          "Δp = ρgΔh = 1000 × 9.81 × 0.20",
+          "Δp = 1960 Pa"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "5(b)",
+        "marks": 2,
+        "answer_lines": [
+          "F = ΔpA = 1962 × 0.20²",
+          "F = 78 N"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "5(c)",
+        "marks": 1,
+        "answer_lines": [
+          "the pressure difference between the faces depends only on the height of the cube, not its depth"
+        ],
+        "mark_codes": [
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "6(a)",
+        "marks": 3,
+        "answer_lines": [
+          "useful power = Fv = 120 × 9.81 × 0.50",
+          "= 589 W",
+          "input power = 589 / 0.85 = 690 W"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "7(a)",
+        "marks": 2,
+        "answer_lines": [
+          "I ∝ 1/r², distance doubled",
+          "I = 0.40 / 4 = 0.10 W m⁻²"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "7(b)",
+        "marks": 2,
+        "answer_lines": [
+          "I ∝ amplitude²",
+          "amplitude halves, so 1.0 mm"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "8(a)",
+        "marks": 1,
+        "answer_lines": [
+          "x = 15.0 / 5 = 3.0 mm"
+        ],
+        "mark_codes": [
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "8(b)",
+        "marks": 2,
+        "answer_lines": [
+          "λ = ax / D = 0.30 × 10⁻³ × 3.0 × 10⁻³ / 1.50",
+          "λ = 6.0 × 10⁻⁷ m"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "9(a)",
+        "marks": 2,
+        "answer_lines": [
+          "I = Anvq with n and q the same so v ∝ 1 / A",
+          "A ∝ d² so ratio = 4 : 1"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "10(a)",
+        "marks": 2,
+        "answer_lines": [
+          "the sum of the currents into a junction equals the sum of the currents out of it",
+          "I = 5.0 A"
+        ],
+        "mark_codes": [
+          "B1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "10(b)",
+        "marks": 2,
+        "answer_lines": [
+          "round a closed loop the sum of the e.m.f.s equals the sum of the p.d.s",
+          "(conservation of energy)"
+        ],
+        "mark_codes": [
+          "B1",
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 3
+      }
+    ]
+  },
+  "noise_strings": [
+    "SYNTHETIC FIXTURE - not a Cambridge paper",
+    "9702 doubt-topic bank - written 01",
+    "[Turn over",
+    "<page number>",
+    "[Total: n]",
+    "answer = ........"
+  ]
+}

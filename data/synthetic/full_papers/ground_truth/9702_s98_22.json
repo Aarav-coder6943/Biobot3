@@ -1,0 +1,1187 @@
+{
+  "paper_id": "9702_s98_22",
+  "synthetic": true,
+  "subject": "physics",
+  "syllabus": "9702",
+  "component": "22",
+  "paper_type": "written",
+  "series": "s",
+  "year": 2098,
+  "question_paper": {
+    "file": "9702_s98_qp_22.pdf",
+    "page_count": 8,
+    "total_marks": 59,
+    "questions": [
+      {
+        "number": 1,
+        "stem": "Energy and pressure can both be expressed in SI base units.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "1(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Show that the SI base units of the joule are kg m² s⁻².",
+            "marks": 2,
+            "command_word": "Show",
+            "stem_chain": [
+              "Energy and pressure can both be expressed in SI base units."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          },
+          {
+            "id": "1(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Determine the SI base units of pressure. Underline the base units in your answer.",
+            "marks": 2,
+            "command_word": "Determine",
+            "stem_chain": [
+              "Energy and pressure can both be expressed in SI base units."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 2,
+        "section": "1.1–1.3",
+        "topic": "Physical quantities, units, errors and uncertainties",
+        "gap": "joule written as kg m³ s⁻²; deriving base units"
+      },
+      {
+        "number": 2,
+        "stem": "The resistivity ρ of a wire is found using ρ = πRd² / 4L. The measured values are R = (12.0 ± 0.3) Ω, d = (0.50 ± 0.01) mm and L = (1.000 ± 0.002) m.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "2(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the percentage uncertainty in ρ.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "The resistivity ρ of a wire is found using ρ = πRd² / 4L. The measured values are R = (12.0 ± 0.3) Ω, d = (0.50 ± 0.01) mm and L = (1.000 ± 0.002) m."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ %",
+            "start_page": 2,
+            "end_page": 2
+          },
+          {
+            "id": "2(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Calculate ρ and state its absolute uncertainty.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "The resistivity ρ of a wire is found using ρ = πRd² / 4L. The measured values are R = (12.0 ± 0.3) Ω, d = (0.50 ± 0.01) mm and L = (1.000 ± 0.002) m."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ Ω m",
+            "start_page": 2,
+            "end_page": 2
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 2,
+        "section": "1.1–1.3",
+        "topic": "Physical quantities, units, errors and uncertainties",
+        "gap": "percentage uncertainties: products, powers, every quantity"
+      },
+      {
+        "number": 3,
+        "stem": "A lift carries a passenger of mass 70 kg. The lift is moving upwards and is slowing down with a deceleration of 1.2 m s⁻².",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "3(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State the direction of the acceleration of the lift.",
+            "marks": 1,
+            "command_word": "State",
+            "stem_chain": [
+              "A lift carries a passenger of mass 70 kg. The lift is moving upwards and is slowing down with a deceleration of 1.2 m s⁻²."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          },
+          {
+            "id": "3(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Calculate the force of the floor on the passenger.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A lift carries a passenger of mass 70 kg. The lift is moving upwards and is slowing down with a deceleration of 1.2 m s⁻²."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ N",
+            "start_page": 2,
+            "end_page": 2
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 3,
+        "section": "3.1",
+        "topic": "Dynamics: Newton's laws, connected bodies, lifts",
+        "gap": "lift: direction of the acceleration decides T = m(g ∓ a)"
+      },
+      {
+        "number": 4,
+        "stem": "A book rests on a horizontal table.",
+        "total_marks": 2,
+        "items": [
+          {
+            "id": "4(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State the Newton's third law pair of the weight of the book.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "A book rests on a horizontal table."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          }
+        ],
+        "figure": null,
+        "start_page": 3,
+        "end_page": 3,
+        "section": "3.1",
+        "topic": "Dynamics: Newton's laws, connected bodies, lifts",
+        "gap": "Newton's third law pairs (forces on different bodies)"
+      },
+      {
+        "number": 5,
+        "stem": "A 2.0 kg mass moving at 3.0 m s⁻¹ collides head-on with a stationary 1.0 kg mass. Afterwards the speeds are 1.0 m s⁻¹ and 4.0 m s⁻¹ in the original direction.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "5(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State what is meant by an elastic collision.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "A 2.0 kg mass moving at 3.0 m s⁻¹ collides head-on with a stationary 1.0 kg mass. Afterwards the speeds are 1.0 m s⁻¹ and 4.0 m s⁻¹ in the original direction."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          },
+          {
+            "id": "5(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Show that the collision is elastic.",
+            "marks": 2,
+            "command_word": "Show",
+            "stem_chain": [
+              "A 2.0 kg mass moving at 3.0 m s⁻¹ collides head-on with a stationary 1.0 kg mass. Afterwards the speeds are 1.0 m s⁻¹ and 4.0 m s⁻¹ in the original direction."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          }
+        ],
+        "figure": null,
+        "start_page": 3,
+        "end_page": 3,
+        "section": "3.3",
+        "topic": "Momentum",
+        "gap": "elastic collision test"
+      },
+      {
+        "number": 6,
+        "stem": "Fig. 6.1 shows a bar of length 0.60 m pivoted at one end. A force F of 20 N acts at the other end at 30° to the bar.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "6(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the moment of F about the pivot.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "Fig. 6.1 shows a bar of length 0.60 m pivoted at one end. A force F of 20 N acts at the other end at 30° to the bar."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ N m",
+            "start_page": 4,
+            "end_page": 4
+          },
+          {
+            "id": "6(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "State the principle of moments.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "Fig. 6.1 shows a bar of length 0.60 m pivoted at one end. A force F of 20 N acts at the other end at 30° to the bar."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          }
+        ],
+        "figure": {
+          "label": "Fig. 6.1",
+          "kind": "vector",
+          "page": 4
+        },
+        "start_page": 4,
+        "end_page": 4,
+        "section": "4.1–4.2",
+        "topic": "Turning effects of forces; equilibrium",
+        "gap": "moment of an angled force; principle of moments"
+      },
+      {
+        "number": 7,
+        "stem": "A uniform rod is hung from a pivot above its centre and allowed to come to rest.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "7(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State what is meant by the centre of gravity of a body.",
+            "marks": 1,
+            "command_word": "State",
+            "stem_chain": [
+              "A uniform rod is hung from a pivot above its centre and allowed to come to rest."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          },
+          {
+            "id": "7(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Explain why the centre of gravity of a freely hanging body is vertically below the pivot.",
+            "marks": 2,
+            "command_word": "Explain",
+            "stem_chain": [
+              "A uniform rod is hung from a pivot above its centre and allowed to come to rest."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          }
+        ],
+        "figure": null,
+        "start_page": 4,
+        "end_page": 4,
+        "section": "4.1–4.2",
+        "topic": "Turning effects of forces; equilibrium",
+        "gap": "centre of gravity: definition and where it sits"
+      },
+      {
+        "number": 8,
+        "stem": "A block of height h and horizontal cross-sectional area A is fully submerged in a fluid of density ρ.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "8(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Explain how the pressure difference in the fluid gives rise to an upthrust on the block.",
+            "marks": 3,
+            "command_word": "Explain",
+            "stem_chain": [
+              "A block of height h and horizontal cross-sectional area A is fully submerged in a fluid of density ρ."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          }
+        ],
+        "figure": null,
+        "start_page": 5,
+        "end_page": 5,
+        "section": "4.3",
+        "topic": "Density and pressure; upthrust",
+        "gap": "upthrust derived from the pressure difference top-to-bottom"
+      },
+      {
+        "number": 9,
+        "stem": "A car has kinetic energy 250 kJ at a speed of 15 m s⁻¹.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "9(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the speed of the car when its kinetic energy is 1.0 MJ.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A car has kinetic energy 250 kJ at a speed of 15 m s⁻¹."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ m s⁻¹",
+            "start_page": 5,
+            "end_page": 5
+          },
+          {
+            "id": "9(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "A skydiver at terminal velocity has balanced forces. Explain why this does not mean that the speed is zero.",
+            "marks": 2,
+            "command_word": "Explain",
+            "stem_chain": [
+              "A car has kinetic energy 250 kJ at a speed of 15 m s⁻¹."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          }
+        ],
+        "figure": null,
+        "start_page": 5,
+        "end_page": 5,
+        "section": "5.1–5.2",
+        "topic": "Work, energy, power",
+        "gap": "KE ∝ v² (square-root rule); forces balanced ≠ speed zero"
+      },
+      {
+        "number": 10,
+        "stem": "A wire of diameter 0.60 mm and original length 2.5 m extends by 1.5 mm when a force of 30 N is applied.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "10(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the stress in the wire.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A wire of diameter 0.60 mm and original length 2.5 m extends by 1.5 mm when a force of 30 N is applied."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ Pa",
+            "start_page": 5,
+            "end_page": 5
+          },
+          {
+            "id": "10(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Calculate the strain.",
+            "marks": 1,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A wire of diameter 0.60 mm and original length 2.5 m extends by 1.5 mm when a force of 30 N is applied."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          },
+          {
+            "id": "10(c)",
+            "label_path": [
+              "c"
+            ],
+            "text": "Calculate the Young modulus of the material.",
+            "marks": 1,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A wire of diameter 0.60 mm and original length 2.5 m extends by 1.5 mm when a force of 30 N is applied."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ Pa",
+            "start_page": 6,
+            "end_page": 6
+          }
+        ],
+        "figure": null,
+        "start_page": 5,
+        "end_page": 6,
+        "section": "6.1–6.2",
+        "topic": "Deformation of solids",
+        "gap": "stress area from the diameter; strain = extension / original length"
+      },
+      {
+        "number": 11,
+        "stem": "A small loudspeaker is a point source of sound. At 3.0 m the intensity is 0.40 W m⁻².",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "11(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the intensity at 6.0 m.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A small loudspeaker is a point source of sound. At 3.0 m the intensity is 0.40 W m⁻²."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ W m⁻²",
+            "start_page": 6,
+            "end_page": 6
+          },
+          {
+            "id": "11(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "The amplitude of the wave at 3.0 m is 2.0 mm. Calculate the amplitude at 6.0 m.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A small loudspeaker is a point source of sound. At 3.0 m the intensity is 0.40 W m⁻²."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ mm",
+            "start_page": 6,
+            "end_page": 6
+          }
+        ],
+        "figure": null,
+        "start_page": 6,
+        "end_page": 6,
+        "section": "7.1–7.3",
+        "topic": "Waves",
+        "gap": "intensity ∝ amplitude² and ∝ 1/r²"
+      },
+      {
+        "number": 12,
+        "stem": "Light of frequency 5.0 × 10¹⁴ Hz passes from air into glass.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "12(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State and explain which of frequency, speed and wavelength change.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "Light of frequency 5.0 × 10¹⁴ Hz passes from air into glass."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 6,
+            "end_page": 6
+          },
+          {
+            "id": "12(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "State what is meant by polarisation and which type of wave can be polarised.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "Light of frequency 5.0 × 10¹⁴ Hz passes from air into glass."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 6,
+            "end_page": 6
+          }
+        ],
+        "figure": null,
+        "start_page": 6,
+        "end_page": 6,
+        "section": "7.1–7.3",
+        "topic": "Waves",
+        "gap": "frequency from the source, speed from the medium; polarisation"
+      },
+      {
+        "number": 13,
+        "stem": "In a double-slit experiment the fringe spacing is 2.4 mm.",
+        "total_marks": 2,
+        "items": [
+          {
+            "id": "13(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the distance between the second dark fringe on one side of the central maximum and the second dark fringe on the other side.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "In a double-slit experiment the fringe spacing is 2.4 mm."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ mm",
+            "start_page": 6,
+            "end_page": 7
+          }
+        ],
+        "figure": null,
+        "start_page": 6,
+        "end_page": 7,
+        "section": "8.1–8.4",
+        "topic": "Superposition",
+        "gap": "dark fringes at (n + ½)x on both sides of the centre"
+      },
+      {
+        "number": 14,
+        "stem": "A copper wire of length 5.0 m and diameter 0.80 mm has resistivity 1.7 × 10⁻⁸ Ω m.",
+        "total_marks": 2,
+        "items": [
+          {
+            "id": "14(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the resistance of the wire.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A copper wire of length 5.0 m and diameter 0.80 mm has resistivity 1.7 × 10⁻⁸ Ω m."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ Ω",
+            "start_page": 7,
+            "end_page": 7
+          }
+        ],
+        "figure": null,
+        "start_page": 7,
+        "end_page": 7,
+        "section": "9.1–9.3",
+        "topic": "Current electricity",
+        "gap": "R = ρL/A with the area from a diameter"
+      },
+      {
+        "number": 15,
+        "stem": "Two resistors of 12 Ω and 4.0 Ω are connected first in series and then in parallel across the same cell.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "15(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Determine the ratio power in 12 Ω resistor : power in 4.0 Ω resistor when they are in series.",
+            "marks": 2,
+            "command_word": "Determine",
+            "stem_chain": [
+              "Two resistors of 12 Ω and 4.0 Ω are connected first in series and then in parallel across the same cell."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 7,
+            "end_page": 7
+          },
+          {
+            "id": "15(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Determine the same ratio when they are in parallel.",
+            "marks": 2,
+            "command_word": "Determine",
+            "stem_chain": [
+              "Two resistors of 12 Ω and 4.0 Ω are connected first in series and then in parallel across the same cell."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 7,
+            "end_page": 7
+          }
+        ],
+        "figure": null,
+        "start_page": 7,
+        "end_page": 7,
+        "section": "9.1–9.3",
+        "topic": "Current electricity",
+        "gap": "power ratios with the right quantity held constant"
+      },
+      {
+        "number": 16,
+        "stem": "A circuit contains a junction where currents of 2.0 A and 3.0 A enter and a current I leaves.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "16(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State Kirchhoff's first law and use it to find I.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "A circuit contains a junction where currents of 2.0 A and 3.0 A enter and a current I leaves."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 7,
+            "end_page": 7
+          },
+          {
+            "id": "16(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "State Kirchhoff's second law.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "A circuit contains a junction where currents of 2.0 A and 3.0 A enter and a current I leaves."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 7,
+            "end_page": 8
+          }
+        ],
+        "figure": null,
+        "start_page": 7,
+        "end_page": 8,
+        "section": "10.1–10.3",
+        "topic": "D.C. circuits",
+        "gap": "Kirchhoff's laws stated correctly"
+      },
+      {
+        "number": 17,
+        "stem": "In the α-particle scattering experiment most α-particles pass through a thin gold foil undeviated and a very small fraction are deflected through more than 90°.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "17(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State the two conclusions about the atom that can be drawn from these observations.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "In the α-particle scattering experiment most α-particles pass through a thin gold foil undeviated and a very small fraction are deflected through more than 90°."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 8,
+            "end_page": 8
+          },
+          {
+            "id": "17(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "State how the energy spectrum of β particles differs from that of α particles and what this shows.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "In the α-particle scattering experiment most α-particles pass through a thin gold foil undeviated and a very small fraction are deflected through more than 90°."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 8,
+            "end_page": 8
+          }
+        ],
+        "figure": null,
+        "start_page": 8,
+        "end_page": 8,
+        "section": "11.1–11.2",
+        "topic": "Particle and nuclear physics",
+        "gap": "Rutherford scattering conclusions as both halves; α discrete, β continuous"
+      }
+    ]
+  },
+  "mark_scheme": {
+    "file": "9702_s98_ms_22.pdf",
+    "page_count": 3,
+    "format": "phys_marks_codes",
+    "columns": [
+      "Question",
+      "Answer",
+      "Marks"
+    ],
+    "total_marks": 59,
+    "rows": [
+      {
+        "id": "1(a)",
+        "marks": 2,
+        "answer_lines": [
+          "energy = force × distance and force = mass × acceleration, so N = kg m s⁻²",
+          "J = N m = (kg m s⁻²) × m = kg m² s⁻²"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "1(b)",
+        "marks": 2,
+        "answer_lines": [
+          "p = F / A = (kg m s⁻²) / m²",
+          "base units are kg m⁻¹ s⁻²"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "2(a)",
+        "marks": 2,
+        "answer_lines": [
+          "%R = 2.5%, %d = 2.0% so 4.0% for d², %L = 0.2%",
+          "total = 6.7% (allow 6.7% to 7%)"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "2(b)",
+        "marks": 2,
+        "answer_lines": [
+          "ρ = π × 12.0 × (0.50 × 10⁻³)² / (4 × 1.000) = 2.36 × 10⁻⁶ Ω m",
+          "absolute uncertainty = 6.7% of ρ = 2 × 10⁻⁷ Ω m"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "3(a)",
+        "marks": 1,
+        "answer_lines": [
+          "downwards"
+        ],
+        "mark_codes": [
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "3(b)",
+        "marks": 2,
+        "answer_lines": [
+          "mg − R = ma",
+          "R = 70 × (9.81 − 1.2) = 600 N"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "4(a)",
+        "marks": 2,
+        "answer_lines": [
+          "the (gravitational) force of the book on the Earth",
+          "equal in magnitude, opposite in direction and of the same type"
+        ],
+        "mark_codes": [
+          "B1",
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "5(a)",
+        "marks": 2,
+        "answer_lines": [
+          "total kinetic energy is conserved",
+          "relative speed of approach = relative speed of separation"
+        ],
+        "mark_codes": [
+          "B1",
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "5(b)",
+        "marks": 2,
+        "answer_lines": [
+          "momentum: 6.0 = 2.0 × 1.0 + 1.0 × 4.0 (conserved)",
+          "KE before 9.0 J, KE after ½ × 2.0 × 1.0² + ½ × 1.0 × 4.0² = 9.0 J (equal)"
+        ],
+        "mark_codes": [
+          "B1",
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "6(a)",
+        "marks": 2,
+        "answer_lines": [
+          "perpendicular component of F = 20 sin 30°",
+          "moment = 20 × sin 30° × 0.60 = 6.0 N m"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "6(b)",
+        "marks": 2,
+        "answer_lines": [
+          "for a body in equilibrium the sum of the clockwise moments about any point",
+          "equals the sum of the anticlockwise moments about the same point"
+        ],
+        "mark_codes": [
+          "B1",
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "7(a)",
+        "marks": 1,
+        "answer_lines": [
+          "the point at which the (entire) weight of the body may be considered to act"
+        ],
+        "mark_codes": [
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "7(b)",
+        "marks": 2,
+        "answer_lines": [
+          "for equilibrium the moment of the weight about the pivot must be zero",
+          "so the line of action of the weight passes through the pivot"
+        ],
+        "mark_codes": [
+          "B1",
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "8(a)",
+        "marks": 3,
+        "answer_lines": [
+          "pressure increases with depth so pressure on bottom face > pressure on top face",
+          "force on bottom face greater than on top face so resultant upward force",
+          "resultant = ρghA = weight of fluid displaced"
+        ],
+        "mark_codes": [
+          "B1",
+          "B1",
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "9(a)",
+        "marks": 2,
+        "answer_lines": [
+          "KE ∝ v², energy × 4 so speed × 2",
+          "v = 30 m s⁻¹"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "9(b)",
+        "marks": 2,
+        "answer_lines": [
+          "balanced forces give zero resultant force so zero acceleration",
+          "the velocity is constant (not zero)"
+        ],
+        "mark_codes": [
+          "B1",
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "10(a)",
+        "marks": 2,
+        "answer_lines": [
+          "A = πd²/4 = 2.83 × 10⁻⁷ m²",
+          "stress = F / A = 1.06 × 10⁸ Pa"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "10(b)",
+        "marks": 1,
+        "answer_lines": [
+          "strain = 1.5 × 10⁻³ / 2.5 = 6.0 × 10⁻⁴"
+        ],
+        "mark_codes": [
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "10(c)",
+        "marks": 1,
+        "answer_lines": [
+          "E = stress / strain = 1.8 × 10¹¹ Pa"
+        ],
+        "mark_codes": [
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "11(a)",
+        "marks": 2,
+        "answer_lines": [
+          "I ∝ 1/r², distance doubled",
+          "I = 0.40 / 4 = 0.10 W m⁻²"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "11(b)",
+        "marks": 2,
+        "answer_lines": [
+          "I ∝ amplitude²",
+          "amplitude halves, so 1.0 mm"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "12(a)",
+        "marks": 2,
+        "answer_lines": [
+          "frequency is unchanged because it is set by the source",
+          "speed and wavelength decrease (speed depends on the medium; λ = v / f)"
+        ],
+        "mark_codes": [
+          "B1",
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "12(b)",
+        "marks": 2,
+        "answer_lines": [
+          "oscillations restricted to one direction / plane (perpendicular to the direction of travel)",
+          "only transverse waves"
+        ],
+        "mark_codes": [
+          "B1",
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "13(a)",
+        "marks": 2,
+        "answer_lines": [
+          "second dark fringe is 1.5 fringe spacings from the centre",
+          "separation = 2 × 1.5 × 2.4 = 7.2 mm"
+        ],
+        "mark_codes": [
+          "B1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "14(a)",
+        "marks": 2,
+        "answer_lines": [
+          "A = π(0.80 × 10⁻³)² / 4 = 5.0 × 10⁻⁷ m²",
+          "R = ρL / A = 0.17 Ω"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "15(a)",
+        "marks": 2,
+        "answer_lines": [
+          "same current so P ∝ R (P = I²R)",
+          "ratio = 3 : 1"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "15(b)",
+        "marks": 2,
+        "answer_lines": [
+          "same p.d. so P ∝ 1/R (P = V²/R)",
+          "ratio = 1 : 3"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "16(a)",
+        "marks": 2,
+        "answer_lines": [
+          "the sum of the currents into a junction equals the sum of the currents out of it",
+          "I = 5.0 A"
+        ],
+        "mark_codes": [
+          "B1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "16(b)",
+        "marks": 2,
+        "answer_lines": [
+          "round a closed loop the sum of the e.m.f.s equals the sum of the p.d.s",
+          "(conservation of energy)"
+        ],
+        "mark_codes": [
+          "B1",
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "17(a)",
+        "marks": 2,
+        "answer_lines": [
+          "most of the atom is empty space",
+          "the nucleus is small, dense and positively charged"
+        ],
+        "mark_codes": [
+          "B1",
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "17(b)",
+        "marks": 2,
+        "answer_lines": [
+          "α particles have discrete energies; β particles have a continuous range of energies",
+          "another particle (neutrino) shares the energy"
+        ],
+        "mark_codes": [
+          "B1",
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 3
+      }
+    ]
+  },
+  "noise_strings": [
+    "SYNTHETIC FIXTURE - not a Cambridge paper",
+    "9702/22/M/J/98",
+    "[Turn over",
+    "<page number>",
+    "[Total: n]",
+    "answer = ........"
+  ]
+}

@@ -1,0 +1,301 @@
+subject,paper_type,paper_id,question,section,section_title,gap,marks,has_figure,qp_file,ms_file,start_page
+biology,mcq,9700_dt_mcq_01,1,1,Cell structure: microtubules and centrioles,microtubules are made of tubulin,1,,9700_dt_mcq_01_qp.pdf,9700_dt_mcq_01_ms.pdf,2
+biology,mcq,9700_dt_mcq_01,2,2,"Biological molecules: amino acids, peptide bond, protein structure",four groups on the central carbon,1,,9700_dt_mcq_01_qp.pdf,9700_dt_mcq_01_ms.pdf,2
+biology,mcq,9700_dt_mcq_01,3,2,"Biological molecules: amino acids, peptide bond, protein structure",haemoglobin has four polypeptide chains,1,,9700_dt_mcq_01_qp.pdf,9700_dt_mcq_01_ms.pdf,2
+biology,mcq,9700_dt_mcq_01,4,6.1,DNA replication,semi-conservative replication,1,,9700_dt_mcq_01_qp.pdf,9700_dt_mcq_01_ms.pdf,2
+biology,mcq,9700_dt_mcq_01,5,6.1,DNA replication,DNA polymerase forms phosphodiester bonds,1,,9700_dt_mcq_01_qp.pdf,9700_dt_mcq_01_ms.pdf,2
+biology,mcq,9700_dt_mcq_01,6,6.1,DNA replication,C–G pairs have three hydrogen bonds,1,,9700_dt_mcq_01_qp.pdf,9700_dt_mcq_01_ms.pdf,2
+biology,mcq,9700_dt_mcq_01,7,8.1,Haemoglobin and oxygen transport,reading the dissociation curve,1,yes,9700_dt_mcq_01_qp.pdf,9700_dt_mcq_01_ms.pdf,3
+biology,mcq,9700_dt_mcq_01,8,8.1,Haemoglobin and oxygen transport,cooperative binding gives the S-shape,1,,9700_dt_mcq_01_qp.pdf,9700_dt_mcq_01_ms.pdf,3
+biology,mcq,9700_dt_mcq_01,9,8.2,Carbon dioxide transport and the chloride shift,most CO₂ is carried as hydrogencarbonate,1,,9700_dt_mcq_01_qp.pdf,9700_dt_mcq_01_ms.pdf,3
+biology,mcq,9700_dt_mcq_01,10,8.2,Carbon dioxide transport and the chloride shift,H⁺ is buffered by haemoglobin (pH does not rise),1,,9700_dt_mcq_01_qp.pdf,9700_dt_mcq_01_ms.pdf,4
+biology,mcq,9700_dt_mcq_01,11,8.3,Structure of the heart and blood vessels,left ventricle is thicker for higher pressure,1,,9700_dt_mcq_01_qp.pdf,9700_dt_mcq_01_ms.pdf,4
+biology,mcq,9700_dt_mcq_01,12,8.3,Structure of the heart and blood vessels,tendinous cords stop the valves inverting,1,,9700_dt_mcq_01_qp.pdf,9700_dt_mcq_01_ms.pdf,4
+biology,mcq,9700_dt_mcq_01,13,8.4,The cardiac cycle,first heart sound,1,,9700_dt_mcq_01_qp.pdf,9700_dt_mcq_01_ms.pdf,4
+biology,mcq,9700_dt_mcq_01,14,8.4,The cardiac cycle,atrial systole pushes blood through open AV valves,1,,9700_dt_mcq_01_qp.pdf,9700_dt_mcq_01_ms.pdf,4
+biology,mcq,9700_dt_mcq_01,15,8.5,Control of the heartbeat,AVN delay,1,,9700_dt_mcq_01_qp.pdf,9700_dt_mcq_01_ms.pdf,4
+biology,mcq,9700_dt_mcq_01,16,10.1,Infectious diseases: malaria and cholera,malaria vector,1,,9700_dt_mcq_01_qp.pdf,9700_dt_mcq_01_ms.pdf,5
+biology,mcq,9700_dt_mcq_01,17,10.1,Infectious diseases: malaria and cholera,cholera transmission is faecal–oral,1,,9700_dt_mcq_01_qp.pdf,9700_dt_mcq_01_ms.pdf,5
+biology,mcq,9700_dt_mcq_01,18,10.1,Infectious diseases: malaria and cholera,ORS works by co-transport,1,,9700_dt_mcq_01_qp.pdf,9700_dt_mcq_01_ms.pdf,5
+biology,mcq,9700_dt_mcq_01,19,11.1,Phagocytes and the non-specific response,chemotaxis,1,,9700_dt_mcq_01_qp.pdf,9700_dt_mcq_01_ms.pdf,5
+biology,mcq,9700_dt_mcq_01,20,11.1,Phagocytes and the non-specific response,neutrophils are short-lived,1,,9700_dt_mcq_01_qp.pdf,9700_dt_mcq_01_ms.pdf,5
+biology,mcq,9700_dt_mcq_01,21,11.2,Lymphocytes and antibodies,B cells become plasma cells and memory cells,1,,9700_dt_mcq_01_qp.pdf,9700_dt_mcq_01_ms.pdf,5
+biology,mcq,9700_dt_mcq_01,22,11.2,Lymphocytes and antibodies,cytotoxic T cells kill infected cells,1,,9700_dt_mcq_01_qp.pdf,9700_dt_mcq_01_ms.pdf,6
+biology,mcq,9700_dt_mcq_01,23,11.2,Lymphocytes and antibodies,secondary response relies on memory cells,1,,9700_dt_mcq_01_qp.pdf,9700_dt_mcq_01_ms.pdf,6
+biology,mcq,9700_dt_mcq_01,24,11.3,"Types of immunity, vaccination and herd immunity",artificial active immunity,1,,9700_dt_mcq_01_qp.pdf,9700_dt_mcq_01_ms.pdf,6
+biology,mcq,9700_dt_mcq_01,25,11.3,"Types of immunity, vaccination and herd immunity",herd immunity,1,,9700_dt_mcq_01_qp.pdf,9700_dt_mcq_01_ms.pdf,6
+biology,mcq,9700_dt_mcq_02,1,1,Cell structure: microtubules and centrioles,centrioles organise the spindle,1,,9700_dt_mcq_02_qp.pdf,9700_dt_mcq_02_ms.pdf,2
+biology,mcq,9700_dt_mcq_02,2,2,"Biological molecules: amino acids, peptide bond, protein structure","peptide bond: condensation, water removed",1,,9700_dt_mcq_02_qp.pdf,9700_dt_mcq_02_ms.pdf,2
+biology,mcq,9700_dt_mcq_02,3,2,"Biological molecules: amino acids, peptide bond, protein structure",haem is a prosthetic group,1,,9700_dt_mcq_02_qp.pdf,9700_dt_mcq_02_ms.pdf,2
+biology,mcq,9700_dt_mcq_02,4,6.1,DNA replication,helicase breaks hydrogen bonds,1,,9700_dt_mcq_02_qp.pdf,9700_dt_mcq_02_ms.pdf,2
+biology,mcq,9700_dt_mcq_02,5,6.1,DNA replication,base-pairing rules: A = T and G + C = 100 − 2T,1,,9700_dt_mcq_02_qp.pdf,9700_dt_mcq_02_ms.pdf,2
+biology,mcq,9700_dt_mcq_02,6,8.1,Haemoglobin and oxygen transport,the Bohr effect,1,,9700_dt_mcq_02_qp.pdf,9700_dt_mcq_02_ms.pdf,2
+biology,mcq,9700_dt_mcq_02,7,8.1,Haemoglobin and oxygen transport,"myoglobin: higher affinity, releases only at very low pO₂",1,yes,9700_dt_mcq_02_qp.pdf,9700_dt_mcq_02_ms.pdf,3
+biology,mcq,9700_dt_mcq_02,8,8.2,Carbon dioxide transport and the chloride shift,carbonic anhydrase,1,,9700_dt_mcq_02_qp.pdf,9700_dt_mcq_02_ms.pdf,3
+biology,mcq,9700_dt_mcq_02,9,8.2,Carbon dioxide transport and the chloride shift,the chloride shift,1,,9700_dt_mcq_02_qp.pdf,9700_dt_mcq_02_ms.pdf,3
+biology,mcq,9700_dt_mcq_02,10,8.2,Carbon dioxide transport and the chloride shift,carbaminohaemoglobin,1,,9700_dt_mcq_02_qp.pdf,9700_dt_mcq_02_ms.pdf,4
+biology,mcq,9700_dt_mcq_02,11,8.3,Structure of the heart and blood vessels,pulmonary artery carries deoxygenated blood away from the heart,1,,9700_dt_mcq_02_qp.pdf,9700_dt_mcq_02_ms.pdf,4
+biology,mcq,9700_dt_mcq_02,12,8.4,The cardiac cycle,semilunar valves open when ventricular pressure exceeds aortic pressure,1,,9700_dt_mcq_02_qp.pdf,9700_dt_mcq_02_ms.pdf,4
+biology,mcq,9700_dt_mcq_02,13,8.4,The cardiac cycle,valve positions in diastole,1,,9700_dt_mcq_02_qp.pdf,9700_dt_mcq_02_ms.pdf,4
+biology,mcq,9700_dt_mcq_02,14,8.5,Control of the heartbeat,SAN position,1,,9700_dt_mcq_02_qp.pdf,9700_dt_mcq_02_ms.pdf,4
+biology,mcq,9700_dt_mcq_02,15,8.5,Control of the heartbeat,apex upwards,1,,9700_dt_mcq_02_qp.pdf,9700_dt_mcq_02_ms.pdf,4
+biology,mcq,9700_dt_mcq_02,16,10.1,Infectious diseases: malaria and cholera,Plasmodium is a protoctist,1,,9700_dt_mcq_02_qp.pdf,9700_dt_mcq_02_ms.pdf,5
+biology,mcq,9700_dt_mcq_02,17,10.1,Infectious diseases: malaria and cholera,cholera toxin: chloride secretion then osmosis,1,,9700_dt_mcq_02_qp.pdf,9700_dt_mcq_02_ms.pdf,5
+biology,mcq,9700_dt_mcq_02,18,10.1,Infectious diseases: malaria and cholera,malaria control measures,1,,9700_dt_mcq_02_qp.pdf,9700_dt_mcq_02_ms.pdf,5
+biology,mcq,9700_dt_mcq_02,19,11.1,Phagocytes and the non-specific response,lysosomes fuse with the phagocytic vacuole,1,,9700_dt_mcq_02_qp.pdf,9700_dt_mcq_02_ms.pdf,5
+biology,mcq,9700_dt_mcq_02,20,11.1,Phagocytes and the non-specific response,macrophages present antigens,1,,9700_dt_mcq_02_qp.pdf,9700_dt_mcq_02_ms.pdf,5
+biology,mcq,9700_dt_mcq_02,21,11.2,Lymphocytes and antibodies,antibody has four polypeptides,1,,9700_dt_mcq_02_qp.pdf,9700_dt_mcq_02_ms.pdf,5
+biology,mcq,9700_dt_mcq_02,22,11.2,Lymphocytes and antibodies,helper T cells release cytokines,1,,9700_dt_mcq_02_qp.pdf,9700_dt_mcq_02_ms.pdf,6
+biology,mcq,9700_dt_mcq_02,23,11.2,Lymphocytes and antibodies,agglutination,1,,9700_dt_mcq_02_qp.pdf,9700_dt_mcq_02_ms.pdf,6
+biology,mcq,9700_dt_mcq_02,24,11.3,"Types of immunity, vaccination and herd immunity",passive immunity is short-lived,1,,9700_dt_mcq_02_qp.pdf,9700_dt_mcq_02_ms.pdf,6
+biology,mcq,9700_dt_mcq_02,25,11.3,"Types of immunity, vaccination and herd immunity",what a vaccine contains,1,,9700_dt_mcq_02_qp.pdf,9700_dt_mcq_02_ms.pdf,6
+biology,written,9700_dt_written_01,1,1,Cell structure: microtubules and centrioles,microtubules and the spindle,4,,9700_dt_written_01_qp.pdf,9700_dt_written_01_ms.pdf,2
+biology,written,9700_dt_written_01,2,2,"Biological molecules: amino acids, peptide bond, protein structure",haemoglobin: four chains and a prosthetic group,4,,9700_dt_written_01_qp.pdf,9700_dt_written_01_ms.pdf,2
+biology,written,9700_dt_written_01,3,6.1,DNA replication,base-pairing calculation,2,,9700_dt_written_01_qp.pdf,9700_dt_written_01_ms.pdf,2
+biology,written,9700_dt_written_01,4,8.2,Carbon dioxide transport and the chloride shift,three ways of carrying CO₂,3,,9700_dt_written_01_qp.pdf,9700_dt_written_01_ms.pdf,3
+biology,written,9700_dt_written_01,5,8.3,Structure of the heart and blood vessels,pulmonary artery,3,,9700_dt_written_01_qp.pdf,9700_dt_written_01_ms.pdf,3
+biology,written,9700_dt_written_01,6,8.4,The cardiac cycle,semilunar valves,2,,9700_dt_written_01_qp.pdf,9700_dt_written_01_ms.pdf,3
+biology,written,9700_dt_written_01,7,10.1,Infectious diseases: malaria and cholera,"malaria: pathogen, vector, transmission",3,,9700_dt_written_01_qp.pdf,9700_dt_written_01_ms.pdf,3
+biology,written,9700_dt_written_01,8,10.1,Infectious diseases: malaria and cholera,oral rehydration therapy,2,,9700_dt_written_01_qp.pdf,9700_dt_written_01_ms.pdf,4
+biology,written,9700_dt_written_01,9,11.2,Lymphocytes and antibodies,clonal selection,4,,9700_dt_written_01_qp.pdf,9700_dt_written_01_ms.pdf,4
+biology,written,9700_dt_written_01,10,11.2,Lymphocytes and antibodies,plasma cells and memory cells,2,,9700_dt_written_01_qp.pdf,9700_dt_written_01_ms.pdf,4
+biology,written,9700_dt_written_02,1,1,Cell structure: microtubules and centrioles,centrioles,3,,9700_dt_written_02_qp.pdf,9700_dt_written_02_ms.pdf,2
+biology,written,9700_dt_written_02,2,6.1,DNA replication,semi-conservative replication,4,,9700_dt_written_02_qp.pdf,9700_dt_written_02_ms.pdf,2
+biology,written,9700_dt_written_02,3,8.1,Haemoglobin and oxygen transport,adaptations of haemoglobin for oxygen transport,3,,9700_dt_written_02_qp.pdf,9700_dt_written_02_ms.pdf,2
+biology,written,9700_dt_written_02,4,8.2,Carbon dioxide transport and the chloride shift,carbonic anhydrase,3,,9700_dt_written_02_qp.pdf,9700_dt_written_02_ms.pdf,3
+biology,written,9700_dt_written_02,5,8.3,Structure of the heart and blood vessels,left ventricle wall,2,,9700_dt_written_02_qp.pdf,9700_dt_written_02_ms.pdf,3
+biology,written,9700_dt_written_02,6,8.4,The cardiac cycle,heart sounds,2,,9700_dt_written_02_qp.pdf,9700_dt_written_02_ms.pdf,3
+biology,written,9700_dt_written_02,7,10.1,Infectious diseases: malaria and cholera,malaria control,3,,9700_dt_written_02_qp.pdf,9700_dt_written_02_ms.pdf,3
+biology,written,9700_dt_written_02,8,11.1,Phagocytes and the non-specific response,neutrophils and macrophages,2,,9700_dt_written_02_qp.pdf,9700_dt_written_02_ms.pdf,4
+biology,written,9700_dt_written_02,9,11.2,Lymphocytes and antibodies,T helper and cytotoxic T cells,2,,9700_dt_written_02_qp.pdf,9700_dt_written_02_ms.pdf,4
+biology,written,9700_dt_written_02,10,11.3,"Types of immunity, vaccination and herd immunity",active and passive immunity,3,,9700_dt_written_02_qp.pdf,9700_dt_written_02_ms.pdf,4
+biology,written,9700_dt_written_03,1,2,"Biological molecules: amino acids, peptide bond, protein structure",four groups on the central carbon,4,,9700_dt_written_03_qp.pdf,9700_dt_written_03_ms.pdf,2
+biology,written,9700_dt_written_03,2,6.1,DNA replication,helicase,3,,9700_dt_written_03_qp.pdf,9700_dt_written_03_ms.pdf,2
+biology,written,9700_dt_written_03,3,8.1,Haemoglobin and oxygen transport,reading the curves; Bohr effect,5,yes,9700_dt_written_03_qp.pdf,9700_dt_written_03_ms.pdf,3
+biology,written,9700_dt_written_03,4,8.2,Carbon dioxide transport and the chloride shift,chloride shift,3,,9700_dt_written_03_qp.pdf,9700_dt_written_03_ms.pdf,3
+biology,written,9700_dt_written_03,5,8.3,Structure of the heart and blood vessels,atrioventricular valves,3,,9700_dt_written_03_qp.pdf,9700_dt_written_03_ms.pdf,4
+biology,written,9700_dt_written_03,6,8.5,Control of the heartbeat,SAN,2,,9700_dt_written_03_qp.pdf,9700_dt_written_03_ms.pdf,4
+biology,written,9700_dt_written_03,7,10.1,Infectious diseases: malaria and cholera,why malaria is hard to control,2,,9700_dt_written_03_qp.pdf,9700_dt_written_03_ms.pdf,4
+biology,written,9700_dt_written_03,8,11.1,Phagocytes and the non-specific response,phagocytosis,4,,9700_dt_written_03_qp.pdf,9700_dt_written_03_ms.pdf,5
+biology,written,9700_dt_written_03,9,11.2,Lymphocytes and antibodies,antibody structure,3,,9700_dt_written_03_qp.pdf,9700_dt_written_03_ms.pdf,5
+biology,written,9700_dt_written_03,10,11.3,"Types of immunity, vaccination and herd immunity",vaccination,3,,9700_dt_written_03_qp.pdf,9700_dt_written_03_ms.pdf,5
+biology,written,9700_dt_written_04,1,2,"Biological molecules: amino acids, peptide bond, protein structure",peptide bond formation,4,,9700_dt_written_04_qp.pdf,9700_dt_written_04_ms.pdf,2
+biology,written,9700_dt_written_04,2,6.1,DNA replication,DNA polymerase,2,,9700_dt_written_04_qp.pdf,9700_dt_written_04_ms.pdf,2
+biology,written,9700_dt_written_04,3,8.1,Haemoglobin and oxygen transport,myoglobin,3,yes,9700_dt_written_04_qp.pdf,9700_dt_written_04_ms.pdf,3
+biology,written,9700_dt_written_04,4,8.2,Carbon dioxide transport and the chloride shift,H⁺ is buffered by haemoglobin,3,,9700_dt_written_04_qp.pdf,9700_dt_written_04_ms.pdf,3
+biology,written,9700_dt_written_04,5,8.4,The cardiac cycle,valve positions in the cardiac cycle,4,,9700_dt_written_04_qp.pdf,9700_dt_written_04_ms.pdf,4
+biology,written,9700_dt_written_04,6,8.5,Control of the heartbeat,AVN delay and non-conducting tissue,3,,9700_dt_written_04_qp.pdf,9700_dt_written_04_ms.pdf,4
+biology,written,9700_dt_written_04,7,10.1,Infectious diseases: malaria and cholera,cholera: cause and transmission,2,,9700_dt_written_04_qp.pdf,9700_dt_written_04_ms.pdf,4
+biology,written,9700_dt_written_04,8,11.1,Phagocytes and the non-specific response,antigen presentation by macrophages,2,,9700_dt_written_04_qp.pdf,9700_dt_written_04_ms.pdf,5
+biology,written,9700_dt_written_04,9,11.2,Lymphocytes and antibodies,antibody functions,3,,9700_dt_written_04_qp.pdf,9700_dt_written_04_ms.pdf,5
+biology,written,9700_dt_written_04,10,11.3,"Types of immunity, vaccination and herd immunity",herd immunity,2,,9700_dt_written_04_qp.pdf,9700_dt_written_04_ms.pdf,5
+biology,written,9700_dt_written_05,1,2,"Biological molecules: amino acids, peptide bond, protein structure",primary and tertiary structure,4,,9700_dt_written_05_qp.pdf,9700_dt_written_05_ms.pdf,2
+biology,written,9700_dt_written_05,2,6.1,DNA replication,steps in replication,4,,9700_dt_written_05_qp.pdf,9700_dt_written_05_ms.pdf,2
+biology,written,9700_dt_written_05,3,8.1,Haemoglobin and oxygen transport,oxyhaemoglobin and cooperative binding,3,,9700_dt_written_05_qp.pdf,9700_dt_written_05_ms.pdf,2
+biology,written,9700_dt_written_05,4,8.2,Carbon dioxide transport and the chloride shift,carbaminohaemoglobin and release in the lungs,3,,9700_dt_written_05_qp.pdf,9700_dt_written_05_ms.pdf,3
+biology,written,9700_dt_written_05,5,8.4,The cardiac cycle,why the AV valves close,2,,9700_dt_written_05_qp.pdf,9700_dt_written_05_ms.pdf,3
+biology,written,9700_dt_written_05,6,8.5,Control of the heartbeat,Purkyne fibres,3,,9700_dt_written_05_qp.pdf,9700_dt_written_05_ms.pdf,3
+biology,written,9700_dt_written_05,7,10.1,Infectious diseases: malaria and cholera,cholera toxin,3,,9700_dt_written_05_qp.pdf,9700_dt_written_05_ms.pdf,3
+biology,written,9700_dt_written_05,8,11.1,Phagocytes and the non-specific response,definitions,2,,9700_dt_written_05_qp.pdf,9700_dt_written_05_ms.pdf,4
+biology,written,9700_dt_written_05,9,11.2,Lymphocytes and antibodies,primary and secondary responses,3,,9700_dt_written_05_qp.pdf,9700_dt_written_05_ms.pdf,4
+biology,written,9700_dt_written_05,10,11.3,"Types of immunity, vaccination and herd immunity",why passive immunity is short-term,2,,9700_dt_written_05_qp.pdf,9700_dt_written_05_ms.pdf,4
+chemistry,mcq,9701_dt_mcq_01,1,1.2,Mass spectra and isotopes,one chlorine gives M : M+2 = 3 : 1,1,,9701_dt_mcq_01_qp.pdf,9701_dt_mcq_01_ms.pdf,2
+chemistry,mcq,9701_dt_mcq_01,2,1.2,Mass spectra and isotopes,"M+2 is the same molecule with the heavier isotope, not a fragment that gained H",1,yes,9701_dt_mcq_01_qp.pdf,9701_dt_mcq_01_ms.pdf,2
+chemistry,mcq,9701_dt_mcq_01,3,1.3–1.4,Electron configuration and ionisation energy,ionisation energy equations start from gaseous atoms,1,,9701_dt_mcq_01_qp.pdf,9701_dt_mcq_01_ms.pdf,2
+chemistry,mcq,9701_dt_mcq_01,4,2.1–2.3,"Atoms, molecules and stoichiometry",Ar is the WEIGHTED mean mass,1,,9701_dt_mcq_01_qp.pdf,9701_dt_mcq_01_ms.pdf,3
+chemistry,mcq,9701_dt_mcq_01,5,2.1–2.3,"Atoms, molecules and stoichiometry","balance by atom-check, not by inventing a molecule",1,,9701_dt_mcq_01_qp.pdf,9701_dt_mcq_01_ms.pdf,3
+chemistry,mcq,9701_dt_mcq_01,6,3.x,Chemical bonding,dative bond: both electrons from one atom,1,,9701_dt_mcq_01_qp.pdf,9701_dt_mcq_01_ms.pdf,3
+chemistry,mcq,9701_dt_mcq_01,7,3.x,Chemical bonding,dipole moment is intramolecular (shape + electronegativity),1,,9701_dt_mcq_01_qp.pdf,9701_dt_mcq_01_ms.pdf,3
+chemistry,mcq,9701_dt_mcq_01,8,4.x,States of matter,assumptions of the ideal gas model,1,,9701_dt_mcq_01_qp.pdf,9701_dt_mcq_01_ms.pdf,3
+chemistry,mcq,9701_dt_mcq_01,9,5.1–5.2,Chemical energetics,divide by the moles of the LIMITING reagent,1,,9701_dt_mcq_01_qp.pdf,9701_dt_mcq_01_ms.pdf,4
+chemistry,mcq,9701_dt_mcq_01,10,5.1–5.2,Chemical energetics,reverse activation energy,1,yes,9701_dt_mcq_01_qp.pdf,9701_dt_mcq_01_ms.pdf,4
+chemistry,mcq,9701_dt_mcq_01,11,6.1,Redox,oxidation numbers,1,,9701_dt_mcq_01_qp.pdf,9701_dt_mcq_01_ms.pdf,4
+chemistry,mcq,9701_dt_mcq_01,12,8.3,Reaction kinetics: catalysts and the Boltzmann distribution,a catalyst lowers Ea so a greater proportion have energy ≥ Ea,1,yes,9701_dt_mcq_01_qp.pdf,9701_dt_mcq_01_ms.pdf,5
+chemistry,mcq,9701_dt_mcq_01,13,9.2,Period 3,oxide solutions: P₄O₁₀ gives pH 1–2,1,,9701_dt_mcq_01_qp.pdf,9701_dt_mcq_01_ms.pdf,5
+chemistry,mcq,9701_dt_mcq_01,14,9.2,Period 3,melting point order Cl₂ < P₄ < S₈ and Si highest,1,,9701_dt_mcq_01_qp.pdf,9701_dt_mcq_01_ms.pdf,5
+chemistry,mcq,9701_dt_mcq_01,15,11.x,Group 17,displacement colours,1,,9701_dt_mcq_01_qp.pdf,9701_dt_mcq_01_ms.pdf,5
+chemistry,mcq,9701_dt_mcq_01,16,11.x,Group 17,"AgBr: cream, soluble in concentrated NH₃ only",1,,9701_dt_mcq_01_qp.pdf,9701_dt_mcq_01_ms.pdf,6
+chemistry,mcq,9701_dt_mcq_01,17,12.1,Nitrogen and sulfur,N₂ is unreactive: strong triple bond AND non-polar,1,,9701_dt_mcq_01_qp.pdf,9701_dt_mcq_01_ms.pdf,6
+chemistry,mcq,9701_dt_mcq_01,18,13.x,Introduction to organic chemistry,naming branched alkanes,1,,9701_dt_mcq_01_qp.pdf,9701_dt_mcq_01_ms.pdf,6
+chemistry,mcq,9701_dt_mcq_01,19,13.x,Introduction to organic chemistry,cis–trans needs two different groups on EACH carbon,1,,9701_dt_mcq_01_qp.pdf,9701_dt_mcq_01_ms.pdf,6
+chemistry,mcq,9701_dt_mcq_01,20,14–15,Alkanes and alkenes,carbocation stability: tertiary > secondary > primary,1,,9701_dt_mcq_01_qp.pdf,9701_dt_mcq_01_ms.pdf,6
+chemistry,mcq,9701_dt_mcq_01,21,16.x,Halogenoalkanes,"SN2: one-step, bimolecular, primary",1,,9701_dt_mcq_01_qp.pdf,9701_dt_mcq_01_ms.pdf,6
+chemistry,mcq,9701_dt_mcq_01,22,16.x,Halogenoalkanes,nitrile route,1,,9701_dt_mcq_01_qp.pdf,9701_dt_mcq_01_ms.pdf,7
+chemistry,mcq,9701_dt_mcq_01,23,17.x,Alcohols,tertiary alcohols are not oxidised,1,,9701_dt_mcq_01_qp.pdf,9701_dt_mcq_01_ms.pdf,7
+chemistry,mcq,9701_dt_mcq_01,24,18–19,Carbonyl compounds and carboxylic acids,HCN with carbonyls is nucleophilic ADDITION,1,,9701_dt_mcq_01_qp.pdf,9701_dt_mcq_01_ms.pdf,7
+chemistry,mcq,9701_dt_mcq_01,25,21–22,Organic synthesis and analytical techniques,multi-step routes with reagents at every step,1,,9701_dt_mcq_01_qp.pdf,9701_dt_mcq_01_ms.pdf,7
+chemistry,mcq,9701_dt_mcq_02,1,1.2,Mass spectra and isotopes,M+1 height = n × 1.1 % of M; the × n and ÷ 100 get dropped,1,,9701_dt_mcq_02_qp.pdf,9701_dt_mcq_02_ms.pdf,2
+chemistry,mcq,9701_dt_mcq_02,2,1.3–1.4,Electron configuration and ionisation energy,d-block ions lose 4s electrons before 3d,1,,9701_dt_mcq_02_qp.pdf,9701_dt_mcq_02_ms.pdf,2
+chemistry,mcq,9701_dt_mcq_02,3,1.3–1.4,Electron configuration and ionisation energy,"the two dips: Al below Mg, S below P",1,,9701_dt_mcq_02_qp.pdf,9701_dt_mcq_02_ms.pdf,2
+chemistry,mcq,9701_dt_mcq_02,4,2.1–2.3,"Atoms, molecules and stoichiometry",empirical formula then the Mr scaling step,1,,9701_dt_mcq_02_qp.pdf,9701_dt_mcq_02_ms.pdf,2
+chemistry,mcq,9701_dt_mcq_02,5,3.x,Chemical bonding,metallic bonding: two delocalised electrons and the higher charge,1,,9701_dt_mcq_02_qp.pdf,9701_dt_mcq_02_ms.pdf,2
+chemistry,mcq,9701_dt_mcq_02,6,3.x,Chemical bonding,VSEPR standard angles,1,,9701_dt_mcq_02_qp.pdf,9701_dt_mcq_02_ms.pdf,2
+chemistry,mcq,9701_dt_mcq_02,7,4.x,States of matter,ideal gas equation in SI units and the m³/dm³ conversion,1,,9701_dt_mcq_02_qp.pdf,9701_dt_mcq_02_ms.pdf,3
+chemistry,mcq,9701_dt_mcq_02,8,5.1–5.2,Chemical energetics,"calorimetry: joules, moles, sign, kJ mol⁻¹",1,,9701_dt_mcq_02_qp.pdf,9701_dt_mcq_02_ms.pdf,3
+chemistry,mcq,9701_dt_mcq_02,9,5.1–5.2,Chemical energetics,Hess cycle with the multipliers and signs,1,,9701_dt_mcq_02_qp.pdf,9701_dt_mcq_02_ms.pdf,3
+chemistry,mcq,9701_dt_mcq_02,10,5.1–5.2,Chemical energetics,ΔH = bonds broken − bonds made,1,,9701_dt_mcq_02_qp.pdf,9701_dt_mcq_02_ms.pdf,3
+chemistry,mcq,9701_dt_mcq_02,11,6.1,Redox,"the agent is a reactant, not a product",1,,9701_dt_mcq_02_qp.pdf,9701_dt_mcq_02_ms.pdf,3
+chemistry,mcq,9701_dt_mcq_02,12,8.3,Reaction kinetics: catalysts and the Boltzmann distribution,effect of temperature on the distribution,1,,9701_dt_mcq_02_qp.pdf,9701_dt_mcq_02_ms.pdf,4
+chemistry,mcq,9701_dt_mcq_02,13,9.2,Period 3,chlorides with water,1,,9701_dt_mcq_02_qp.pdf,9701_dt_mcq_02_ms.pdf,4
+chemistry,mcq,9701_dt_mcq_02,14,9.2,Period 3,amphoteric Al(OH)₃ with excess NaOH,1,,9701_dt_mcq_02_qp.pdf,9701_dt_mcq_02_ms.pdf,4
+chemistry,mcq,9701_dt_mcq_02,15,11.x,Group 17,reactivity decreases down the group,1,,9701_dt_mcq_02_qp.pdf,9701_dt_mcq_02_ms.pdf,4
+chemistry,mcq,9701_dt_mcq_02,16,11.x,Group 17,the 'ladder': NaHSO₄ never Na₂SO₄; Br⁻ reduces S(+6) to SO₂,1,,9701_dt_mcq_02_qp.pdf,9701_dt_mcq_02_ms.pdf,4
+chemistry,mcq,9701_dt_mcq_02,17,12.1,Nitrogen and sulfur,NOx as a catalyst for SO₂ → SO₃,1,,9701_dt_mcq_02_qp.pdf,9701_dt_mcq_02_ms.pdf,4
+chemistry,mcq,9701_dt_mcq_02,18,13.x,Introduction to organic chemistry,nucleophile = electron-pair DONOR,1,,9701_dt_mcq_02_qp.pdf,9701_dt_mcq_02_ms.pdf,5
+chemistry,mcq,9701_dt_mcq_02,19,14–15,Alkanes and alkenes,Br₂ addition gives the DIBROMO product,1,,9701_dt_mcq_02_qp.pdf,9701_dt_mcq_02_ms.pdf,5
+chemistry,mcq,9701_dt_mcq_02,20,14–15,Alkanes and alkenes,addition polymerisation is not elimination,1,,9701_dt_mcq_02_qp.pdf,9701_dt_mcq_02_ms.pdf,5
+chemistry,mcq,9701_dt_mcq_02,21,16.x,Halogenoalkanes,ethanolic NaOH = elimination,1,,9701_dt_mcq_02_qp.pdf,9701_dt_mcq_02_ms.pdf,5
+chemistry,mcq,9701_dt_mcq_02,22,17.x,Alcohols,"2ROH + 2Na → 2RONa + H₂ (H₂, not H₂O)",1,,9701_dt_mcq_02_qp.pdf,9701_dt_mcq_02_ms.pdf,5
+chemistry,mcq,9701_dt_mcq_02,23,17.x,Alcohols,primary alcohol: distil gives the aldehyde,1,,9701_dt_mcq_02_qp.pdf,9701_dt_mcq_02_ms.pdf,5
+chemistry,mcq,9701_dt_mcq_02,24,18–19,Carbonyl compounds and carboxylic acids,tests for carbonyls,1,,9701_dt_mcq_02_qp.pdf,9701_dt_mcq_02_ms.pdf,6
+chemistry,mcq,9701_dt_mcq_02,25,21–22,Organic synthesis and analytical techniques,IR: what appears when an alcohol is oxidised to an acid,1,,9701_dt_mcq_02_qp.pdf,9701_dt_mcq_02_ms.pdf,6
+chemistry,written,9701_dt_written_01,1,1.2,Mass spectra and isotopes,"M and M+2 for one Cl; M+2 is the isotope, not a fragment",3,yes,9701_dt_written_01_qp.pdf,9701_dt_written_01_ms.pdf,2
+chemistry,written,9701_dt_written_01,2,1.3–1.4,Electron configuration and ionisation energy,trends and the two dips explained,4,,9701_dt_written_01_qp.pdf,9701_dt_written_01_ms.pdf,2
+chemistry,written,9701_dt_written_01,3,3.x,Chemical bonding,dative bonds; expanded octets,4,,9701_dt_written_01_qp.pdf,9701_dt_written_01_ms.pdf,3
+chemistry,written,9701_dt_written_01,4,5.1–5.2,Chemical energetics,"calorimetry: joules, moles of the limiting reagent, sign, kJ mol⁻¹",3,,9701_dt_written_01_qp.pdf,9701_dt_written_01_ms.pdf,3
+chemistry,written,9701_dt_written_01,5,6.1,Redox,oxidation numbers; agent is a reactant,4,,9701_dt_written_01_qp.pdf,9701_dt_written_01_ms.pdf,3
+chemistry,written,9701_dt_written_01,6,9.2,Period 3,Al₂O₃ amphoteric; SiO₂ insoluble but acidic,4,,9701_dt_written_01_qp.pdf,9701_dt_written_01_ms.pdf,4
+chemistry,written,9701_dt_written_01,7,11.x,Group 17,solid halide + concentrated H₂SO₄: NaHSO₄ never Na₂SO₄,5,,9701_dt_written_01_qp.pdf,9701_dt_written_01_ms.pdf,4
+chemistry,written,9701_dt_written_01,8,13.x,Introduction to organic chemistry,nucleophile = donor; electrophile = acceptor; σ and π bonds,4,,9701_dt_written_01_qp.pdf,9701_dt_written_01_ms.pdf,5
+chemistry,written,9701_dt_written_01,9,16.x,Halogenoalkanes,SN2 one-step bimolecular; SN1 via a carbocation,5,,9701_dt_written_01_qp.pdf,9701_dt_written_01_ms.pdf,5
+chemistry,written,9701_dt_written_01,10,17.x,Alcohols,dehydration; polyol with sodium; esterification,5,,9701_dt_written_01_qp.pdf,9701_dt_written_01_ms.pdf,6
+chemistry,written,9701_dt_written_02,1,1.2,Mass spectra and isotopes,"two halogens: M, M+2, M+4",4,,9701_dt_written_02_qp.pdf,9701_dt_written_02_ms.pdf,2
+chemistry,written,9701_dt_written_02,2,2.1–2.3,"Atoms, molecules and stoichiometry",Ar is a weighted mean; the arithmetic from abundances,4,,9701_dt_written_02_qp.pdf,9701_dt_written_02_ms.pdf,2
+chemistry,written,9701_dt_written_02,3,3.x,Chemical bonding,"VSEPR: count pairs, arrangement, then the angle",5,,9701_dt_written_02_qp.pdf,9701_dt_written_02_ms.pdf,2
+chemistry,written,9701_dt_written_02,4,5.1–5.2,Chemical energetics,Hess cycle drawn from combustion data,3,,9701_dt_written_02_qp.pdf,9701_dt_written_02_ms.pdf,3
+chemistry,written,9701_dt_written_02,5,6.1,Redox,organic oxidation balanced with electrons,3,,9701_dt_written_02_qp.pdf,9701_dt_written_02_ms.pdf,3
+chemistry,written,9701_dt_written_02,6,9.2,Period 3,chlorides with water: SiCl₄ fumes; NaCl vs MgCl₂,4,,9701_dt_written_02_qp.pdf,9701_dt_written_02_ms.pdf,3
+chemistry,written,9701_dt_written_02,7,11.x,Group 17,reducing power increases down the group; the oxidising agent is H₂SO₄,4,,9701_dt_written_02_qp.pdf,9701_dt_written_02_ms.pdf,4
+chemistry,written,9701_dt_written_02,8,13.x,Introduction to organic chemistry,"structural, cis–trans and optical isomerism",5,,9701_dt_written_02_qp.pdf,9701_dt_written_02_ms.pdf,4
+chemistry,written,9701_dt_written_02,9,16.x,Halogenoalkanes,substitution vs elimination conditions,4,,9701_dt_written_02_qp.pdf,9701_dt_written_02_ms.pdf,5
+chemistry,written,9701_dt_written_02,10,18–19,Carbonyl compounds and carboxylic acids,HCN with carbonyls: nucleophilic ADDITION,5,,9701_dt_written_02_qp.pdf,9701_dt_written_02_ms.pdf,5
+chemistry,written,9701_dt_written_03,1,1.2,Mass spectra and isotopes,M+1 height = n × 1.1 % of M,4,,9701_dt_written_03_qp.pdf,9701_dt_written_03_ms.pdf,2
+chemistry,written,9701_dt_written_03,2,2.1–2.3,"Atoms, molecules and stoichiometry","empirical formula from percentages, then the Mr scaling step",4,,9701_dt_written_03_qp.pdf,9701_dt_written_03_ms.pdf,2
+chemistry,written,9701_dt_written_03,3,3.x,Chemical bonding,dipole moment vs hydrogen bonding; heterolytic fission,5,,9701_dt_written_03_qp.pdf,9701_dt_written_03_ms.pdf,2
+chemistry,written,9701_dt_written_03,4,5.1–5.2,Chemical energetics,Hess cycle from formation data,3,,9701_dt_written_03_qp.pdf,9701_dt_written_03_ms.pdf,3
+chemistry,written,9701_dt_written_03,5,8.3,Reaction kinetics: catalysts and the Boltzmann distribution,"catalyst: lower Ea, greater proportion ≥ Ea",4,yes,9701_dt_written_03_qp.pdf,9701_dt_written_03_ms.pdf,4
+chemistry,written,9701_dt_written_03,6,9.2,Period 3,melting-point pattern; Group 2 nitrate decomposition,6,,9701_dt_written_03_qp.pdf,9701_dt_written_03_ms.pdf,4
+chemistry,written,9701_dt_written_03,7,12.1,Nitrogen and sulfur,N₂ unreactive; ammonia as a base,4,,9701_dt_written_03_qp.pdf,9701_dt_written_03_ms.pdf,5
+chemistry,written,9701_dt_written_03,8,14–15,Alkanes and alkenes,"free-radical substitution: initiation, propagation, termination",4,,9701_dt_written_03_qp.pdf,9701_dt_written_03_ms.pdf,5
+chemistry,written,9701_dt_written_03,9,16.x,Halogenoalkanes,nitrile route for chain extension; rate and bond strength,6,,9701_dt_written_03_qp.pdf,9701_dt_written_03_ms.pdf,6
+chemistry,written,9701_dt_written_03,10,18–19,Carbonyl compounds and carboxylic acids,reduction: [H] bookkeeping; tests for carbonyls,4,,9701_dt_written_03_qp.pdf,9701_dt_written_03_ms.pdf,6
+chemistry,written,9701_dt_written_04,1,1.3–1.4,Electron configuration and ionisation energy,d-block ions lose 4s before 3d,4,,9701_dt_written_04_qp.pdf,9701_dt_written_04_ms.pdf,2
+chemistry,written,9701_dt_written_04,2,2.1–2.3,"Atoms, molecules and stoichiometry",balance by recounting atoms,4,,9701_dt_written_04_qp.pdf,9701_dt_written_04_ms.pdf,2
+chemistry,written,9701_dt_written_04,3,4.x,States of matter,ideal gas equation in SI units,3,,9701_dt_written_04_qp.pdf,9701_dt_written_04_ms.pdf,2
+chemistry,written,9701_dt_written_04,4,5.1–5.2,Chemical energetics,energy profile: forward and reverse Ea; ΔH of the reverse reaction,5,yes,9701_dt_written_04_qp.pdf,9701_dt_written_04_ms.pdf,3
+chemistry,written,9701_dt_written_04,5,8.3,Reaction kinetics: catalysts and the Boltzmann distribution,temperature and concentration effects,4,,9701_dt_written_04_qp.pdf,9701_dt_written_04_ms.pdf,3
+chemistry,written,9701_dt_written_04,6,11.x,Group 17,displacement colours and ionic equations,6,,9701_dt_written_04_qp.pdf,9701_dt_written_04_ms.pdf,4
+chemistry,written,9701_dt_written_04,7,12.1,Nitrogen and sulfur,NOx formation and catalysis,4,,9701_dt_written_04_qp.pdf,9701_dt_written_04_ms.pdf,4
+chemistry,written,9701_dt_written_04,8,14–15,Alkanes and alkenes,"electrophilic addition: induced dipole, curly arrows, carbocation",4,,9701_dt_written_04_qp.pdf,9701_dt_written_04_ms.pdf,5
+chemistry,written,9701_dt_written_04,9,17.x,Alcohols,sodium reaction; oxidation to the aldehyde,3,,9701_dt_written_04_qp.pdf,9701_dt_written_04_ms.pdf,5
+chemistry,written,9701_dt_written_04,10,21–22,Organic synthesis and analytical techniques,multi-step route: reagents and conditions at every step,4,,9701_dt_written_04_qp.pdf,9701_dt_written_04_ms.pdf,6
+chemistry,written,9701_dt_written_05,1,1.3–1.4,Electron configuration and ionisation energy,ionisation energy equations from gaseous atoms,2,,9701_dt_written_05_qp.pdf,9701_dt_written_05_ms.pdf,2
+chemistry,written,9701_dt_written_05,2,3.x,Chemical bonding,metallic bonding: delocalised electrons free to move,4,,9701_dt_written_05_qp.pdf,9701_dt_written_05_ms.pdf,2
+chemistry,written,9701_dt_written_05,3,4.x,States of matter,assumptions of the ideal gas model and deviation,4,,9701_dt_written_05_qp.pdf,9701_dt_written_05_ms.pdf,2
+chemistry,written,9701_dt_written_05,4,5.1–5.2,Chemical energetics,bond energies: broken − made; definition,5,,9701_dt_written_05_qp.pdf,9701_dt_written_05_ms.pdf,3
+chemistry,written,9701_dt_written_05,5,9.2,Period 3,"oxides: basic, acidic, pH values and equations",4,,9701_dt_written_05_qp.pdf,9701_dt_written_05_ms.pdf,3
+chemistry,written,9701_dt_written_05,6,11.x,Group 17,silver nitrate and ammonia tests,5,,9701_dt_written_05_qp.pdf,9701_dt_written_05_ms.pdf,4
+chemistry,written,9701_dt_written_05,7,13.x,Introduction to organic chemistry,naming branched alkanes; homologous series,3,,9701_dt_written_05_qp.pdf,9701_dt_written_05_ms.pdf,4
+chemistry,written,9701_dt_written_05,8,14–15,Alkanes and alkenes,carbocation stability (Markovnikov) and addition polymerisation,4,,9701_dt_written_05_qp.pdf,9701_dt_written_05_ms.pdf,4
+chemistry,written,9701_dt_written_05,9,17.x,Alcohols,identify a tertiary alcohol from the tests,4,,9701_dt_written_05_qp.pdf,9701_dt_written_05_ms.pdf,5
+chemistry,written,9701_dt_written_05,10,21–22,Organic synthesis and analytical techniques,infrared absorptions; mass spectrum of an alcohol,4,,9701_dt_written_05_qp.pdf,9701_dt_written_05_ms.pdf,5
+physics,mcq,9702_dt_mcq_01,1,1.1–1.3,"Physical quantities, units, errors and uncertainties",joule written as kg m³ s⁻²,1,,9702_dt_mcq_01_qp.pdf,9702_dt_mcq_01_ms.pdf,2
+physics,mcq,9702_dt_mcq_01,2,1.1–1.3,"Physical quantities, units, errors and uncertainties",homogeneity of equations,1,,9702_dt_mcq_01_qp.pdf,9702_dt_mcq_01_ms.pdf,2
+physics,mcq,9702_dt_mcq_01,3,1.1–1.3,"Physical quantities, units, errors and uncertainties",powers multiply the percentage uncertainty,1,,9702_dt_mcq_01_qp.pdf,9702_dt_mcq_01_ms.pdf,2
+physics,mcq,9702_dt_mcq_01,4,3.1,"Dynamics: Newton's laws, connected bodies, lifts",acceleration of the whole system,1,yes,9702_dt_mcq_01_qp.pdf,9702_dt_mcq_01_ms.pdf,2
+physics,mcq,9702_dt_mcq_01,5,3.1,"Dynamics: Newton's laws, connected bodies, lifts",resultant force ma taken as the force asked for,1,,9702_dt_mcq_01_qp.pdf,9702_dt_mcq_01_ms.pdf,3
+physics,mcq,9702_dt_mcq_01,6,3.3,Momentum,change in momentum across a reversal taken as a difference,1,,9702_dt_mcq_01_qp.pdf,9702_dt_mcq_01_ms.pdf,3
+physics,mcq,9702_dt_mcq_01,7,3.3,Momentum,direction signs in a collision,1,,9702_dt_mcq_01_qp.pdf,9702_dt_mcq_01_ms.pdf,3
+physics,mcq,9702_dt_mcq_01,8,3.3,Momentum,elastic vs inelastic,1,,9702_dt_mcq_01_qp.pdf,9702_dt_mcq_01_ms.pdf,3
+physics,mcq,9702_dt_mcq_01,9,4.1–4.2,Turning effects of forces; equilibrium,principle of moments,1,,9702_dt_mcq_01_qp.pdf,9702_dt_mcq_01_ms.pdf,3
+physics,mcq,9702_dt_mcq_01,10,4.1–4.2,Turning effects of forces; equilibrium,support forces from two equilibrium conditions,1,,9702_dt_mcq_01_qp.pdf,9702_dt_mcq_01_ms.pdf,4
+physics,mcq,9702_dt_mcq_01,11,4.3,Density and pressure; upthrust,p = ρgh as an equation,1,,9702_dt_mcq_01_qp.pdf,9702_dt_mcq_01_ms.pdf,4
+physics,mcq,9702_dt_mcq_01,12,4.3,Density and pressure; upthrust,upthrust from the pressure difference top-to-bottom,1,,9702_dt_mcq_01_qp.pdf,9702_dt_mcq_01_ms.pdf,4
+physics,mcq,9702_dt_mcq_01,13,5.1–5.2,"Work, energy, power",'forces balanced' does not mean 'speed zero',1,,9702_dt_mcq_01_qp.pdf,9702_dt_mcq_01_ms.pdf,4
+physics,mcq,9702_dt_mcq_01,14,5.1–5.2,"Work, energy, power",efficiency = useful output / total input,1,,9702_dt_mcq_01_qp.pdf,9702_dt_mcq_01_ms.pdf,4
+physics,mcq,9702_dt_mcq_01,15,6.1–6.2,Deformation of solids,strain inverted,1,,9702_dt_mcq_01_qp.pdf,9702_dt_mcq_01_ms.pdf,4
+physics,mcq,9702_dt_mcq_01,16,7.1–7.3,Waves,intensity ∝ 1 / r²,1,,9702_dt_mcq_01_qp.pdf,9702_dt_mcq_01_ms.pdf,5
+physics,mcq,9702_dt_mcq_01,17,7.1–7.3,Waves,Doppler: sign for approaching,1,,9702_dt_mcq_01_qp.pdf,9702_dt_mcq_01_ms.pdf,5
+physics,mcq,9702_dt_mcq_01,18,8.1–8.4,Superposition,coherence = constant phase difference,1,,9702_dt_mcq_01_qp.pdf,9702_dt_mcq_01_ms.pdf,5
+physics,mcq,9702_dt_mcq_01,19,8.1–8.4,Superposition,dark fringes at (n + ½)x,1,,9702_dt_mcq_01_qp.pdf,9702_dt_mcq_01_ms.pdf,5
+physics,mcq,9702_dt_mcq_01,20,8.1–8.4,Superposition,maximum order from sin θ = 1,1,,9702_dt_mcq_01_qp.pdf,9702_dt_mcq_01_ms.pdf,5
+physics,mcq,9702_dt_mcq_01,21,9.1–9.3,Current electricity,I = Anvq: which quantity changes when the wire narrows,1,,9702_dt_mcq_01_qp.pdf,9702_dt_mcq_01_ms.pdf,5
+physics,mcq,9702_dt_mcq_01,22,9.1–9.3,Current electricity,power ratio with p.d. held constant,1,,9702_dt_mcq_01_qp.pdf,9702_dt_mcq_01_ms.pdf,6
+physics,mcq,9702_dt_mcq_01,23,10.1–10.3,D.C. circuits,internal resistance: current first,1,,9702_dt_mcq_01_qp.pdf,9702_dt_mcq_01_ms.pdf,6
+physics,mcq,9702_dt_mcq_01,24,10.1–10.3,D.C. circuits,loaded potential divider,1,yes,9702_dt_mcq_01_qp.pdf,9702_dt_mcq_01_ms.pdf,6
+physics,mcq,9702_dt_mcq_01,25,11.1–11.2,Particle and nuclear physics,hadron / baryon / meson / lepton classification,1,,9702_dt_mcq_01_qp.pdf,9702_dt_mcq_01_ms.pdf,6
+physics,mcq,9702_dt_mcq_02,1,1.1–1.3,"Physical quantities, units, errors and uncertainties",deriving base units,1,,9702_dt_mcq_02_qp.pdf,9702_dt_mcq_02_ms.pdf,2
+physics,mcq,9702_dt_mcq_02,2,1.1–1.3,"Physical quantities, units, errors and uncertainties",quantities left out of the percentage sum,1,,9702_dt_mcq_02_qp.pdf,9702_dt_mcq_02_ms.pdf,2
+physics,mcq,9702_dt_mcq_02,3,3.1,"Dynamics: Newton's laws, connected bodies, lifts",tension taken as the weight of the hanging mass,1,yes,9702_dt_mcq_02_qp.pdf,9702_dt_mcq_02_ms.pdf,2
+physics,mcq,9702_dt_mcq_02,4,3.1,"Dynamics: Newton's laws, connected bodies, lifts",lift: deceleration while moving up is acceleration down,1,,9702_dt_mcq_02_qp.pdf,9702_dt_mcq_02_ms.pdf,2
+physics,mcq,9702_dt_mcq_02,5,3.1,"Dynamics: Newton's laws, connected bodies, lifts",time from s = ½at² when the acceleration is not g,1,,9702_dt_mcq_02_qp.pdf,9702_dt_mcq_02_ms.pdf,3
+physics,mcq,9702_dt_mcq_02,6,3.3,Momentum,delta t inverted in F = Δp / Δt,1,,9702_dt_mcq_02_qp.pdf,9702_dt_mcq_02_ms.pdf,3
+physics,mcq,9702_dt_mcq_02,7,3.3,Momentum,"elastic collision: relative speeds, not 'equal share'",1,,9702_dt_mcq_02_qp.pdf,9702_dt_mcq_02_ms.pdf,3
+physics,mcq,9702_dt_mcq_02,8,4.1–4.2,Turning effects of forces; equilibrium,moment of an angled force: perpendicular distance,1,yes,9702_dt_mcq_02_qp.pdf,9702_dt_mcq_02_ms.pdf,3
+physics,mcq,9702_dt_mcq_02,9,4.1–4.2,Turning effects of forces; equilibrium,definition of a couple,1,,9702_dt_mcq_02_qp.pdf,9702_dt_mcq_02_ms.pdf,4
+physics,mcq,9702_dt_mcq_02,10,4.1–4.2,Turning effects of forces; equilibrium,centre of gravity of a hanging body,1,,9702_dt_mcq_02_qp.pdf,9702_dt_mcq_02_ms.pdf,4
+physics,mcq,9702_dt_mcq_02,11,4.3,Density and pressure; upthrust,upthrust does not increase with depth,1,,9702_dt_mcq_02_qp.pdf,9702_dt_mcq_02_ms.pdf,4
+physics,mcq,9702_dt_mcq_02,12,5.1–5.2,"Work, energy, power",extension measured from the natural length,1,,9702_dt_mcq_02_qp.pdf,9702_dt_mcq_02_ms.pdf,4
+physics,mcq,9702_dt_mcq_02,13,5.1–5.2,"Work, energy, power",KE ∝ v² so the square-root rule,1,,9702_dt_mcq_02_qp.pdf,9702_dt_mcq_02_ms.pdf,4
+physics,mcq,9702_dt_mcq_02,14,6.1–6.2,Deformation of solids,stress from the wrong area (diameter used as radius),1,,9702_dt_mcq_02_qp.pdf,9702_dt_mcq_02_ms.pdf,4
+physics,mcq,9702_dt_mcq_02,15,6.1–6.2,Deformation of solids,elastic energy as the area under the F–x graph,1,,9702_dt_mcq_02_qp.pdf,9702_dt_mcq_02_ms.pdf,5
+physics,mcq,9702_dt_mcq_02,16,7.1–7.3,Waves,reading a CRO trace: time-base,1,,9702_dt_mcq_02_qp.pdf,9702_dt_mcq_02_ms.pdf,5
+physics,mcq,9702_dt_mcq_02,17,7.1–7.3,Waves,"frequency set by the source, speed by the medium",1,,9702_dt_mcq_02_qp.pdf,9702_dt_mcq_02_ms.pdf,5
+physics,mcq,9702_dt_mcq_02,18,8.1–8.4,Superposition,λ = ax / D with mm and m,1,,9702_dt_mcq_02_qp.pdf,9702_dt_mcq_02_ms.pdf,5
+physics,mcq,9702_dt_mcq_02,19,8.1–8.4,Superposition,closed pipe: λ = 4L,1,,9702_dt_mcq_02_qp.pdf,9702_dt_mcq_02_ms.pdf,5
+physics,mcq,9702_dt_mcq_02,20,9.1–9.3,Current electricity,area from a diameter (πd²/4),1,,9702_dt_mcq_02_qp.pdf,9702_dt_mcq_02_ms.pdf,5
+physics,mcq,9702_dt_mcq_02,21,9.1–9.3,Current electricity,diode I–V in the examiner's words,1,,9702_dt_mcq_02_qp.pdf,9702_dt_mcq_02_ms.pdf,6
+physics,mcq,9702_dt_mcq_02,22,10.1–10.3,D.C. circuits,"false chain: more branches, more current, everything gets more",1,,9702_dt_mcq_02_qp.pdf,9702_dt_mcq_02_ms.pdf,6
+physics,mcq,9702_dt_mcq_02,23,10.1–10.3,D.C. circuits,Kirchhoff's second law,1,,9702_dt_mcq_02_qp.pdf,9702_dt_mcq_02_ms.pdf,6
+physics,mcq,9702_dt_mcq_02,24,11.1–11.2,Particle and nuclear physics,"decay equation: numbers on every particle, antineutrino with β⁻",1,,9702_dt_mcq_02_qp.pdf,9702_dt_mcq_02_ms.pdf,6
+physics,mcq,9702_dt_mcq_02,25,11.1–11.2,Particle and nuclear physics,Rutherford scattering conclusions,1,,9702_dt_mcq_02_qp.pdf,9702_dt_mcq_02_ms.pdf,6
+physics,written,9702_dt_written_01,1,1.1–1.3,"Physical quantities, units, errors and uncertainties",joule written as kg m³ s⁻²; deriving base units,4,,9702_dt_written_01_qp.pdf,9702_dt_written_01_ms.pdf,2
+physics,written,9702_dt_written_01,2,3.1,"Dynamics: Newton's laws, connected bodies, lifts","the trolley question: acceleration, tension, direction",7,yes,9702_dt_written_01_qp.pdf,9702_dt_written_01_ms.pdf,2
+physics,written,9702_dt_written_01,3,3.3,Momentum,change in momentum across a reversal is 2mv-type; F = Δp / Δt,4,,9702_dt_written_01_qp.pdf,9702_dt_written_01_ms.pdf,3
+physics,written,9702_dt_written_01,4,4.1–4.2,Turning effects of forces; equilibrium,moment of an angled force; principle of moments,4,yes,9702_dt_written_01_qp.pdf,9702_dt_written_01_ms.pdf,3
+physics,written,9702_dt_written_01,5,4.3,Density and pressure; upthrust,pressure difference and upthrust from ρgh,5,,9702_dt_written_01_qp.pdf,9702_dt_written_01_ms.pdf,4
+physics,written,9702_dt_written_01,6,5.1–5.2,"Work, energy, power",P = Fv; efficiency = useful output / total input,3,,9702_dt_written_01_qp.pdf,9702_dt_written_01_ms.pdf,4
+physics,written,9702_dt_written_01,7,7.1–7.3,Waves,intensity ∝ amplitude² and ∝ 1/r²,4,,9702_dt_written_01_qp.pdf,9702_dt_written_01_ms.pdf,4
+physics,written,9702_dt_written_01,8,8.1–8.4,Superposition,λ = ax / D with each symbol pinned,3,,9702_dt_written_01_qp.pdf,9702_dt_written_01_ms.pdf,5
+physics,written,9702_dt_written_01,9,9.1–9.3,Current electricity,I = Anvq: which quantity changes,2,,9702_dt_written_01_qp.pdf,9702_dt_written_01_ms.pdf,5
+physics,written,9702_dt_written_01,10,10.1–10.3,D.C. circuits,Kirchhoff's laws stated correctly,4,,9702_dt_written_01_qp.pdf,9702_dt_written_01_ms.pdf,5
+physics,written,9702_dt_written_02,1,1.1–1.3,"Physical quantities, units, errors and uncertainties",homogeneity of equations,3,,9702_dt_written_02_qp.pdf,9702_dt_written_02_ms.pdf,2
+physics,written,9702_dt_written_02,2,3.1,"Dynamics: Newton's laws, connected bodies, lifts",lift: direction of the acceleration decides T = m(g ∓ a),3,,9702_dt_written_02_qp.pdf,9702_dt_written_02_ms.pdf,2
+physics,written,9702_dt_written_02,3,3.3,Momentum,direction signs in collisions,3,,9702_dt_written_02_qp.pdf,9702_dt_written_02_ms.pdf,2
+physics,written,9702_dt_written_02,4,4.1–4.2,Turning effects of forces; equilibrium,hinge forces from the two equilibrium conditions,6,,9702_dt_written_02_qp.pdf,9702_dt_written_02_ms.pdf,2
+physics,written,9702_dt_written_02,5,4.3,Density and pressure; upthrust,upthrust derived from the pressure difference top-to-bottom,3,,9702_dt_written_02_qp.pdf,9702_dt_written_02_ms.pdf,3
+physics,written,9702_dt_written_02,6,5.1–5.2,"Work, energy, power",P = VI when the circuit quantity is asked for,4,,9702_dt_written_02_qp.pdf,9702_dt_written_02_ms.pdf,3
+physics,written,9702_dt_written_02,7,7.1–7.3,Waves,reading a CRO trace: time-base and y-gain,4,yes,9702_dt_written_02_qp.pdf,9702_dt_written_02_ms.pdf,4
+physics,written,9702_dt_written_02,8,8.1–8.4,Superposition,dark fringes at (n + ½)x on both sides of the centre,2,,9702_dt_written_02_qp.pdf,9702_dt_written_02_ms.pdf,4
+physics,written,9702_dt_written_02,9,9.1–9.3,Current electricity,I–V of a filament lamp in the examiner's words; Ohm's law,6,yes,9702_dt_written_02_qp.pdf,9702_dt_written_02_ms.pdf,5
+physics,written,9702_dt_written_02,10,10.1–10.3,D.C. circuits,potential dividers: loaded sliders and reasoning about split currents,3,yes,9702_dt_written_02_qp.pdf,9702_dt_written_02_ms.pdf,6
+physics,written,9702_dt_written_03,1,1.1–1.3,"Physical quantities, units, errors and uncertainties",order-of-magnitude estimate left blank,3,,9702_dt_written_03_qp.pdf,9702_dt_written_03_ms.pdf,2
+physics,written,9702_dt_written_03,2,3.1,"Dynamics: Newton's laws, connected bodies, lifts",resultant force written as the force asked for,3,,9702_dt_written_03_qp.pdf,9702_dt_written_03_ms.pdf,2
+physics,written,9702_dt_written_03,3,3.3,Momentum,elastic collision test,4,,9702_dt_written_03_qp.pdf,9702_dt_written_03_ms.pdf,2
+physics,written,9702_dt_written_03,4,4.1–4.2,Turning effects of forces; equilibrium,definition of a couple and its torque,4,,9702_dt_written_03_qp.pdf,9702_dt_written_03_ms.pdf,3
+physics,written,9702_dt_written_03,5,4.3,Density and pressure; upthrust,upthrust = weight of fluid displaced,3,,9702_dt_written_03_qp.pdf,9702_dt_written_03_ms.pdf,3
+physics,written,9702_dt_written_03,6,6.1–6.2,Deformation of solids,stress area from the diameter; strain = extension / original length,4,,9702_dt_written_03_qp.pdf,9702_dt_written_03_ms.pdf,3
+physics,written,9702_dt_written_03,7,7.1–7.3,Waves,"Doppler effect: which sign, and the size check",4,,9702_dt_written_03_qp.pdf,9702_dt_written_03_ms.pdf,4
+physics,written,9702_dt_written_03,8,8.1–8.4,Superposition,"stationary waves: allowed frequencies, strings and pipes",5,,9702_dt_written_03_qp.pdf,9702_dt_written_03_ms.pdf,4
+physics,written,9702_dt_written_03,9,9.1–9.3,Current electricity,power ratios with the right quantity held constant,4,,9702_dt_written_03_qp.pdf,9702_dt_written_03_ms.pdf,5
+physics,written,9702_dt_written_03,10,11.1–11.2,Particle and nuclear physics,decay equations: numbers on every particle,4,,9702_dt_written_03_qp.pdf,9702_dt_written_03_ms.pdf,5
+physics,written,9702_dt_written_04,1,1.1–1.3,"Physical quantities, units, errors and uncertainties","percentage uncertainties: products, powers, every quantity",4,,9702_dt_written_04_qp.pdf,9702_dt_written_04_ms.pdf,2
+physics,written,9702_dt_written_04,2,3.1,"Dynamics: Newton's laws, connected bodies, lifts",connected bodies released: s = ½at² with a ≠ g,4,,9702_dt_written_04_qp.pdf,9702_dt_written_04_ms.pdf,2
+physics,written,9702_dt_written_04,3,3.3,Momentum,conservation of momentum in two dimensions,5,,9702_dt_written_04_qp.pdf,9702_dt_written_04_ms.pdf,2
+physics,written,9702_dt_written_04,4,4.1–4.2,Turning effects of forces; equilibrium,centre of gravity: definition and where it sits,3,,9702_dt_written_04_qp.pdf,9702_dt_written_04_ms.pdf,3
+physics,written,9702_dt_written_04,5,5.1–5.2,"Work, energy, power",extension from the natural length; KE ∝ v²,4,,9702_dt_written_04_qp.pdf,9702_dt_written_04_ms.pdf,3
+physics,written,9702_dt_written_04,6,6.1–6.2,Deformation of solids,Hooke's law; elastic energy; limits,6,,9702_dt_written_04_qp.pdf,9702_dt_written_04_ms.pdf,3
+physics,written,9702_dt_written_04,7,7.1–7.3,Waves,"frequency from the source, speed from the medium; polarisation",4,,9702_dt_written_04_qp.pdf,9702_dt_written_04_ms.pdf,4
+physics,written,9702_dt_written_04,8,8.1–8.4,Superposition,diffraction grating: d sin θ = nλ; maximum order,4,,9702_dt_written_04_qp.pdf,9702_dt_written_04_ms.pdf,4
+physics,written,9702_dt_written_04,9,10.1–10.3,D.C. circuits,adding a branch: what each branch does,4,,9702_dt_written_04_qp.pdf,9702_dt_written_04_ms.pdf,5
+physics,written,9702_dt_written_04,10,11.1–11.2,Particle and nuclear physics,"Rutherford scattering conclusions as both halves; α discrete, β continuous",4,,9702_dt_written_04_qp.pdf,9702_dt_written_04_ms.pdf,5
+physics,written,9702_dt_written_05,1,1.1–1.3,"Physical quantities, units, errors and uncertainties",scalars vs vectors; vector addition,4,,9702_dt_written_05_qp.pdf,9702_dt_written_05_ms.pdf,2
+physics,written,9702_dt_written_05,2,3.1,"Dynamics: Newton's laws, connected bodies, lifts",Newton's third law pairs (forces on different bodies),2,,9702_dt_written_05_qp.pdf,9702_dt_written_05_ms.pdf,2
+physics,written,9702_dt_written_05,3,3.3,Momentum,whose momentum change is being found,4,,9702_dt_written_05_qp.pdf,9702_dt_written_05_ms.pdf,2
+physics,written,9702_dt_written_05,4,4.1–4.2,Turning effects of forces; equilibrium,equilibrium: two conditions,3,,9702_dt_written_05_qp.pdf,9702_dt_written_05_ms.pdf,3
+physics,written,9702_dt_written_05,5,5.1–5.2,"Work, energy, power",KE ∝ v² (square-root rule); forces balanced ≠ speed zero,4,,9702_dt_written_05_qp.pdf,9702_dt_written_05_ms.pdf,3
+physics,written,9702_dt_written_05,6,6.1–6.2,Deformation of solids,chain: stress → strain → extension,4,,9702_dt_written_05_qp.pdf,9702_dt_written_05_ms.pdf,3
+physics,written,9702_dt_written_05,7,8.1–8.4,Superposition,coherence is a constant phase difference,3,,9702_dt_written_05_qp.pdf,9702_dt_written_05_ms.pdf,4
+physics,written,9702_dt_written_05,8,9.1–9.3,Current electricity,R = ρL/A with the area from a diameter,2,,9702_dt_written_05_qp.pdf,9702_dt_written_05_ms.pdf,4
+physics,written,9702_dt_written_05,9,10.1–10.3,D.C. circuits,e.m.f. definition; internal resistance with the current first,4,,9702_dt_written_05_qp.pdf,9702_dt_written_05_ms.pdf,4
+physics,written,9702_dt_written_05,10,11.1–11.2,Particle and nuclear physics,"quark composition, charge sums with signs, hadron classification",6,,9702_dt_written_05_qp.pdf,9702_dt_written_05_ms.pdf,4

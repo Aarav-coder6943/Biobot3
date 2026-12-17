@@ -1,0 +1,1219 @@
+{
+  "paper_id": "9701_w98_21",
+  "synthetic": true,
+  "subject": "chemistry",
+  "syllabus": "9701",
+  "component": "21",
+  "paper_type": "written",
+  "series": "w",
+  "year": 2098,
+  "question_paper": {
+    "file": "9701_w98_qp_21.pdf",
+    "page_count": 9,
+    "total_marks": 67,
+    "questions": [
+      {
+        "number": 1,
+        "stem": "The mass spectrum of 1,2-dibromoethane, C₂H₄Br₂, shows a group of three molecular ion peaks. [Ar: ⁷⁹Br and ⁸¹Br occur in the ratio 1 : 1]",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "1(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State the m/z values of the three peaks.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "The mass spectrum of 1,2-dibromoethane, C₂H₄Br₂, shows a group of three molecular ion peaks. [Ar: ⁷⁹Br and ⁸¹Br occur in the ratio 1 : 1]"
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          },
+          {
+            "id": "1(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "State the ratio of the heights of the three peaks and explain it.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "The mass spectrum of 1,2-dibromoethane, C₂H₄Br₂, shows a group of three molecular ion peaks. [Ar: ⁷⁹Br and ⁸¹Br occur in the ratio 1 : 1]"
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 2,
+        "section": "1.2",
+        "topic": "Mass spectra and isotopes",
+        "gap": "two halogens: M, M+2, M+4"
+      },
+      {
+        "number": 2,
+        "stem": "Ionisation energies are measured for gaseous atoms.",
+        "total_marks": 2,
+        "items": [
+          {
+            "id": "2(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Write the equation, with state symbols, for the first ionisation energy of chlorine.",
+            "marks": 1,
+            "command_word": "Write",
+            "stem_chain": [
+              "Ionisation energies are measured for gaseous atoms."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          },
+          {
+            "id": "2(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Write the equation for the second ionisation energy of magnesium.",
+            "marks": 1,
+            "command_word": "Write",
+            "stem_chain": [
+              "Ionisation energies are measured for gaseous atoms."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 2,
+        "section": "1.3–1.4",
+        "topic": "Electron configuration and ionisation energy",
+        "gap": "ionisation energy equations from gaseous atoms"
+      },
+      {
+        "number": 3,
+        "stem": "A compound of sulfur and chlorine contains 47.5% sulfur and 52.5% chlorine by mass. Its relative molecular mass is 135. [Ar: S, 32.1; Cl, 35.5]",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "3(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the empirical formula of the compound.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A compound of sulfur and chlorine contains 47.5% sulfur and 52.5% chlorine by mass. Its relative molecular mass is 135. [Ar: S, 32.1; Cl, 35.5]"
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          },
+          {
+            "id": "3(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Deduce the molecular formula.",
+            "marks": 2,
+            "command_word": "Deduce",
+            "stem_chain": [
+              "A compound of sulfur and chlorine contains 47.5% sulfur and 52.5% chlorine by mass. Its relative molecular mass is 135. [Ar: S, 32.1; Cl, 35.5]"
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 3
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 3,
+        "section": "2.1–2.3",
+        "topic": "Atoms, molecules and stoichiometry",
+        "gap": "empirical formula from percentages, then the Mr scaling step"
+      },
+      {
+        "number": 4,
+        "stem": "Ammonia reacts with H⁺ to form the ammonium ion, NH₄⁺. Sulfur forms SF₆.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "4(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State what is meant by a dative covalent bond.",
+            "marks": 1,
+            "command_word": "State",
+            "stem_chain": [
+              "Ammonia reacts with H⁺ to form the ammonium ion, NH₄⁺. Sulfur forms SF₆."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          },
+          {
+            "id": "4(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Describe how the dative bond forms in NH₄⁺.",
+            "marks": 2,
+            "command_word": "Describe",
+            "stem_chain": [
+              "Ammonia reacts with H⁺ to form the ammonium ion, NH₄⁺. Sulfur forms SF₆."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          },
+          {
+            "id": "4(c)",
+            "label_path": [
+              "c"
+            ],
+            "text": "State the number of bonding pairs and lone pairs on sulfur in SF₆.",
+            "marks": 1,
+            "command_word": "State",
+            "stem_chain": [
+              "Ammonia reacts with H⁺ to form the ammonium ion, NH₄⁺. Sulfur forms SF₆."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          }
+        ],
+        "figure": null,
+        "start_page": 3,
+        "end_page": 3,
+        "section": "3.x",
+        "topic": "Chemical bonding",
+        "gap": "dative bonds; expanded octets"
+      },
+      {
+        "number": 5,
+        "stem": "1.20 g of a gas occupies 0.500 dm³ at 300 K and 100 kPa. [R = 8.31 J K⁻¹ mol⁻¹]",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "5(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the relative molecular mass of the gas.",
+            "marks": 3,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "1.20 g of a gas occupies 0.500 dm³ at 300 K and 100 kPa. [R = 8.31 J K⁻¹ mol⁻¹]"
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          }
+        ],
+        "figure": null,
+        "start_page": 3,
+        "end_page": 3,
+        "section": "4.x",
+        "topic": "States of matter",
+        "gap": "ideal gas equation in SI units"
+      },
+      {
+        "number": 6,
+        "stem": "Enthalpy changes of combustion / kJ mol⁻¹: C(s) −394, H₂(g) −286, CH₄(g) −890.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "6(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Draw an energy cycle and use it to calculate the enthalpy change of formation of methane.",
+            "marks": 3,
+            "command_word": "Draw",
+            "stem_chain": [
+              "Enthalpy changes of combustion / kJ mol⁻¹: C(s) −394, H₂(g) −286, CH₄(g) −890."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 4
+          }
+        ],
+        "figure": null,
+        "start_page": 3,
+        "end_page": 4,
+        "section": "5.1–5.2",
+        "topic": "Chemical energetics",
+        "gap": "Hess cycle drawn from combustion data"
+      },
+      {
+        "number": 7,
+        "stem": "Bond energies / kJ mol⁻¹: C–H 413, O=O 498, C=O 805, O–H 464. Methane burns: CH₄ + 2O₂ → CO₂ + 2H₂O.",
+        "total_marks": 5,
+        "items": [
+          {
+            "id": "7(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State what is meant by average bond energy.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "Bond energies / kJ mol⁻¹: C–H 413, O=O 498, C=O 805, O–H 464. Methane burns: CH₄ + 2O₂ → CO₂ + 2H₂O."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          },
+          {
+            "id": "7(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Calculate the enthalpy change of combustion of methane using bond energies.",
+            "marks": 3,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "Bond energies / kJ mol⁻¹: C–H 413, O=O 498, C=O 805, O–H 464. Methane burns: CH₄ + 2O₂ → CO₂ + 2H₂O."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          }
+        ],
+        "figure": null,
+        "start_page": 4,
+        "end_page": 4,
+        "section": "5.1–5.2",
+        "topic": "Chemical energetics",
+        "gap": "bond energies: broken − made; definition"
+      },
+      {
+        "number": 8,
+        "stem": "Fig. 8.1 shows the Boltzmann distribution of molecular energies for a gas, with the activation energies of an uncatalysed and a catalysed reaction marked.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "8(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Explain how a catalyst increases the rate of reaction.",
+            "marks": 3,
+            "command_word": "Explain",
+            "stem_chain": [
+              "Fig. 8.1 shows the Boltzmann distribution of molecular energies for a gas, with the activation energies of an uncatalysed and a catalysed reaction marked."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          },
+          {
+            "id": "8(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "State the effect of the catalyst on the area under the curve.",
+            "marks": 1,
+            "command_word": "State",
+            "stem_chain": [
+              "Fig. 8.1 shows the Boltzmann distribution of molecular energies for a gas, with the activation energies of an uncatalysed and a catalysed reaction marked."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          }
+        ],
+        "figure": {
+          "label": "Fig. 8.1",
+          "kind": "vector",
+          "page": 4
+        },
+        "start_page": 4,
+        "end_page": 5,
+        "section": "8.3",
+        "topic": "Reaction kinetics: catalysts and the Boltzmann distribution",
+        "gap": "catalyst: lower Ea, greater proportion ≥ Ea"
+      },
+      {
+        "number": 9,
+        "stem": "Aluminium oxide is amphoteric.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "9(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State what is meant by amphoteric.",
+            "marks": 1,
+            "command_word": "State",
+            "stem_chain": [
+              "Aluminium oxide is amphoteric."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          },
+          {
+            "id": "9(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Write equations for the reaction of Al₂O₃ with hydrochloric acid and with excess NaOH(aq).",
+            "marks": 2,
+            "command_word": "Write",
+            "stem_chain": [
+              "Aluminium oxide is amphoteric."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          },
+          {
+            "id": "9(c)",
+            "label_path": [
+              "c"
+            ],
+            "text": "Silicon(IV) oxide does not dissolve in water. State how its acidic nature is shown.",
+            "marks": 1,
+            "command_word": "State",
+            "stem_chain": [
+              "Aluminium oxide is amphoteric."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          }
+        ],
+        "figure": null,
+        "start_page": 5,
+        "end_page": 5,
+        "section": "9.2",
+        "topic": "Period 3",
+        "gap": "Al₂O₃ amphoteric; SiO₂ insoluble but acidic"
+      },
+      {
+        "number": 10,
+        "stem": "Chlorine water is added separately to aqueous potassium bromide and aqueous potassium iodide.",
+        "total_marks": 6,
+        "items": [
+          {
+            "id": "10(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Describe the observation and write the ionic equation for each reaction.",
+            "marks": 4,
+            "command_word": "Describe",
+            "stem_chain": [
+              "Chlorine water is added separately to aqueous potassium bromide and aqueous potassium iodide."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 6
+          },
+          {
+            "id": "10(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "State and explain whether iodine reacts with aqueous potassium bromide.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "Chlorine water is added separately to aqueous potassium bromide and aqueous potassium iodide."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 6,
+            "end_page": 6
+          }
+        ],
+        "figure": null,
+        "start_page": 5,
+        "end_page": 6,
+        "section": "11.x",
+        "topic": "Group 17",
+        "gap": "displacement colours and ionic equations"
+      },
+      {
+        "number": 11,
+        "stem": "Hydrogen iodide reduces concentrated sulfuric acid to a mixture of products.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "11(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Explain why HI reduces concentrated sulfuric acid but HCl does not.",
+            "marks": 2,
+            "command_word": "Explain",
+            "stem_chain": [
+              "Hydrogen iodide reduces concentrated sulfuric acid to a mixture of products."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 6,
+            "end_page": 6
+          },
+          {
+            "id": "11(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Name the oxidising agent and give the lowest oxidation state of sulfur formed.",
+            "marks": 2,
+            "command_word": "Name",
+            "stem_chain": [
+              "Hydrogen iodide reduces concentrated sulfuric acid to a mixture of products."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 6,
+            "end_page": 6
+          }
+        ],
+        "figure": null,
+        "start_page": 6,
+        "end_page": 6,
+        "section": "11.x",
+        "topic": "Group 17",
+        "gap": "reducing power increases down the group; the oxidising agent is H₂SO₄"
+      },
+      {
+        "number": 12,
+        "stem": "The compound (CH₃)₂CHCH(CH₃)₂ is an alkane.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "12(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Name the compound.",
+            "marks": 1,
+            "command_word": "Name",
+            "stem_chain": [
+              "The compound (CH₃)₂CHCH(CH₃)₂ is an alkane."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 6,
+            "end_page": 6
+          },
+          {
+            "id": "12(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "State what is meant by a homologous series.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "The compound (CH₃)₂CHCH(CH₃)₂ is an alkane."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 6,
+            "end_page": 6
+          }
+        ],
+        "figure": null,
+        "start_page": 6,
+        "end_page": 7,
+        "section": "13.x",
+        "topic": "Introduction to organic chemistry",
+        "gap": "naming branched alkanes; homologous series"
+      },
+      {
+        "number": 13,
+        "stem": "Methane reacts with chlorine in the presence of ultraviolet light.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "13(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Write equations for the initiation step and the two propagation steps.",
+            "marks": 3,
+            "command_word": "Write",
+            "stem_chain": [
+              "Methane reacts with chlorine in the presence of ultraviolet light."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 7,
+            "end_page": 7
+          },
+          {
+            "id": "13(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Write an equation for a termination step.",
+            "marks": 1,
+            "command_word": "Write",
+            "stem_chain": [
+              "Methane reacts with chlorine in the presence of ultraviolet light."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 7,
+            "end_page": 7
+          }
+        ],
+        "figure": null,
+        "start_page": 7,
+        "end_page": 7,
+        "section": "14–15",
+        "topic": "Alkanes and alkenes",
+        "gap": "free-radical substitution: initiation, propagation, termination"
+      },
+      {
+        "number": 14,
+        "stem": "Bromoethane reacts with aqueous sodium hydroxide.",
+        "total_marks": 5,
+        "items": [
+          {
+            "id": "14(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Describe the mechanism of the reaction.",
+            "marks": 3,
+            "command_word": "Describe",
+            "stem_chain": [
+              "Bromoethane reacts with aqueous sodium hydroxide."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 7,
+            "end_page": 7
+          },
+          {
+            "id": "14(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "State why a tertiary halogenoalkane reacts by SN1.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "Bromoethane reacts with aqueous sodium hydroxide."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 7,
+            "end_page": 7
+          }
+        ],
+        "figure": null,
+        "start_page": 7,
+        "end_page": 7,
+        "section": "16.x",
+        "topic": "Halogenoalkanes",
+        "gap": "SN2 one-step bimolecular; SN1 via a carbocation"
+      },
+      {
+        "number": 15,
+        "stem": "Propan-1-ol is a primary alcohol.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "15(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Write the equation for the reaction of propan-1-ol with sodium.",
+            "marks": 1,
+            "command_word": "Write",
+            "stem_chain": [
+              "Propan-1-ol is a primary alcohol."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 7,
+            "end_page": 7
+          },
+          {
+            "id": "15(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "State the reagents and conditions to oxidise propan-1-ol to propanal and the colour change.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "Propan-1-ol is a primary alcohol."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 8,
+            "end_page": 8
+          }
+        ],
+        "figure": null,
+        "start_page": 7,
+        "end_page": 8,
+        "section": "17.x",
+        "topic": "Alcohols",
+        "gap": "sodium reaction; oxidation to the aldehyde"
+      },
+      {
+        "number": 16,
+        "stem": "Propanal reacts with HCN in the presence of KCN.",
+        "total_marks": 5,
+        "items": [
+          {
+            "id": "16(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State the type of mechanism and name the organic product.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "Propanal reacts with HCN in the presence of KCN."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 8,
+            "end_page": 8
+          },
+          {
+            "id": "16(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Describe the mechanism.",
+            "marks": 3,
+            "command_word": "Describe",
+            "stem_chain": [
+              "Propanal reacts with HCN in the presence of KCN."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 8,
+            "end_page": 8
+          }
+        ],
+        "figure": null,
+        "start_page": 8,
+        "end_page": 8,
+        "section": "18–19",
+        "topic": "Carbonyl compounds and carboxylic acids",
+        "gap": "HCN with carbonyls: nucleophilic ADDITION"
+      },
+      {
+        "number": 17,
+        "stem": "Propan-1-ol, propanal and propanoic acid are analysed by infrared spectroscopy.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "17(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State the new absorption seen when propan-1-ol is oxidised to propanal.",
+            "marks": 1,
+            "command_word": "State",
+            "stem_chain": [
+              "Propan-1-ol, propanal and propanoic acid are analysed by infrared spectroscopy."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 8,
+            "end_page": 8
+          },
+          {
+            "id": "17(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "State two differences between the infrared spectrum of propanoic acid and propan-1-ol.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "Propan-1-ol, propanal and propanoic acid are analysed by infrared spectroscopy."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 8,
+            "end_page": 8
+          },
+          {
+            "id": "17(c)",
+            "label_path": [
+              "c"
+            ],
+            "text": "State the m/z value of the molecular ion of propan-1-ol.",
+            "marks": 1,
+            "command_word": "State",
+            "stem_chain": [
+              "Propan-1-ol, propanal and propanoic acid are analysed by infrared spectroscopy."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 8,
+            "end_page": 9
+          }
+        ],
+        "figure": null,
+        "start_page": 8,
+        "end_page": 9,
+        "section": "21–22",
+        "topic": "Organic synthesis and analytical techniques",
+        "gap": "infrared absorptions; mass spectrum of an alcohol"
+      }
+    ]
+  },
+  "mark_scheme": {
+    "file": "9701_w98_ms_21.pdf",
+    "page_count": 4,
+    "format": "chem_guidance",
+    "columns": [
+      "Question",
+      "Answer",
+      "Marks",
+      "Guidance"
+    ],
+    "total_marks": 67,
+    "rows": [
+      {
+        "id": "1(a)",
+        "marks": 2,
+        "answer_lines": [
+          "186 ✓",
+          "188 ✓",
+          "190 ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": [
+          "allow 186, 188, 190 in any order"
+        ],
+        "page": 2
+      },
+      {
+        "id": "1(b)",
+        "marks": 2,
+        "answer_lines": [
+          "1 : 2 : 1 ✓",
+          "⁷⁹Br⁷⁹Br, ⁷⁹Br⁸¹Br (two ways of combining) and ⁸¹Br⁸¹Br ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "2(a)",
+        "marks": 1,
+        "answer_lines": [
+          "Cl(g) → Cl⁺(g) + e⁻ ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": [
+          "do not allow Cl₂ or ½Cl₂ as the reactant"
+        ],
+        "page": 2
+      },
+      {
+        "id": "2(b)",
+        "marks": 1,
+        "answer_lines": [
+          "Mg⁺(g) → Mg²⁺(g) + e⁻ ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "3(a)",
+        "marks": 2,
+        "answer_lines": [
+          "S: 47.5 ÷ 32.1 = 1.48 and Cl: 52.5 ÷ 35.5 = 1.48 ✓",
+          "ratio 1 : 1 so the empirical formula is SCl ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "3(b)",
+        "marks": 2,
+        "answer_lines": [
+          "empirical formula mass = 67.6 and 135 ÷ 67.6 = 2 ✓",
+          "S₂Cl₂ ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "4(a)",
+        "marks": 1,
+        "answer_lines": [
+          "a shared pair of electrons in which both electrons come from one atom ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "4(b)",
+        "marks": 2,
+        "answer_lines": [
+          "the nitrogen atom donates its lone pair of electrons ✓",
+          "to the H⁺ ion, which has an empty orbital ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "4(c)",
+        "marks": 1,
+        "answer_lines": [
+          "6 bonding pairs and no lone pairs ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": [
+          "sulfur has an expanded octet"
+        ],
+        "page": 2
+      },
+      {
+        "id": "5(a)",
+        "marks": 3,
+        "answer_lines": [
+          "V = 0.500 × 10⁻³ m³ and p = 100 000 Pa ✓",
+          "n = pV / RT = 0.0201 mol ✓",
+          "Mr = 1.20 ÷ 0.0201 = 60 ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": [
+          "allow 59.8 to 60"
+        ],
+        "page": 2
+      },
+      {
+        "id": "6(a)",
+        "marks": 3,
+        "answer_lines": [
+          "cycle: C(s) + 2H₂(g) → CH₄(g) (ΔHf) and both routes ending at CO₂(g) + 2H₂O(l) ✓",
+          "ΔHf = ΔHc(C) + 2ΔHc(H₂) − ΔHc(CH₄) = −394 + 2(−286) − (−890) ✓",
+          "ΔHf = −76 kJ mol⁻¹ ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": [
+          "sign required"
+        ],
+        "page": 2
+      },
+      {
+        "id": "7(a)",
+        "marks": 2,
+        "answer_lines": [
+          "the energy needed to break one mole of a bond ✓",
+          "in gaseous molecules, averaged over a range of compounds ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "7(b)",
+        "marks": 3,
+        "answer_lines": [
+          "bonds broken = 4 × 413 + 2 × 498 = 2648 ✓",
+          "bonds made = 2 × 805 + 4 × 464 = 3466 ✓",
+          "ΔH = 2648 − 3466 = −818 kJ mol⁻¹ ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "8(a)",
+        "marks": 3,
+        "answer_lines": [
+          "provides an alternative pathway with a lower activation energy ✓",
+          "a greater proportion of molecules have energy ≥ the activation energy ✓",
+          "more successful collisions per second ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "8(b)",
+        "marks": 1,
+        "answer_lines": [
+          "none / the area is unchanged because the number of molecules is unchanged ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "9(a)",
+        "marks": 1,
+        "answer_lines": [
+          "reacts with both acids and bases ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "9(b)",
+        "marks": 2,
+        "answer_lines": [
+          "Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O ✓",
+          "Al₂O₃ + 2NaOH + 3H₂O → 2Na[Al(OH)₄] ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "9(c)",
+        "marks": 1,
+        "answer_lines": [
+          "reacts with hot concentrated NaOH: SiO₂ + 2NaOH → Na₂SiO₃ + H₂O ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "10(a)",
+        "marks": 4,
+        "answer_lines": [
+          "with bromide: orange / brown solution; Cl₂ + 2Br⁻ → 2Cl⁻ + Br₂ ✓",
+          "with iodide: brown solution; Cl₂ + 2I⁻ → 2Cl⁻ + I₂ ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": [
+          "purple vapour only seen on heating"
+        ],
+        "page": 3
+      },
+      {
+        "id": "10(b)",
+        "marks": 2,
+        "answer_lines": [
+          "no reaction ✓",
+          "iodine is a weaker oxidising agent than bromine ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "11(a)",
+        "marks": 2,
+        "answer_lines": [
+          "iodide ions are stronger reducing agents than chloride ions ✓",
+          "reducing power increases down the group ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "11(b)",
+        "marks": 2,
+        "answer_lines": [
+          "the oxidising agent is sulfuric acid (not sulfur) ✓",
+          "−2 (in H₂S) ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "12(a)",
+        "marks": 1,
+        "answer_lines": [
+          "2,3-dimethylbutane ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "12(b)",
+        "marks": 2,
+        "answer_lines": [
+          "a series of compounds with the same functional group and the same general formula ✓",
+          "each member differs from the next by CH₂ and they have similar chemical properties ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "13(a)",
+        "marks": 3,
+        "answer_lines": [
+          "Cl₂ → 2Cl• ✓",
+          "CH₄ + Cl• → CH₃• + HCl ✓",
+          "CH₃• + Cl₂ → CH₃Cl + Cl• ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "13(b)",
+        "marks": 1,
+        "answer_lines": [
+          "CH₃• + Cl• → CH₃Cl ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": [
+          "allow 2Cl• → Cl₂ or 2CH₃• → C₂H₆"
+        ],
+        "page": 3
+      },
+      {
+        "id": "14(a)",
+        "marks": 3,
+        "answer_lines": [
+          "lone pair on OH⁻ attacks the δ+ carbon from the side opposite the bromine ✓",
+          "curly arrows from the lone pair to carbon and from the C–Br bond to Br ✓",
+          "one step through a transition state (bimolecular, SN2) ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "14(b)",
+        "marks": 2,
+        "answer_lines": [
+          "it forms a stable tertiary carbocation ✓",
+          "rate depends on [halogenoalkane] only (two steps) ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "15(a)",
+        "marks": 1,
+        "answer_lines": [
+          "2CH₃CH₂CH₂OH + 2Na → 2CH₃CH₂CH₂ONa + H₂ ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "15(b)",
+        "marks": 2,
+        "answer_lines": [
+          "acidified potassium dichromate(VI), heat, distil off the product as it forms ✓",
+          "orange to green ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 4
+      },
+      {
+        "id": "16(a)",
+        "marks": 2,
+        "answer_lines": [
+          "nucleophilic addition ✓",
+          "2-hydroxybutanenitrile ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 4
+      },
+      {
+        "id": "16(b)",
+        "marks": 3,
+        "answer_lines": [
+          "lone pair on CN⁻ attacks the δ+ carbon of C=O ✓",
+          "curly arrow from the C=O π bond to oxygen forming an intermediate anion ✓",
+          "oxygen is protonated by HCN / H₂O ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 4
+      },
+      {
+        "id": "17(a)",
+        "marks": 1,
+        "answer_lines": [
+          "C=O at about 1700 cm⁻¹ (1680–1750 cm⁻¹) ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 4
+      },
+      {
+        "id": "17(b)",
+        "marks": 2,
+        "answer_lines": [
+          "propanoic acid shows a C=O absorption near 1700 cm⁻¹; propan-1-ol does not ✓",
+          "the O–H of the acid is very broad (2500–3300 cm⁻¹); the alcohol O–H is 3200–3600 cm⁻¹ ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 4
+      },
+      {
+        "id": "17(c)",
+        "marks": 1,
+        "answer_lines": [
+          "60 ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      }
+    ]
+  },
+  "noise_strings": [
+    "SYNTHETIC FIXTURE - not a Cambridge paper",
+    "9701/21/O/N/98",
+    "[Turn over",
+    "<page number>",
+    "[Total: n]",
+    "answer = ........"
+  ]
+}

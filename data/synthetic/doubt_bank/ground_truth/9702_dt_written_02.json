@@ -1,0 +1,732 @@
+{
+  "paper_id": "9702_dt_written_02",
+  "synthetic": true,
+  "subject": "physics",
+  "syllabus": "9702",
+  "paper_type": "written",
+  "set": 2,
+  "sections": [
+    "1.1–1.3",
+    "3.1",
+    "3.3",
+    "4.1–4.2",
+    "4.3",
+    "5.1–5.2",
+    "7.1–7.3",
+    "8.1–8.4",
+    "9.1–9.3",
+    "10.1–10.3"
+  ],
+  "question_paper": {
+    "file": "9702_dt_written_02_qp.pdf",
+    "page_count": 6,
+    "total_marks": 37,
+    "questions": [
+      {
+        "number": 1,
+        "stem": "The speed v of a transverse wave on a stretched string depends on the tension T and the mass per unit length μ of the string. A student suggests v = √(T / μ).",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "1(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Show that this equation is homogeneous.",
+            "marks": 3,
+            "command_word": "Show",
+            "stem_chain": [
+              "The speed v of a transverse wave on a stretched string depends on the tension T and the mass per unit length μ of the string. A student suggests v = √(T / μ)."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 2,
+        "section": "1.1–1.3",
+        "topic": "Physical quantities, units, errors and uncertainties",
+        "gap": "homogeneity of equations"
+      },
+      {
+        "number": 2,
+        "stem": "A lift carries a passenger of mass 70 kg. The lift is moving upwards and is slowing down with a deceleration of 1.2 m s⁻².",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "2(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State the direction of the acceleration of the lift.",
+            "marks": 1,
+            "command_word": "State",
+            "stem_chain": [
+              "A lift carries a passenger of mass 70 kg. The lift is moving upwards and is slowing down with a deceleration of 1.2 m s⁻²."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          },
+          {
+            "id": "2(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Calculate the force of the floor on the passenger.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A lift carries a passenger of mass 70 kg. The lift is moving upwards and is slowing down with a deceleration of 1.2 m s⁻²."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ N",
+            "start_page": 2,
+            "end_page": 2
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 2,
+        "section": "3.1",
+        "topic": "Dynamics: Newton's laws, connected bodies, lifts",
+        "gap": "lift: direction of the acceleration decides T = m(g ∓ a)"
+      },
+      {
+        "number": 3,
+        "stem": "Trolley A (0.80 kg) moves at +1.5 m s⁻¹ towards trolley B (0.40 kg), which moves at −1.0 m s⁻¹. The trolleys stick together.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "3(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the common velocity after the collision. Give the direction.",
+            "marks": 3,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "Trolley A (0.80 kg) moves at +1.5 m s⁻¹ towards trolley B (0.40 kg), which moves at −1.0 m s⁻¹. The trolleys stick together."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ m s⁻¹",
+            "start_page": 2,
+            "end_page": 2
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 2,
+        "section": "3.3",
+        "topic": "Momentum",
+        "gap": "direction signs in collisions"
+      },
+      {
+        "number": 4,
+        "stem": "A uniform horizontal beam of length 2.0 m and weight 80 N is hinged to a wall at its left end. A light cable joins the right end of the beam to the wall above the hinge. The cable makes an angle of 30° with the beam.",
+        "total_marks": 6,
+        "items": [
+          {
+            "id": "4(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the tension in the cable.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A uniform horizontal beam of length 2.0 m and weight 80 N is hinged to a wall at its left end. A light cable joins the right end of the beam to the wall above the hinge. The cable makes an angle of 30° with the beam."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ N",
+            "start_page": 2,
+            "end_page": 3
+          },
+          {
+            "id": "4(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Calculate the horizontal and vertical components of the force of the hinge on the beam.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A uniform horizontal beam of length 2.0 m and weight 80 N is hinged to a wall at its left end. A light cable joins the right end of the beam to the wall above the hinge. The cable makes an angle of 30° with the beam."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          },
+          {
+            "id": "4(c)",
+            "label_path": [
+              "c"
+            ],
+            "text": "A load is now hung from the middle of the beam. State and explain what happens to the horizontal force of the hinge.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "A uniform horizontal beam of length 2.0 m and weight 80 N is hinged to a wall at its left end. A light cable joins the right end of the beam to the wall above the hinge. The cable makes an angle of 30° with the beam."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 3,
+        "section": "4.1–4.2",
+        "topic": "Turning effects of forces; equilibrium",
+        "gap": "hinge forces from the two equilibrium conditions"
+      },
+      {
+        "number": 5,
+        "stem": "A block of height h and horizontal cross-sectional area A is fully submerged in a fluid of density ρ.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "5(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Explain how the pressure difference in the fluid gives rise to an upthrust on the block.",
+            "marks": 3,
+            "command_word": "Explain",
+            "stem_chain": [
+              "A block of height h and horizontal cross-sectional area A is fully submerged in a fluid of density ρ."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          }
+        ],
+        "figure": null,
+        "start_page": 3,
+        "end_page": 3,
+        "section": "4.3",
+        "topic": "Density and pressure; upthrust",
+        "gap": "upthrust derived from the pressure difference top-to-bottom"
+      },
+      {
+        "number": 6,
+        "stem": "An electric kettle is rated 230 V, 2.4 kW.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "6(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the current in the kettle.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "An electric kettle is rated 230 V, 2.4 kW."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ A",
+            "start_page": 3,
+            "end_page": 3
+          },
+          {
+            "id": "6(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Calculate the energy transferred in 3.0 minutes.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "An electric kettle is rated 230 V, 2.4 kW."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ J",
+            "start_page": 4,
+            "end_page": 4
+          }
+        ],
+        "figure": null,
+        "start_page": 3,
+        "end_page": 4,
+        "section": "5.1–5.2",
+        "topic": "Work, energy, power",
+        "gap": "P = VI when the circuit quantity is asked for"
+      },
+      {
+        "number": 7,
+        "stem": "Fig. 7.1 shows the trace on a CRO screen. The time-base is set to 5.0 ms per division and the Y-gain to 2.0 V per division.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "7(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Determine the frequency of the signal.",
+            "marks": 2,
+            "command_word": "Determine",
+            "stem_chain": [
+              "Fig. 7.1 shows the trace on a CRO screen. The time-base is set to 5.0 ms per division and the Y-gain to 2.0 V per division."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ Hz",
+            "start_page": 4,
+            "end_page": 4
+          },
+          {
+            "id": "7(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Determine the amplitude of the signal.",
+            "marks": 2,
+            "command_word": "Determine",
+            "stem_chain": [
+              "Fig. 7.1 shows the trace on a CRO screen. The time-base is set to 5.0 ms per division and the Y-gain to 2.0 V per division."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ V",
+            "start_page": 4,
+            "end_page": 4
+          }
+        ],
+        "figure": {
+          "label": "Fig. 7.1",
+          "kind": "vector",
+          "page": 4
+        },
+        "start_page": 4,
+        "end_page": 4,
+        "section": "7.1–7.3",
+        "topic": "Waves",
+        "gap": "reading a CRO trace: time-base and y-gain"
+      },
+      {
+        "number": 8,
+        "stem": "In a double-slit experiment the fringe spacing is 2.4 mm.",
+        "total_marks": 2,
+        "items": [
+          {
+            "id": "8(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the distance between the second dark fringe on one side of the central maximum and the second dark fringe on the other side.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "In a double-slit experiment the fringe spacing is 2.4 mm."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ mm",
+            "start_page": 4,
+            "end_page": 5
+          }
+        ],
+        "figure": null,
+        "start_page": 4,
+        "end_page": 5,
+        "section": "8.1–8.4",
+        "topic": "Superposition",
+        "gap": "dark fringes at (n + ½)x on both sides of the centre"
+      },
+      {
+        "number": 9,
+        "stem": "Fig. 9.1 shows the I–V characteristic of a filament lamp.",
+        "total_marks": 6,
+        "items": [
+          {
+            "id": "9(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Describe how the resistance of the lamp changes as the potential difference increases.",
+            "marks": 2,
+            "command_word": "Describe",
+            "stem_chain": [
+              "Fig. 9.1 shows the I–V characteristic of a filament lamp."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          },
+          {
+            "id": "9(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Explain this change in terms of electrons and ions.",
+            "marks": 2,
+            "command_word": "Explain",
+            "stem_chain": [
+              "Fig. 9.1 shows the I–V characteristic of a filament lamp."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          },
+          {
+            "id": "9(c)",
+            "label_path": [
+              "c"
+            ],
+            "text": "State Ohm's law, including the condition needed.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "Fig. 9.1 shows the I–V characteristic of a filament lamp."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          }
+        ],
+        "figure": {
+          "label": "Fig. 9.1",
+          "kind": "vector",
+          "page": 5
+        },
+        "start_page": 5,
+        "end_page": 6,
+        "section": "9.1–9.3",
+        "topic": "Current electricity",
+        "gap": "I–V of a filament lamp in the examiner's words; Ohm's law"
+      },
+      {
+        "number": 10,
+        "stem": "Fig. 10.1 shows a 12 V cell of negligible internal resistance connected to a 4.0 kΩ resistor in series with an 8.0 kΩ resistor. A voltmeter of resistance 8.0 kΩ is connected across the 8.0 kΩ resistor.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "10(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the potential difference across the 8.0 kΩ resistor when the voltmeter is not connected.",
+            "marks": 1,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "Fig. 10.1 shows a 12 V cell of negligible internal resistance connected to a 4.0 kΩ resistor in series with an 8.0 kΩ resistor. A voltmeter of resistance 8.0 kΩ is connected across the 8.0 kΩ resistor."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ V",
+            "start_page": 6,
+            "end_page": 6
+          },
+          {
+            "id": "10(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Calculate the voltmeter reading.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "Fig. 10.1 shows a 12 V cell of negligible internal resistance connected to a 4.0 kΩ resistor in series with an 8.0 kΩ resistor. A voltmeter of resistance 8.0 kΩ is connected across the 8.0 kΩ resistor."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ V",
+            "start_page": 6,
+            "end_page": 6
+          }
+        ],
+        "figure": {
+          "label": "Fig. 10.1",
+          "kind": "vector",
+          "page": 6
+        },
+        "start_page": 6,
+        "end_page": 6,
+        "section": "10.1–10.3",
+        "topic": "D.C. circuits",
+        "gap": "potential dividers: loaded sliders and reasoning about split currents"
+      }
+    ]
+  },
+  "mark_scheme": {
+    "file": "9702_dt_written_02_ms.pdf",
+    "page_count": 3,
+    "format": "phys_marks_codes",
+    "columns": [
+      "Question",
+      "Answer",
+      "Marks"
+    ],
+    "total_marks": 37,
+    "rows": [
+      {
+        "id": "1(a)",
+        "marks": 3,
+        "answer_lines": [
+          "base units of T are kg m s⁻²",
+          "base units of μ are kg m⁻¹, so T / μ has units m² s⁻²",
+          "√(m² s⁻²) = m s⁻¹, the units of v"
+        ],
+        "mark_codes": [
+          "B1",
+          "B1",
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "2(a)",
+        "marks": 1,
+        "answer_lines": [
+          "downwards"
+        ],
+        "mark_codes": [
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "2(b)",
+        "marks": 2,
+        "answer_lines": [
+          "mg − R = ma",
+          "R = 70 × (9.81 − 1.2) = 600 N"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "3(a)",
+        "marks": 3,
+        "answer_lines": [
+          "total momentum before = 0.80 × 1.5 + 0.40 × (−1.0) = 0.80 kg m s⁻¹",
+          "v = 0.80 / 1.20",
+          "v = +0.67 m s⁻¹ in the direction of A's original motion"
+        ],
+        "mark_codes": [
+          "C1",
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "4(a)",
+        "marks": 2,
+        "answer_lines": [
+          "moments about the hinge: T sin 30° × 2.0 = 80 × 1.0",
+          "T = 80 N"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "4(b)",
+        "marks": 2,
+        "answer_lines": [
+          "horizontal = T cos 30° = 69 N",
+          "vertical = 80 − T sin 30° = 40 N"
+        ],
+        "mark_codes": [
+          "A1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "4(c)",
+        "marks": 2,
+        "answer_lines": [
+          "it increases",
+          "tension must increase to balance the extra moment so its horizontal component T cos 30° increases"
+        ],
+        "mark_codes": [
+          "B1",
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "5(a)",
+        "marks": 3,
+        "answer_lines": [
+          "pressure increases with depth so pressure on bottom face > pressure on top face",
+          "force on bottom face greater than on top face so resultant upward force",
+          "resultant = ρghA = weight of fluid displaced"
+        ],
+        "mark_codes": [
+          "B1",
+          "B1",
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "6(a)",
+        "marks": 2,
+        "answer_lines": [
+          "I = P / V = 2400 / 230",
+          "I = 10.4 A"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "6(b)",
+        "marks": 2,
+        "answer_lines": [
+          "E = Pt = 2400 × 180",
+          "E = 4.3 × 10⁵ J"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "7(a)",
+        "marks": 2,
+        "answer_lines": [
+          "period = 5.0 divisions × 5.0 ms = 25 ms",
+          "f = 1 / T = 40 Hz"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "7(b)",
+        "marks": 2,
+        "answer_lines": [
+          "amplitude = 2.0 divisions",
+          "= 2.0 × 2.0 = 4.0 V"
+        ],
+        "mark_codes": [
+          "B1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "8(a)",
+        "marks": 2,
+        "answer_lines": [
+          "second dark fringe is 1.5 fringe spacings from the centre",
+          "separation = 2 × 1.5 × 2.4 = 7.2 mm"
+        ],
+        "mark_codes": [
+          "B1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "9(a)",
+        "marks": 2,
+        "answer_lines": [
+          "the gradient of the graph decreases",
+          "so the resistance increases"
+        ],
+        "mark_codes": [
+          "B1",
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "9(b)",
+        "marks": 2,
+        "answer_lines": [
+          "temperature of the filament increases",
+          "ions vibrate with greater amplitude so there are more collisions with electrons"
+        ],
+        "mark_codes": [
+          "B1",
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "9(c)",
+        "marks": 2,
+        "answer_lines": [
+          "current is proportional to potential difference",
+          "provided the temperature is constant"
+        ],
+        "mark_codes": [
+          "B1",
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "10(a)",
+        "marks": 1,
+        "answer_lines": [
+          "V = 12 × 8.0 / (4.0 + 8.0) = 8.0 V"
+        ],
+        "mark_codes": [
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "10(b)",
+        "marks": 2,
+        "answer_lines": [
+          "parallel combination of 8.0 kΩ and 8.0 kΩ = 4.0 kΩ",
+          "V = 12 × 4.0 / (4.0 + 4.0) = 6.0 V"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 3
+      }
+    ]
+  },
+  "noise_strings": [
+    "SYNTHETIC FIXTURE - not a Cambridge paper",
+    "9702 doubt-topic bank - written 02",
+    "[Turn over",
+    "<page number>",
+    "[Total: n]",
+    "answer = ........"
+  ]
+}

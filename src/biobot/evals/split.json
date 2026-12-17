@@ -1,0 +1,13 @@
+{
+  "note": "Which generated sets may be scored. Change this and say so in the run report.",
+  "practice": {
+    "comment": "Visible during development. Never counted in a reported score.",
+    "mcq_sets": [1],
+    "written_sets": [1, 2, 3]
+  },
+  "holdout": {
+    "comment": "The only score. Keep the tutor away from these while developing.",
+    "mcq_sets": [2],
+    "written_sets": [4, 5]
+  }
+}

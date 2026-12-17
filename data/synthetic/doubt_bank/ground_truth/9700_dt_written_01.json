@@ -1,0 +1,530 @@
+{
+  "paper_id": "9700_dt_written_01",
+  "synthetic": true,
+  "subject": "biology",
+  "syllabus": "9700",
+  "paper_type": "written",
+  "set": 1,
+  "sections": [
+    "1",
+    "2",
+    "6.1",
+    "8.2",
+    "8.3",
+    "8.4",
+    "10.1",
+    "11.2"
+  ],
+  "question_paper": {
+    "file": "9700_dt_written_01_qp.pdf",
+    "page_count": 4,
+    "total_marks": 29,
+    "questions": [
+      {
+        "number": 1,
+        "stem": "Microtubules are part of the cytoskeleton.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "1(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State the name of the protein from which microtubules are made.",
+            "marks": 1,
+            "command_word": "State",
+            "stem_chain": [
+              "Microtubules are part of the cytoskeleton."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          },
+          {
+            "id": "1(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Describe the role of microtubules in mitosis.",
+            "marks": 3,
+            "command_word": "Describe",
+            "stem_chain": [
+              "Microtubules are part of the cytoskeleton."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 2,
+        "section": "1",
+        "topic": "Cell structure: microtubules and centrioles",
+        "gap": "microtubules and the spindle"
+      },
+      {
+        "number": 2,
+        "stem": "Haemoglobin is a globular protein.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "2(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State the number of polypeptide chains in a molecule of haemoglobin.",
+            "marks": 1,
+            "command_word": "State",
+            "stem_chain": [
+              "Haemoglobin is a globular protein."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          },
+          {
+            "id": "2(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Explain why haemoglobin is said to have a quaternary structure and a prosthetic group.",
+            "marks": 3,
+            "command_word": "Explain",
+            "stem_chain": [
+              "Haemoglobin is a globular protein."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 2,
+        "section": "2",
+        "topic": "Biological molecules: amino acids, peptide bond, protein structure",
+        "gap": "haemoglobin: four chains and a prosthetic group"
+      },
+      {
+        "number": 3,
+        "stem": "A sample of DNA contains 30% adenine.",
+        "total_marks": 2,
+        "items": [
+          {
+            "id": "3(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the percentage of guanine in the sample.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A sample of DNA contains 30% adenine."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ %",
+            "start_page": 2,
+            "end_page": 2
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 2,
+        "section": "6.1",
+        "topic": "DNA replication",
+        "gap": "base-pairing calculation"
+      },
+      {
+        "number": 4,
+        "stem": "Carbon dioxide is transported from respiring tissues to the lungs.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "4(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State three ways in which carbon dioxide is transported in the blood.",
+            "marks": 3,
+            "command_word": "State",
+            "stem_chain": [
+              "Carbon dioxide is transported from respiring tissues to the lungs."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          }
+        ],
+        "figure": null,
+        "start_page": 3,
+        "end_page": 3,
+        "section": "8.2",
+        "topic": "Carbon dioxide transport and the chloride shift",
+        "gap": "three ways of carrying CO₂"
+      },
+      {
+        "number": 5,
+        "stem": "The pulmonary artery leaves the right ventricle.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "5(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State where the pulmonary artery carries blood and whether it is oxygenated.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "The pulmonary artery leaves the right ventricle."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          },
+          {
+            "id": "5(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Explain why it is an artery although it carries deoxygenated blood.",
+            "marks": 1,
+            "command_word": "Explain",
+            "stem_chain": [
+              "The pulmonary artery leaves the right ventricle."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          }
+        ],
+        "figure": null,
+        "start_page": 3,
+        "end_page": 3,
+        "section": "8.3",
+        "topic": "Structure of the heart and blood vessels",
+        "gap": "pulmonary artery"
+      },
+      {
+        "number": 6,
+        "stem": "Blood leaves the left ventricle through the aortic valve.",
+        "total_marks": 2,
+        "items": [
+          {
+            "id": "6(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Explain when the semilunar valve opens and when it closes.",
+            "marks": 2,
+            "command_word": "Explain",
+            "stem_chain": [
+              "Blood leaves the left ventricle through the aortic valve."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          }
+        ],
+        "figure": null,
+        "start_page": 3,
+        "end_page": 3,
+        "section": "8.4",
+        "topic": "The cardiac cycle",
+        "gap": "semilunar valves"
+      },
+      {
+        "number": 7,
+        "stem": "Malaria is an infectious disease.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "7(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State the pathogen and the vector of malaria and how it is transmitted.",
+            "marks": 3,
+            "command_word": "State",
+            "stem_chain": [
+              "Malaria is an infectious disease."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 4
+          }
+        ],
+        "figure": null,
+        "start_page": 3,
+        "end_page": 4,
+        "section": "10.1",
+        "topic": "Infectious diseases: malaria and cholera",
+        "gap": "malaria: pathogen, vector, transmission"
+      },
+      {
+        "number": 8,
+        "stem": "Oral rehydration solution is used to treat cholera.",
+        "total_marks": 2,
+        "items": [
+          {
+            "id": "8(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Explain how oral rehydration solution helps.",
+            "marks": 2,
+            "command_word": "Explain",
+            "stem_chain": [
+              "Oral rehydration solution is used to treat cholera."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          }
+        ],
+        "figure": null,
+        "start_page": 4,
+        "end_page": 4,
+        "section": "10.1",
+        "topic": "Infectious diseases: malaria and cholera",
+        "gap": "oral rehydration therapy"
+      },
+      {
+        "number": 9,
+        "stem": "A B lymphocyte responds to an antigen.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "9(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Describe clonal selection.",
+            "marks": 4,
+            "command_word": "Describe",
+            "stem_chain": [
+              "A B lymphocyte responds to an antigen."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          }
+        ],
+        "figure": null,
+        "start_page": 4,
+        "end_page": 4,
+        "section": "11.2",
+        "topic": "Lymphocytes and antibodies",
+        "gap": "clonal selection"
+      },
+      {
+        "number": 10,
+        "stem": "B cells give rise to two types of cell.",
+        "total_marks": 2,
+        "items": [
+          {
+            "id": "10(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State the function of plasma cells and of memory cells.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "B cells give rise to two types of cell."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          }
+        ],
+        "figure": null,
+        "start_page": 4,
+        "end_page": 4,
+        "section": "11.2",
+        "topic": "Lymphocytes and antibodies",
+        "gap": "plasma cells and memory cells"
+      }
+    ]
+  },
+  "mark_scheme": {
+    "file": "9700_dt_written_01_ms.pdf",
+    "page_count": 2,
+    "format": "bio_semicolon",
+    "columns": [
+      "Question",
+      "Answer",
+      "Marks"
+    ],
+    "total_marks": 29,
+    "rows": [
+      {
+        "id": "1(a)",
+        "marks": 1,
+        "answer_lines": [
+          "tubulin ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "1(b)",
+        "marks": 3,
+        "answer_lines": [
+          "form the spindle ;",
+          "attach to the centromeres of the chromosomes ;",
+          "shorten to pull sister chromatids to opposite poles ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "2(a)",
+        "marks": 1,
+        "answer_lines": [
+          "four ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "2(b)",
+        "marks": 3,
+        "answer_lines": [
+          "it has more than one polypeptide chain ;",
+          "each chain has a haem group ;",
+          "the haem group is a non-protein group containing iron ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "3(a)",
+        "marks": 2,
+        "answer_lines": [
+          "A = T = 30% so A + T = 60% ;",
+          "G + C = 40% so G = 20% ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "4(a)",
+        "marks": 3,
+        "answer_lines": [
+          "as hydrogencarbonate ions in the plasma (most) ;",
+          "as carbaminohaemoglobin ;",
+          "dissolved in the plasma ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "5(a)",
+        "marks": 2,
+        "answer_lines": [
+          "to the lungs ;",
+          "deoxygenated ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "5(b)",
+        "marks": 1,
+        "answer_lines": [
+          "it carries blood away from the heart ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "6(a)",
+        "marks": 2,
+        "answer_lines": [
+          "opens when ventricular pressure exceeds aortic pressure ;",
+          "closes when ventricular pressure falls below aortic pressure ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "7(a)",
+        "marks": 3,
+        "answer_lines": [
+          "Plasmodium (a protoctist) ;",
+          "female Anopheles mosquito ;",
+          "transmitted when the mosquito bites and injects saliva containing the pathogen ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "8(a)",
+        "marks": 2,
+        "answer_lines": [
+          "glucose and sodium ions are absorbed by co-transport ;",
+          "water follows by osmosis, rehydrating the body ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "9(a)",
+        "marks": 4,
+        "answer_lines": [
+          "the B cell with a complementary antibody receptor binds the antigen ;",
+          "it is activated by cytokines from a T helper cell ;",
+          "it divides by mitosis (clonal expansion) ;",
+          "cells differentiate into plasma cells and memory cells ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "10(a)",
+        "marks": 2,
+        "answer_lines": [
+          "plasma cells secrete large amounts of specific antibody ;",
+          "memory cells remain in the blood and give a faster, larger response on re-exposure ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      }
+    ]
+  },
+  "noise_strings": [
+    "SYNTHETIC FIXTURE - not a Cambridge paper",
+    "9700 doubt-topic bank - written 01",
+    "[Turn over",
+    "<page number>",
+    "[Total: n]",
+    "answer = ........"
+  ]
+}

@@ -1,0 +1,773 @@
+{
+  "paper_id": "9702_dt_written_03",
+  "synthetic": true,
+  "subject": "physics",
+  "syllabus": "9702",
+  "paper_type": "written",
+  "set": 3,
+  "sections": [
+    "1.1–1.3",
+    "3.1",
+    "3.3",
+    "4.1–4.2",
+    "4.3",
+    "6.1–6.2",
+    "7.1–7.3",
+    "8.1–8.4",
+    "9.1–9.3",
+    "11.1–11.2"
+  ],
+  "question_paper": {
+    "file": "9702_dt_written_03_qp.pdf",
+    "page_count": 5,
+    "total_marks": 38,
+    "questions": [
+      {
+        "number": 1,
+        "stem": "A car travels along a motorway.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "1(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Estimate the kinetic energy of the car. State the values you use.",
+            "marks": 3,
+            "command_word": "Estimate",
+            "stem_chain": [
+              "A car travels along a motorway."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ J",
+            "start_page": 2,
+            "end_page": 2
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 2,
+        "section": "1.1–1.3",
+        "topic": "Physical quantities, units, errors and uncertainties",
+        "gap": "order-of-magnitude estimate left blank"
+      },
+      {
+        "number": 2,
+        "stem": "A block of mass 3.0 kg is pulled along a rough horizontal surface by a force of 20 N. The friction force is 6.0 N.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "2(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State the resultant force on the block.",
+            "marks": 1,
+            "command_word": "State",
+            "stem_chain": [
+              "A block of mass 3.0 kg is pulled along a rough horizontal surface by a force of 20 N. The friction force is 6.0 N."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          },
+          {
+            "id": "2(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Calculate the acceleration of the block.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A block of mass 3.0 kg is pulled along a rough horizontal surface by a force of 20 N. The friction force is 6.0 N."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ m s⁻²",
+            "start_page": 2,
+            "end_page": 2
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 2,
+        "section": "3.1",
+        "topic": "Dynamics: Newton's laws, connected bodies, lifts",
+        "gap": "resultant force written as the force asked for"
+      },
+      {
+        "number": 3,
+        "stem": "A 2.0 kg mass moving at 3.0 m s⁻¹ collides head-on with a stationary 1.0 kg mass. Afterwards the speeds are 1.0 m s⁻¹ and 4.0 m s⁻¹ in the original direction.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "3(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State what is meant by an elastic collision.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "A 2.0 kg mass moving at 3.0 m s⁻¹ collides head-on with a stationary 1.0 kg mass. Afterwards the speeds are 1.0 m s⁻¹ and 4.0 m s⁻¹ in the original direction."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          },
+          {
+            "id": "3(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Show that the collision is elastic.",
+            "marks": 2,
+            "command_word": "Show",
+            "stem_chain": [
+              "A 2.0 kg mass moving at 3.0 m s⁻¹ collides head-on with a stationary 1.0 kg mass. Afterwards the speeds are 1.0 m s⁻¹ and 4.0 m s⁻¹ in the original direction."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 2,
+        "section": "3.3",
+        "topic": "Momentum",
+        "gap": "elastic collision test"
+      },
+      {
+        "number": 4,
+        "stem": "A pair of forces of 15 N acts on a steering wheel, as a couple, with a perpendicular distance of 0.40 m between their lines of action.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "4(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State what is meant by a couple.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "A pair of forces of 15 N acts on a steering wheel, as a couple, with a perpendicular distance of 0.40 m between their lines of action."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          },
+          {
+            "id": "4(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Calculate the torque of the couple.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A pair of forces of 15 N acts on a steering wheel, as a couple, with a perpendicular distance of 0.40 m between their lines of action."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ N m",
+            "start_page": 3,
+            "end_page": 3
+          }
+        ],
+        "figure": null,
+        "start_page": 3,
+        "end_page": 3,
+        "section": "4.1–4.2",
+        "topic": "Turning effects of forces; equilibrium",
+        "gap": "definition of a couple and its torque"
+      },
+      {
+        "number": 5,
+        "stem": "A block of mass 0.50 kg and density 2500 kg m⁻³ is suspended from a newton-meter and lowered fully into water of density 1000 kg m⁻³.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "5(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the reading on the newton-meter.",
+            "marks": 3,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A block of mass 0.50 kg and density 2500 kg m⁻³ is suspended from a newton-meter and lowered fully into water of density 1000 kg m⁻³."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ N",
+            "start_page": 3,
+            "end_page": 3
+          }
+        ],
+        "figure": null,
+        "start_page": 3,
+        "end_page": 3,
+        "section": "4.3",
+        "topic": "Density and pressure; upthrust",
+        "gap": "upthrust = weight of fluid displaced"
+      },
+      {
+        "number": 6,
+        "stem": "A wire of diameter 0.60 mm and original length 2.5 m extends by 1.5 mm when a force of 30 N is applied.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "6(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the stress in the wire.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A wire of diameter 0.60 mm and original length 2.5 m extends by 1.5 mm when a force of 30 N is applied."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ Pa",
+            "start_page": 3,
+            "end_page": 3
+          },
+          {
+            "id": "6(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Calculate the strain.",
+            "marks": 1,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A wire of diameter 0.60 mm and original length 2.5 m extends by 1.5 mm when a force of 30 N is applied."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          },
+          {
+            "id": "6(c)",
+            "label_path": [
+              "c"
+            ],
+            "text": "Calculate the Young modulus of the material.",
+            "marks": 1,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A wire of diameter 0.60 mm and original length 2.5 m extends by 1.5 mm when a force of 30 N is applied."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ Pa",
+            "start_page": 3,
+            "end_page": 4
+          }
+        ],
+        "figure": null,
+        "start_page": 3,
+        "end_page": 4,
+        "section": "6.1–6.2",
+        "topic": "Deformation of solids",
+        "gap": "stress area from the diameter; strain = extension / original length"
+      },
+      {
+        "number": 7,
+        "stem": "An ambulance siren emits sound of frequency 700 Hz. The ambulance moves at 25 m s⁻¹ along a straight road past a stationary observer. The speed of sound is 340 m s⁻¹.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "7(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the frequency heard as the ambulance approaches.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "An ambulance siren emits sound of frequency 700 Hz. The ambulance moves at 25 m s⁻¹ along a straight road past a stationary observer. The speed of sound is 340 m s⁻¹."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ Hz",
+            "start_page": 4,
+            "end_page": 4
+          },
+          {
+            "id": "7(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Calculate the frequency heard as the ambulance moves away.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "An ambulance siren emits sound of frequency 700 Hz. The ambulance moves at 25 m s⁻¹ along a straight road past a stationary observer. The speed of sound is 340 m s⁻¹."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ Hz",
+            "start_page": 4,
+            "end_page": 4
+          }
+        ],
+        "figure": null,
+        "start_page": 4,
+        "end_page": 4,
+        "section": "7.1–7.3",
+        "topic": "Waves",
+        "gap": "Doppler effect: which sign, and the size check"
+      },
+      {
+        "number": 8,
+        "stem": "A stretched string of length 0.80 m is fixed at both ends. Its fundamental frequency is 150 Hz.",
+        "total_marks": 5,
+        "items": [
+          {
+            "id": "8(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the speed of the waves on the string.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A stretched string of length 0.80 m is fixed at both ends. Its fundamental frequency is 150 Hz."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ m s⁻¹",
+            "start_page": 4,
+            "end_page": 4
+          },
+          {
+            "id": "8(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "State the frequency of the next possible stationary wave on the string.",
+            "marks": 1,
+            "command_word": "State",
+            "stem_chain": [
+              "A stretched string of length 0.80 m is fixed at both ends. Its fundamental frequency is 150 Hz."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ Hz",
+            "start_page": 4,
+            "end_page": 4
+          },
+          {
+            "id": "8(c)",
+            "label_path": [
+              "c"
+            ],
+            "text": "A pipe of length 0.25 m is closed at one end. Calculate its fundamental frequency (speed of sound 340 m s⁻¹).",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A stretched string of length 0.80 m is fixed at both ends. Its fundamental frequency is 150 Hz."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ Hz",
+            "start_page": 4,
+            "end_page": 4
+          }
+        ],
+        "figure": null,
+        "start_page": 4,
+        "end_page": 4,
+        "section": "8.1–8.4",
+        "topic": "Superposition",
+        "gap": "stationary waves: allowed frequencies, strings and pipes"
+      },
+      {
+        "number": 9,
+        "stem": "Two resistors of 12 Ω and 4.0 Ω are connected first in series and then in parallel across the same cell.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "9(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Determine the ratio power in 12 Ω resistor : power in 4.0 Ω resistor when they are in series.",
+            "marks": 2,
+            "command_word": "Determine",
+            "stem_chain": [
+              "Two resistors of 12 Ω and 4.0 Ω are connected first in series and then in parallel across the same cell."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          },
+          {
+            "id": "9(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Determine the same ratio when they are in parallel.",
+            "marks": 2,
+            "command_word": "Determine",
+            "stem_chain": [
+              "Two resistors of 12 Ω and 4.0 Ω are connected first in series and then in parallel across the same cell."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          }
+        ],
+        "figure": null,
+        "start_page": 5,
+        "end_page": 5,
+        "section": "9.1–9.3",
+        "topic": "Current electricity",
+        "gap": "power ratios with the right quantity held constant"
+      },
+      {
+        "number": 10,
+        "stem": "Carbon-14 undergoes β⁻ decay to form nitrogen.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "10(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Complete the decay equation ¹⁴₆C → ... showing the nucleon and proton number of every particle.",
+            "marks": 2,
+            "command_word": "Complete",
+            "stem_chain": [
+              "Carbon-14 undergoes β⁻ decay to form nitrogen."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          },
+          {
+            "id": "10(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "State why an antineutrino and not a neutrino is emitted.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "Carbon-14 undergoes β⁻ decay to form nitrogen."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          }
+        ],
+        "figure": null,
+        "start_page": 5,
+        "end_page": 5,
+        "section": "11.1–11.2",
+        "topic": "Particle and nuclear physics",
+        "gap": "decay equations: numbers on every particle"
+      }
+    ]
+  },
+  "mark_scheme": {
+    "file": "9702_dt_written_03_ms.pdf",
+    "page_count": 3,
+    "format": "phys_marks_codes",
+    "columns": [
+      "Question",
+      "Answer",
+      "Marks"
+    ],
+    "total_marks": 38,
+    "rows": [
+      {
+        "id": "1(a)",
+        "marks": 3,
+        "answer_lines": [
+          "mass of car about 1000 kg (allow 800–1500 kg)",
+          "speed about 30 m s⁻¹ (allow 25–35 m s⁻¹)",
+          "E = ½mv² ≈ 5 × 10⁵ J (allow 3 × 10⁵ to 1 × 10⁶ J)"
+        ],
+        "mark_codes": [
+          "B1",
+          "B1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "2(a)",
+        "marks": 1,
+        "answer_lines": [
+          "14 N"
+        ],
+        "mark_codes": [
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "2(b)",
+        "marks": 2,
+        "answer_lines": [
+          "a = F / m = 14 / 3.0",
+          "a = 4.7 m s⁻²"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "3(a)",
+        "marks": 2,
+        "answer_lines": [
+          "total kinetic energy is conserved",
+          "relative speed of approach = relative speed of separation"
+        ],
+        "mark_codes": [
+          "B1",
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "3(b)",
+        "marks": 2,
+        "answer_lines": [
+          "momentum: 6.0 = 2.0 × 1.0 + 1.0 × 4.0 (conserved)",
+          "KE before 9.0 J, KE after ½ × 2.0 × 1.0² + ½ × 1.0 × 4.0² = 9.0 J (equal)"
+        ],
+        "mark_codes": [
+          "B1",
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "4(a)",
+        "marks": 2,
+        "answer_lines": [
+          "a pair of equal and opposite forces",
+          "whose lines of action do not coincide"
+        ],
+        "mark_codes": [
+          "B1",
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "4(b)",
+        "marks": 2,
+        "answer_lines": [
+          "torque = force × perpendicular distance between the lines of action",
+          "= 15 × 0.40 = 6.0 N m"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "5(a)",
+        "marks": 3,
+        "answer_lines": [
+          "V = m / ρ = 2.0 × 10⁻⁴ m³, upthrust = ρgV = 1.96 N",
+          "reading = weight − upthrust = 4.91 − 1.96 = 2.9 N"
+        ],
+        "mark_codes": [
+          "C1",
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "6(a)",
+        "marks": 2,
+        "answer_lines": [
+          "A = πd²/4 = 2.83 × 10⁻⁷ m²",
+          "stress = F / A = 1.06 × 10⁸ Pa"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "6(b)",
+        "marks": 1,
+        "answer_lines": [
+          "strain = 1.5 × 10⁻³ / 2.5 = 6.0 × 10⁻⁴"
+        ],
+        "mark_codes": [
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "6(c)",
+        "marks": 1,
+        "answer_lines": [
+          "E = stress / strain = 1.8 × 10¹¹ Pa"
+        ],
+        "mark_codes": [
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "7(a)",
+        "marks": 2,
+        "answer_lines": [
+          "f = f₀v / (v − vₛ)",
+          "f = 700 × 340 / (340 − 25) = 756 Hz"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "7(b)",
+        "marks": 2,
+        "answer_lines": [
+          "f = f₀v / (v + vₛ)",
+          "f = 700 × 340 / (340 + 25) = 652 Hz"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "8(a)",
+        "marks": 2,
+        "answer_lines": [
+          "λ = 2L = 1.6 m",
+          "v = fλ = 150 × 1.6 = 240 m s⁻¹"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "8(b)",
+        "marks": 1,
+        "answer_lines": [
+          "300 Hz"
+        ],
+        "mark_codes": [
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "8(c)",
+        "marks": 2,
+        "answer_lines": [
+          "λ = 4L = 1.0 m",
+          "f = 340 Hz"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "9(a)",
+        "marks": 2,
+        "answer_lines": [
+          "same current so P ∝ R (P = I²R)",
+          "ratio = 3 : 1"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "9(b)",
+        "marks": 2,
+        "answer_lines": [
+          "same p.d. so P ∝ 1/R (P = V²/R)",
+          "ratio = 1 : 3"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "10(a)",
+        "marks": 2,
+        "answer_lines": [
+          "¹⁴₆C → ¹⁴₇N + ⁰₋₁β + ν̄",
+          "nucleon numbers 14 = 14 + 0 + 0 and proton numbers 6 = 7 − 1 + 0"
+        ],
+        "mark_codes": [
+          "B1",
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "10(b)",
+        "marks": 2,
+        "answer_lines": [
+          "lepton number must be conserved",
+          "the electron has lepton number +1 so the antineutrino (−1) is needed"
+        ],
+        "mark_codes": [
+          "B1",
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 3
+      }
+    ]
+  },
+  "noise_strings": [
+    "SYNTHETIC FIXTURE - not a Cambridge paper",
+    "9702 doubt-topic bank - written 03",
+    "[Turn over",
+    "<page number>",
+    "[Total: n]",
+    "answer = ........"
+  ]
+}

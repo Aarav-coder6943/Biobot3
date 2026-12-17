@@ -1,0 +1,919 @@
+{
+  "paper_id": "9700_w98_21",
+  "synthetic": true,
+  "subject": "biology",
+  "syllabus": "9700",
+  "component": "21",
+  "paper_type": "written",
+  "series": "w",
+  "year": 2098,
+  "question_paper": {
+    "file": "9700_w98_qp_21.pdf",
+    "page_count": 7,
+    "total_marks": 51,
+    "questions": [
+      {
+        "number": 1,
+        "stem": "Centrioles are found in animal cells.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "1(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State where centrioles are found in an animal cell.",
+            "marks": 1,
+            "command_word": "State",
+            "stem_chain": [
+              "Centrioles are found in animal cells."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          },
+          {
+            "id": "1(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Describe the structure of a centriole.",
+            "marks": 2,
+            "command_word": "Describe",
+            "stem_chain": [
+              "Centrioles are found in animal cells."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 2,
+        "section": "1",
+        "topic": "Cell structure: microtubules and centrioles",
+        "gap": "centrioles"
+      },
+      {
+        "number": 2,
+        "stem": "A protein has primary and tertiary structure.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "2(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Explain the difference between the primary and tertiary structure of a protein.",
+            "marks": 4,
+            "command_word": "Explain",
+            "stem_chain": [
+              "A protein has primary and tertiary structure."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 2,
+        "section": "2",
+        "topic": "Biological molecules: amino acids, peptide bond, protein structure",
+        "gap": "primary and tertiary structure"
+      },
+      {
+        "number": 3,
+        "stem": "DNA helicase acts at the start of replication.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "3(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State the role of DNA helicase.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "DNA helicase acts at the start of replication."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          },
+          {
+            "id": "3(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Explain why both DNA strands can act as templates.",
+            "marks": 1,
+            "command_word": "Explain",
+            "stem_chain": [
+              "DNA helicase acts at the start of replication."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 2,
+        "section": "6.1",
+        "topic": "DNA replication",
+        "gap": "helicase"
+      },
+      {
+        "number": 4,
+        "stem": "A sample of DNA contains 30% adenine.",
+        "total_marks": 2,
+        "items": [
+          {
+            "id": "4(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the percentage of guanine in the sample.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A sample of DNA contains 30% adenine."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ %",
+            "start_page": 3,
+            "end_page": 3
+          }
+        ],
+        "figure": null,
+        "start_page": 3,
+        "end_page": 3,
+        "section": "6.1",
+        "topic": "DNA replication",
+        "gap": "base-pairing calculation"
+      },
+      {
+        "number": 5,
+        "stem": "Fig. 5.1 shows curve A for myoglobin and curve B for haemoglobin.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "5(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State why curve A has a different shape from curve B.",
+            "marks": 1,
+            "command_word": "State",
+            "stem_chain": [
+              "Fig. 5.1 shows curve A for myoglobin and curve B for haemoglobin."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          },
+          {
+            "id": "5(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Explain the advantage of curve A for myoglobin in muscle.",
+            "marks": 2,
+            "command_word": "Explain",
+            "stem_chain": [
+              "Fig. 5.1 shows curve A for myoglobin and curve B for haemoglobin."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          }
+        ],
+        "figure": {
+          "label": "Fig. 5.1",
+          "kind": "vector",
+          "page": 3
+        },
+        "start_page": 3,
+        "end_page": 3,
+        "section": "8.1",
+        "topic": "Haemoglobin and oxygen transport",
+        "gap": "myoglobin"
+      },
+      {
+        "number": 6,
+        "stem": "Carbon dioxide diffuses into red blood cells.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "6(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State the role of carbonic anhydrase.",
+            "marks": 1,
+            "command_word": "State",
+            "stem_chain": [
+              "Carbon dioxide diffuses into red blood cells."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 4
+          },
+          {
+            "id": "6(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Write the equations to show how hydrogencarbonate ions are formed.",
+            "marks": 2,
+            "command_word": "Write",
+            "stem_chain": [
+              "Carbon dioxide diffuses into red blood cells."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          }
+        ],
+        "figure": null,
+        "start_page": 3,
+        "end_page": 4,
+        "section": "8.2",
+        "topic": "Carbon dioxide transport and the chloride shift",
+        "gap": "carbonic anhydrase"
+      },
+      {
+        "number": 7,
+        "stem": "Some carbon dioxide is carried as carbaminohaemoglobin.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "7(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State how carbaminohaemoglobin forms.",
+            "marks": 1,
+            "command_word": "State",
+            "stem_chain": [
+              "Some carbon dioxide is carried as carbaminohaemoglobin."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          },
+          {
+            "id": "7(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Explain how carbon dioxide is released in the lungs.",
+            "marks": 2,
+            "command_word": "Explain",
+            "stem_chain": [
+              "Some carbon dioxide is carried as carbaminohaemoglobin."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          }
+        ],
+        "figure": null,
+        "start_page": 4,
+        "end_page": 4,
+        "section": "8.2",
+        "topic": "Carbon dioxide transport and the chloride shift",
+        "gap": "carbaminohaemoglobin and release in the lungs"
+      },
+      {
+        "number": 8,
+        "stem": "Atrioventricular valves lie between the atria and the ventricles.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "8(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State the function of the atrioventricular valves.",
+            "marks": 1,
+            "command_word": "State",
+            "stem_chain": [
+              "Atrioventricular valves lie between the atria and the ventricles."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          },
+          {
+            "id": "8(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Explain how the valves are prevented from turning inside out.",
+            "marks": 2,
+            "command_word": "Explain",
+            "stem_chain": [
+              "Atrioventricular valves lie between the atria and the ventricles."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          }
+        ],
+        "figure": null,
+        "start_page": 4,
+        "end_page": 4,
+        "section": "8.3",
+        "topic": "Structure of the heart and blood vessels",
+        "gap": "atrioventricular valves"
+      },
+      {
+        "number": 9,
+        "stem": "Blood leaves the left ventricle through the aortic valve.",
+        "total_marks": 2,
+        "items": [
+          {
+            "id": "9(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Explain when the semilunar valve opens and when it closes.",
+            "marks": 2,
+            "command_word": "Explain",
+            "stem_chain": [
+              "Blood leaves the left ventricle through the aortic valve."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 5
+          }
+        ],
+        "figure": null,
+        "start_page": 4,
+        "end_page": 5,
+        "section": "8.4",
+        "topic": "The cardiac cycle",
+        "gap": "semilunar valves"
+      },
+      {
+        "number": 10,
+        "stem": "A layer of non-conducting tissue lies between the atria and the ventricles.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "10(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Explain the importance of this layer and of the delay at the atrioventricular node.",
+            "marks": 3,
+            "command_word": "Explain",
+            "stem_chain": [
+              "A layer of non-conducting tissue lies between the atria and the ventricles."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          }
+        ],
+        "figure": null,
+        "start_page": 5,
+        "end_page": 5,
+        "section": "8.5",
+        "topic": "Control of the heartbeat",
+        "gap": "AVN delay and non-conducting tissue"
+      },
+      {
+        "number": 11,
+        "stem": "Control of malaria involves several measures.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "11(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Describe three measures used to control malaria.",
+            "marks": 3,
+            "command_word": "Describe",
+            "stem_chain": [
+              "Control of malaria involves several measures."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          }
+        ],
+        "figure": null,
+        "start_page": 5,
+        "end_page": 5,
+        "section": "10.1",
+        "topic": "Infectious diseases: malaria and cholera",
+        "gap": "malaria control"
+      },
+      {
+        "number": 12,
+        "stem": "The cholera toxin causes severe diarrhoea.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "12(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Explain how the toxin causes the loss of water from the body.",
+            "marks": 3,
+            "command_word": "Explain",
+            "stem_chain": [
+              "The cholera toxin causes severe diarrhoea."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          }
+        ],
+        "figure": null,
+        "start_page": 5,
+        "end_page": 6,
+        "section": "10.1",
+        "topic": "Infectious diseases: malaria and cholera",
+        "gap": "cholera toxin"
+      },
+      {
+        "number": 13,
+        "stem": "A neutrophil destroys a bacterium.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "13(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Describe how the neutrophil destroys the bacterium.",
+            "marks": 4,
+            "command_word": "Describe",
+            "stem_chain": [
+              "A neutrophil destroys a bacterium."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 6,
+            "end_page": 6
+          }
+        ],
+        "figure": null,
+        "start_page": 6,
+        "end_page": 6,
+        "section": "11.1",
+        "topic": "Phagocytes and the non-specific response",
+        "gap": "phagocytosis"
+      },
+      {
+        "number": 14,
+        "stem": "A B lymphocyte responds to an antigen.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "14(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Describe clonal selection.",
+            "marks": 4,
+            "command_word": "Describe",
+            "stem_chain": [
+              "A B lymphocyte responds to an antigen."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 6,
+            "end_page": 6
+          }
+        ],
+        "figure": null,
+        "start_page": 6,
+        "end_page": 6,
+        "section": "11.2",
+        "topic": "Lymphocytes and antibodies",
+        "gap": "clonal selection"
+      },
+      {
+        "number": 15,
+        "stem": "Antibodies help to destroy pathogens.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "15(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State three ways in which antibodies help to destroy pathogens.",
+            "marks": 3,
+            "command_word": "State",
+            "stem_chain": [
+              "Antibodies help to destroy pathogens."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 6,
+            "end_page": 6
+          }
+        ],
+        "figure": null,
+        "start_page": 6,
+        "end_page": 7,
+        "section": "11.2",
+        "topic": "Lymphocytes and antibodies",
+        "gap": "antibody functions"
+      },
+      {
+        "number": 16,
+        "stem": "There are four types of immunity.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "16(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State what is meant by active immunity.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "There are four types of immunity."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 7,
+            "end_page": 7
+          },
+          {
+            "id": "16(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Give one example of passive immunity.",
+            "marks": 1,
+            "command_word": "Give",
+            "stem_chain": [
+              "There are four types of immunity."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 7,
+            "end_page": 7
+          }
+        ],
+        "figure": null,
+        "start_page": 7,
+        "end_page": 7,
+        "section": "11.3",
+        "topic": "Types of immunity, vaccination and herd immunity",
+        "gap": "active and passive immunity"
+      },
+      {
+        "number": 17,
+        "stem": "Passive immunity gives immediate protection.",
+        "total_marks": 2,
+        "items": [
+          {
+            "id": "17(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Explain why passive immunity does not last long.",
+            "marks": 2,
+            "command_word": "Explain",
+            "stem_chain": [
+              "Passive immunity gives immediate protection."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 7,
+            "end_page": 7
+          }
+        ],
+        "figure": null,
+        "start_page": 7,
+        "end_page": 7,
+        "section": "11.3",
+        "topic": "Types of immunity, vaccination and herd immunity",
+        "gap": "why passive immunity is short-term"
+      }
+    ]
+  },
+  "mark_scheme": {
+    "file": "9700_w98_ms_21.pdf",
+    "page_count": 3,
+    "format": "bio_semicolon",
+    "columns": [
+      "Question",
+      "Answer",
+      "Marks"
+    ],
+    "total_marks": 51,
+    "rows": [
+      {
+        "id": "1(a)",
+        "marks": 1,
+        "answer_lines": [
+          "in the centrosome next to the nucleus ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "1(b)",
+        "marks": 2,
+        "answer_lines": [
+          "made of microtubules ;",
+          "nine triplets of microtubules ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "2(a)",
+        "marks": 4,
+        "answer_lines": [
+          "primary structure is the sequence of amino acids in a polypeptide ;",
+          "tertiary structure is the three-dimensional folding of the polypeptide ;",
+          "held by hydrogen bonds, ionic bonds, disulfide bonds and hydrophobic interactions (any two named) ;",
+          "the tertiary structure is determined by the primary structure ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "3(a)",
+        "marks": 2,
+        "answer_lines": [
+          "breaks the hydrogen bonds between bases ;",
+          "unwinds the double helix, exposing the template strands ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "3(b)",
+        "marks": 1,
+        "answer_lines": [
+          "each strand has bases exposed that can pair with complementary free nucleotides ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "4(a)",
+        "marks": 2,
+        "answer_lines": [
+          "A = T = 30% so A + T = 60% ;",
+          "G + C = 40% so G = 20% ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "5(a)",
+        "marks": 1,
+        "answer_lines": [
+          "myoglobin is a single polypeptide with one haem group so there is no cooperative binding ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "5(b)",
+        "marks": 2,
+        "answer_lines": [
+          "higher affinity for oxygen ;",
+          "stores oxygen and releases it only when the partial pressure is very low ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "6(a)",
+        "marks": 1,
+        "answer_lines": [
+          "catalyses the reaction between carbon dioxide and water ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "6(b)",
+        "marks": 2,
+        "answer_lines": [
+          "CO₂ + H₂O ⇌ H₂CO₃ ;",
+          "H₂CO₃ ⇌ H⁺ + HCO₃⁻ ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "7(a)",
+        "marks": 1,
+        "answer_lines": [
+          "carbon dioxide binds to the amine groups of haemoglobin ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "7(b)",
+        "marks": 2,
+        "answer_lines": [
+          "any two from:",
+          "low partial pressure of carbon dioxide in the alveoli ;",
+          "hydrogencarbonate and H⁺ combine to form carbon dioxide and water (carbonic anhydrase) ;",
+          "CO₂ diffuses out down its concentration gradient ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "8(a)",
+        "marks": 1,
+        "answer_lines": [
+          "prevent backflow of blood from the ventricles into the atria ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "8(b)",
+        "marks": 2,
+        "answer_lines": [
+          "tendinous cords (heart strings) attached to the valves ;",
+          "are attached to papillary muscles on the ventricle wall ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "9(a)",
+        "marks": 2,
+        "answer_lines": [
+          "opens when ventricular pressure exceeds aortic pressure ;",
+          "closes when ventricular pressure falls below aortic pressure ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "10(a)",
+        "marks": 3,
+        "answer_lines": [
+          "the wave of excitation cannot pass directly from atria to ventricles ;",
+          "so it passes only through the AVN ;",
+          "the delay allows the atria to finish contracting and the ventricles to fill ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "11(a)",
+        "marks": 3,
+        "answer_lines": [
+          "any three from:",
+          "insecticide-treated bed nets ;",
+          "draining standing water where larvae develop ;",
+          "spraying insecticide ;",
+          "antimalarial drugs for prophylaxis ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "12(a)",
+        "marks": 3,
+        "answer_lines": [
+          "chloride ions are secreted into the lumen of the gut ;",
+          "lowering the water potential in the lumen ;",
+          "water moves out of the cells by osmosis ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "13(a)",
+        "marks": 4,
+        "answer_lines": [
+          "moves towards the bacterium by chemotaxis ;",
+          "binds to the bacterium using receptors ;",
+          "engulfs it forming a phagocytic vacuole ;",
+          "lysosomes fuse with the vacuole and enzymes digest the bacterium ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "14(a)",
+        "marks": 4,
+        "answer_lines": [
+          "the B cell with a complementary antibody receptor binds the antigen ;",
+          "it is activated by cytokines from a T helper cell ;",
+          "it divides by mitosis (clonal expansion) ;",
+          "cells differentiate into plasma cells and memory cells ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "15(a)",
+        "marks": 3,
+        "answer_lines": [
+          "agglutination of pathogens ;",
+          "neutralising toxins ;",
+          "marking pathogens for phagocytosis ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "16(a)",
+        "marks": 2,
+        "answer_lines": [
+          "the body makes its own antibodies ;",
+          "after exposure to an antigen, producing memory cells ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "16(b)",
+        "marks": 1,
+        "answer_lines": [
+          "antibodies passed from mother to baby across the placenta or in breast milk ;",
+          "accept injection of antibodies, e.g. antivenom"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "17(a)",
+        "marks": 2,
+        "answer_lines": [
+          "no memory cells are produced ;",
+          "the antibodies are broken down ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      }
+    ]
+  },
+  "noise_strings": [
+    "SYNTHETIC FIXTURE - not a Cambridge paper",
+    "9700/21/O/N/98",
+    "[Turn over",
+    "<page number>",
+    "[Total: n]",
+    "answer = ........"
+  ]
+}

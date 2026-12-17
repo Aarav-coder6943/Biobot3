@@ -1,0 +1,534 @@
+{
+  "paper_id": "9700_dt_written_05",
+  "synthetic": true,
+  "subject": "biology",
+  "syllabus": "9700",
+  "paper_type": "written",
+  "set": 5,
+  "sections": [
+    "2",
+    "6.1",
+    "8.1",
+    "8.2",
+    "8.4",
+    "8.5",
+    "10.1",
+    "11.1",
+    "11.2",
+    "11.3"
+  ],
+  "question_paper": {
+    "file": "9700_dt_written_05_qp.pdf",
+    "page_count": 5,
+    "total_marks": 29,
+    "questions": [
+      {
+        "number": 1,
+        "stem": "A protein has primary and tertiary structure.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "1(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Explain the difference between the primary and tertiary structure of a protein.",
+            "marks": 4,
+            "command_word": "Explain",
+            "stem_chain": [
+              "A protein has primary and tertiary structure."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 2,
+        "section": "2",
+        "topic": "Biological molecules: amino acids, peptide bond, protein structure",
+        "gap": "primary and tertiary structure"
+      },
+      {
+        "number": 2,
+        "stem": "DNA replicates before cell division.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "2(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Describe the process of DNA replication.",
+            "marks": 4,
+            "command_word": "Describe",
+            "stem_chain": [
+              "DNA replicates before cell division."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 2,
+        "section": "6.1",
+        "topic": "DNA replication",
+        "gap": "steps in replication"
+      },
+      {
+        "number": 3,
+        "stem": "Haemoglobin combines with oxygen in the lungs.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "3(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Name the compound formed when oxygen binds to haemoglobin.",
+            "marks": 1,
+            "command_word": "Name",
+            "stem_chain": [
+              "Haemoglobin combines with oxygen in the lungs."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          },
+          {
+            "id": "3(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Explain how the binding of the first oxygen molecule affects the binding of the next.",
+            "marks": 2,
+            "command_word": "Explain",
+            "stem_chain": [
+              "Haemoglobin combines with oxygen in the lungs."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 3,
+        "section": "8.1",
+        "topic": "Haemoglobin and oxygen transport",
+        "gap": "oxyhaemoglobin and cooperative binding"
+      },
+      {
+        "number": 4,
+        "stem": "Some carbon dioxide is carried as carbaminohaemoglobin.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "4(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State how carbaminohaemoglobin forms.",
+            "marks": 1,
+            "command_word": "State",
+            "stem_chain": [
+              "Some carbon dioxide is carried as carbaminohaemoglobin."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          },
+          {
+            "id": "4(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Explain how carbon dioxide is released in the lungs.",
+            "marks": 2,
+            "command_word": "Explain",
+            "stem_chain": [
+              "Some carbon dioxide is carried as carbaminohaemoglobin."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          }
+        ],
+        "figure": null,
+        "start_page": 3,
+        "end_page": 3,
+        "section": "8.2",
+        "topic": "Carbon dioxide transport and the chloride shift",
+        "gap": "carbaminohaemoglobin and release in the lungs"
+      },
+      {
+        "number": 5,
+        "stem": "The ventricles begin to contract.",
+        "total_marks": 2,
+        "items": [
+          {
+            "id": "5(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Explain why the atrioventricular valves close.",
+            "marks": 2,
+            "command_word": "Explain",
+            "stem_chain": [
+              "The ventricles begin to contract."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          }
+        ],
+        "figure": null,
+        "start_page": 3,
+        "end_page": 3,
+        "section": "8.4",
+        "topic": "The cardiac cycle",
+        "gap": "why the AV valves close"
+      },
+      {
+        "number": 6,
+        "stem": "The wave of excitation passes from the atrioventricular node to the ventricles.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "6(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Describe how the wave reaches the ventricle walls.",
+            "marks": 2,
+            "command_word": "Describe",
+            "stem_chain": [
+              "The wave of excitation passes from the atrioventricular node to the ventricles."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          },
+          {
+            "id": "6(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Explain why the ventricles contract from the apex upwards.",
+            "marks": 1,
+            "command_word": "Explain",
+            "stem_chain": [
+              "The wave of excitation passes from the atrioventricular node to the ventricles."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          }
+        ],
+        "figure": null,
+        "start_page": 3,
+        "end_page": 3,
+        "section": "8.5",
+        "topic": "Control of the heartbeat",
+        "gap": "Purkyne fibres"
+      },
+      {
+        "number": 7,
+        "stem": "The cholera toxin causes severe diarrhoea.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "7(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Explain how the toxin causes the loss of water from the body.",
+            "marks": 3,
+            "command_word": "Explain",
+            "stem_chain": [
+              "The cholera toxin causes severe diarrhoea."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 4
+          }
+        ],
+        "figure": null,
+        "start_page": 3,
+        "end_page": 4,
+        "section": "10.1",
+        "topic": "Infectious diseases: malaria and cholera",
+        "gap": "cholera toxin"
+      },
+      {
+        "number": 8,
+        "stem": "The immune system responds to pathogens and antigens.",
+        "total_marks": 2,
+        "items": [
+          {
+            "id": "8(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Define the terms pathogen and antigen.",
+            "marks": 2,
+            "command_word": "Define",
+            "stem_chain": [
+              "The immune system responds to pathogens and antigens."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          }
+        ],
+        "figure": null,
+        "start_page": 4,
+        "end_page": 4,
+        "section": "11.1",
+        "topic": "Phagocytes and the non-specific response",
+        "gap": "definitions"
+      },
+      {
+        "number": 9,
+        "stem": "A person is infected with the same pathogen twice.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "9(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Explain why the secondary immune response is faster and greater than the primary response.",
+            "marks": 3,
+            "command_word": "Explain",
+            "stem_chain": [
+              "A person is infected with the same pathogen twice."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          }
+        ],
+        "figure": null,
+        "start_page": 4,
+        "end_page": 4,
+        "section": "11.2",
+        "topic": "Lymphocytes and antibodies",
+        "gap": "primary and secondary responses"
+      },
+      {
+        "number": 10,
+        "stem": "Passive immunity gives immediate protection.",
+        "total_marks": 2,
+        "items": [
+          {
+            "id": "10(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Explain why passive immunity does not last long.",
+            "marks": 2,
+            "command_word": "Explain",
+            "stem_chain": [
+              "Passive immunity gives immediate protection."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          }
+        ],
+        "figure": null,
+        "start_page": 4,
+        "end_page": 4,
+        "section": "11.3",
+        "topic": "Types of immunity, vaccination and herd immunity",
+        "gap": "why passive immunity is short-term"
+      }
+    ]
+  },
+  "mark_scheme": {
+    "file": "9700_dt_written_05_ms.pdf",
+    "page_count": 2,
+    "format": "bio_semicolon",
+    "columns": [
+      "Question",
+      "Answer",
+      "Marks"
+    ],
+    "total_marks": 29,
+    "rows": [
+      {
+        "id": "1(a)",
+        "marks": 4,
+        "answer_lines": [
+          "primary structure is the sequence of amino acids in a polypeptide ;",
+          "tertiary structure is the three-dimensional folding of the polypeptide ;",
+          "held by hydrogen bonds, ionic bonds, disulfide bonds and hydrophobic interactions (any two named) ;",
+          "the tertiary structure is determined by the primary structure ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "2(a)",
+        "marks": 4,
+        "answer_lines": [
+          "helicase unwinds the double helix by breaking hydrogen bonds ;",
+          "both strands act as templates ;",
+          "free nucleotides pair with complementary bases ;",
+          "DNA polymerase joins the nucleotides ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "3(a)",
+        "marks": 1,
+        "answer_lines": [
+          "oxyhaemoglobin ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "3(b)",
+        "marks": 2,
+        "answer_lines": [
+          "binding changes the shape of the molecule ;",
+          "so the next oxygen molecule binds more easily ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "4(a)",
+        "marks": 1,
+        "answer_lines": [
+          "carbon dioxide binds to the amine groups of haemoglobin ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "4(b)",
+        "marks": 2,
+        "answer_lines": [
+          "any two from:",
+          "low partial pressure of carbon dioxide in the alveoli ;",
+          "hydrogencarbonate and H⁺ combine to form carbon dioxide and water (carbonic anhydrase) ;",
+          "CO₂ diffuses out down its concentration gradient ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "5(a)",
+        "marks": 2,
+        "answer_lines": [
+          "pressure in the ventricles becomes higher than in the atria ;",
+          "pushing the valve flaps shut ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "6(a)",
+        "marks": 2,
+        "answer_lines": [
+          "passes down the bundle of His in the septum ;",
+          "spreads along the Purkyne fibres ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "6(b)",
+        "marks": 1,
+        "answer_lines": [
+          "blood is forced upwards towards the arteries ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "7(a)",
+        "marks": 3,
+        "answer_lines": [
+          "chloride ions are secreted into the lumen of the gut ;",
+          "lowering the water potential in the lumen ;",
+          "water moves out of the cells by osmosis ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "8(a)",
+        "marks": 2,
+        "answer_lines": [
+          "pathogen: a disease-causing organism ;",
+          "antigen: a molecule on a pathogen (or cell) that triggers an immune response ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "9(a)",
+        "marks": 3,
+        "answer_lines": [
+          "memory cells are present from the first infection ;",
+          "they respond faster / more rapidly ;",
+          "producing more plasma cells and so more antibodies ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "10(a)",
+        "marks": 2,
+        "answer_lines": [
+          "no memory cells are produced ;",
+          "the antibodies are broken down ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      }
+    ]
+  },
+  "noise_strings": [
+    "SYNTHETIC FIXTURE - not a Cambridge paper",
+    "9700 doubt-topic bank - written 05",
+    "[Turn over",
+    "<page number>",
+    "[Total: n]",
+    "answer = ........"
+  ]
+}

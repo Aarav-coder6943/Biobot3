@@ -1,0 +1,722 @@
+{
+  "paper_id": "9701_dt_written_05",
+  "synthetic": true,
+  "subject": "chemistry",
+  "syllabus": "9701",
+  "paper_type": "written",
+  "set": 5,
+  "sections": [
+    "1.3–1.4",
+    "3.x",
+    "4.x",
+    "5.1–5.2",
+    "9.2",
+    "11.x",
+    "13.x",
+    "14–15",
+    "17.x",
+    "21–22"
+  ],
+  "question_paper": {
+    "file": "9701_dt_written_05_qp.pdf",
+    "page_count": 6,
+    "total_marks": 39,
+    "questions": [
+      {
+        "number": 1,
+        "stem": "Ionisation energies are measured for gaseous atoms.",
+        "total_marks": 2,
+        "items": [
+          {
+            "id": "1(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Write the equation, with state symbols, for the first ionisation energy of chlorine.",
+            "marks": 1,
+            "command_word": "Write",
+            "stem_chain": [
+              "Ionisation energies are measured for gaseous atoms."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          },
+          {
+            "id": "1(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Write the equation for the second ionisation energy of magnesium.",
+            "marks": 1,
+            "command_word": "Write",
+            "stem_chain": [
+              "Ionisation energies are measured for gaseous atoms."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 2,
+        "section": "1.3–1.4",
+        "topic": "Electron configuration and ionisation energy",
+        "gap": "ionisation energy equations from gaseous atoms"
+      },
+      {
+        "number": 2,
+        "stem": "Sodium and magnesium are both metals in Period 3.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "2(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Describe metallic bonding.",
+            "marks": 2,
+            "command_word": "Describe",
+            "stem_chain": [
+              "Sodium and magnesium are both metals in Period 3."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          },
+          {
+            "id": "2(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Explain why magnesium has a higher melting point than sodium.",
+            "marks": 2,
+            "command_word": "Explain",
+            "stem_chain": [
+              "Sodium and magnesium are both metals in Period 3."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 2,
+        "section": "3.x",
+        "topic": "Chemical bonding",
+        "gap": "metallic bonding: delocalised electrons free to move"
+      },
+      {
+        "number": 3,
+        "stem": "A real gas does not behave ideally under some conditions.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "3(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State two assumptions of the ideal gas model.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "A real gas does not behave ideally under some conditions."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          },
+          {
+            "id": "3(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "State one condition under which a real gas deviates from ideal behaviour and explain why.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "A real gas does not behave ideally under some conditions."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 3
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 3,
+        "section": "4.x",
+        "topic": "States of matter",
+        "gap": "assumptions of the ideal gas model and deviation"
+      },
+      {
+        "number": 4,
+        "stem": "Bond energies / kJ mol⁻¹: C–H 413, O=O 498, C=O 805, O–H 464. Methane burns: CH₄ + 2O₂ → CO₂ + 2H₂O.",
+        "total_marks": 5,
+        "items": [
+          {
+            "id": "4(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State what is meant by average bond energy.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "Bond energies / kJ mol⁻¹: C–H 413, O=O 498, C=O 805, O–H 464. Methane burns: CH₄ + 2O₂ → CO₂ + 2H₂O."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          },
+          {
+            "id": "4(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Calculate the enthalpy change of combustion of methane using bond energies.",
+            "marks": 3,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "Bond energies / kJ mol⁻¹: C–H 413, O=O 498, C=O 805, O–H 464. Methane burns: CH₄ + 2O₂ → CO₂ + 2H₂O."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          }
+        ],
+        "figure": null,
+        "start_page": 3,
+        "end_page": 3,
+        "section": "5.1–5.2",
+        "topic": "Chemical energetics",
+        "gap": "bond energies: broken − made; definition"
+      },
+      {
+        "number": 5,
+        "stem": "Sodium oxide and phosphorus(V) oxide each react with water.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "5(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Write the equation and state the approximate pH of the solution formed from sodium oxide.",
+            "marks": 2,
+            "command_word": "Write",
+            "stem_chain": [
+              "Sodium oxide and phosphorus(V) oxide each react with water."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          },
+          {
+            "id": "5(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Write the equation and state the approximate pH of the solution formed from phosphorus(V) oxide.",
+            "marks": 2,
+            "command_word": "Write",
+            "stem_chain": [
+              "Sodium oxide and phosphorus(V) oxide each react with water."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          }
+        ],
+        "figure": null,
+        "start_page": 3,
+        "end_page": 3,
+        "section": "9.2",
+        "topic": "Period 3",
+        "gap": "oxides: basic, acidic, pH values and equations"
+      },
+      {
+        "number": 6,
+        "stem": "Aqueous silver nitrate is added to solutions of chloride, bromide and iodide ions.",
+        "total_marks": 5,
+        "items": [
+          {
+            "id": "6(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State the colour of the precipitate formed with each ion.",
+            "marks": 3,
+            "command_word": "State",
+            "stem_chain": [
+              "Aqueous silver nitrate is added to solutions of chloride, bromide and iodide ions."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          },
+          {
+            "id": "6(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "State how each precipitate behaves with dilute and with concentrated aqueous ammonia.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "Aqueous silver nitrate is added to solutions of chloride, bromide and iodide ions."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          }
+        ],
+        "figure": null,
+        "start_page": 4,
+        "end_page": 4,
+        "section": "11.x",
+        "topic": "Group 17",
+        "gap": "silver nitrate and ammonia tests"
+      },
+      {
+        "number": 7,
+        "stem": "The compound (CH₃)₂CHCH(CH₃)₂ is an alkane.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "7(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Name the compound.",
+            "marks": 1,
+            "command_word": "Name",
+            "stem_chain": [
+              "The compound (CH₃)₂CHCH(CH₃)₂ is an alkane."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          },
+          {
+            "id": "7(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "State what is meant by a homologous series.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "The compound (CH₃)₂CHCH(CH₃)₂ is an alkane."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          }
+        ],
+        "figure": null,
+        "start_page": 4,
+        "end_page": 4,
+        "section": "13.x",
+        "topic": "Introduction to organic chemistry",
+        "gap": "naming branched alkanes; homologous series"
+      },
+      {
+        "number": 8,
+        "stem": "Propene reacts with hydrogen bromide.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "8(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Name the major product and explain why it forms.",
+            "marks": 3,
+            "command_word": "Name",
+            "stem_chain": [
+              "Propene reacts with hydrogen bromide."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 5
+          },
+          {
+            "id": "8(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Draw the repeat unit of poly(propene).",
+            "marks": 1,
+            "command_word": "Draw",
+            "stem_chain": [
+              "Propene reacts with hydrogen bromide."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          }
+        ],
+        "figure": null,
+        "start_page": 4,
+        "end_page": 5,
+        "section": "14–15",
+        "topic": "Alkanes and alkenes",
+        "gap": "carbocation stability (Markovnikov) and addition polymerisation"
+      },
+      {
+        "number": 9,
+        "stem": "Compound X, C₄H₁₀O, fizzes with sodium, is not oxidised by acidified potassium dichromate(VI) and gives no iodoform test.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "9(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Deduce the structure of X and explain your reasoning.",
+            "marks": 4,
+            "command_word": "Deduce",
+            "stem_chain": [
+              "Compound X, C₄H₁₀O, fizzes with sodium, is not oxidised by acidified potassium dichromate(VI) and gives no iodoform test."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          }
+        ],
+        "figure": null,
+        "start_page": 5,
+        "end_page": 5,
+        "section": "17.x",
+        "topic": "Alcohols",
+        "gap": "identify a tertiary alcohol from the tests"
+      },
+      {
+        "number": 10,
+        "stem": "Propan-1-ol, propanal and propanoic acid are analysed by infrared spectroscopy.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "10(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State the new absorption seen when propan-1-ol is oxidised to propanal.",
+            "marks": 1,
+            "command_word": "State",
+            "stem_chain": [
+              "Propan-1-ol, propanal and propanoic acid are analysed by infrared spectroscopy."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          },
+          {
+            "id": "10(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "State two differences between the infrared spectrum of propanoic acid and propan-1-ol.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "Propan-1-ol, propanal and propanoic acid are analysed by infrared spectroscopy."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          },
+          {
+            "id": "10(c)",
+            "label_path": [
+              "c"
+            ],
+            "text": "State the m/z value of the molecular ion of propan-1-ol.",
+            "marks": 1,
+            "command_word": "State",
+            "stem_chain": [
+              "Propan-1-ol, propanal and propanoic acid are analysed by infrared spectroscopy."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          }
+        ],
+        "figure": null,
+        "start_page": 5,
+        "end_page": 5,
+        "section": "21–22",
+        "topic": "Organic synthesis and analytical techniques",
+        "gap": "infrared absorptions; mass spectrum of an alcohol"
+      }
+    ]
+  },
+  "mark_scheme": {
+    "file": "9701_dt_written_05_ms.pdf",
+    "page_count": 3,
+    "format": "chem_guidance",
+    "columns": [
+      "Question",
+      "Answer",
+      "Marks",
+      "Guidance"
+    ],
+    "total_marks": 39,
+    "rows": [
+      {
+        "id": "1(a)",
+        "marks": 1,
+        "answer_lines": [
+          "Cl(g) → Cl⁺(g) + e⁻ ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": [
+          "do not allow Cl₂ or ½Cl₂ as the reactant"
+        ],
+        "page": 2
+      },
+      {
+        "id": "1(b)",
+        "marks": 1,
+        "answer_lines": [
+          "Mg⁺(g) → Mg²⁺(g) + e⁻ ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "2(a)",
+        "marks": 2,
+        "answer_lines": [
+          "attraction between positive ions ✓",
+          "and delocalised electrons that are free to move ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "2(b)",
+        "marks": 2,
+        "answer_lines": [
+          "each Mg atom contributes two delocalised electrons and the Mg²⁺ ion has a higher charge ✓",
+          "so the attraction between ions and electrons is stronger ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "3(a)",
+        "marks": 2,
+        "answer_lines": [
+          "the volume of the molecules is negligible ✓",
+          "there are no intermolecular forces (collisions are elastic) ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "3(b)",
+        "marks": 2,
+        "answer_lines": [
+          "high pressure (or low temperature) ✓",
+          "molecules are close together so their volume (or the intermolecular forces) can no longer be ignored ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "4(a)",
+        "marks": 2,
+        "answer_lines": [
+          "the energy needed to break one mole of a bond ✓",
+          "in gaseous molecules, averaged over a range of compounds ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "4(b)",
+        "marks": 3,
+        "answer_lines": [
+          "bonds broken = 4 × 413 + 2 × 498 = 2648 ✓",
+          "bonds made = 2 × 805 + 4 × 464 = 3466 ✓",
+          "ΔH = 2648 − 3466 = −818 kJ mol⁻¹ ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "5(a)",
+        "marks": 2,
+        "answer_lines": [
+          "Na₂O + H₂O → 2NaOH ✓",
+          "pH 13–14 ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "5(b)",
+        "marks": 2,
+        "answer_lines": [
+          "P₄O₁₀ + 6H₂O → 4H₃PO₄ ✓",
+          "pH 1–2 ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "6(a)",
+        "marks": 3,
+        "answer_lines": [
+          "chloride: white ✓",
+          "bromide: cream ✓",
+          "iodide: yellow ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "6(b)",
+        "marks": 2,
+        "answer_lines": [
+          "AgCl dissolves in dilute ammonia ✓",
+          "AgBr dissolves only in concentrated ammonia; AgI does not dissolve in either ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "7(a)",
+        "marks": 1,
+        "answer_lines": [
+          "2,3-dimethylbutane ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "7(b)",
+        "marks": 2,
+        "answer_lines": [
+          "a series of compounds with the same functional group and the same general formula ✓",
+          "each member differs from the next by CH₂ and they have similar chemical properties ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "8(a)",
+        "marks": 3,
+        "answer_lines": [
+          "2-bromopropane ✓",
+          "the secondary carbocation is more stable than the primary ✓",
+          "alkyl groups push electron density towards the positive carbon (positive inductive effect) ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "8(b)",
+        "marks": 1,
+        "answer_lines": [
+          "–CH₂–CH(CH₃)– ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": [
+          "bonds through the chain must be shown"
+        ],
+        "page": 3
+      },
+      {
+        "id": "9(a)",
+        "marks": 4,
+        "answer_lines": [
+          "fizzes with sodium so it is an alcohol ✓",
+          "not oxidised so it is a tertiary alcohol ✓",
+          "no iodoform so it has no CH₃CH(OH)– group (not butan-2-ol) ✓",
+          "X is 2-methylpropan-2-ol, (CH₃)₃COH ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "10(a)",
+        "marks": 1,
+        "answer_lines": [
+          "C=O at about 1700 cm⁻¹ (1680–1750 cm⁻¹) ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "10(b)",
+        "marks": 2,
+        "answer_lines": [
+          "propanoic acid shows a C=O absorption near 1700 cm⁻¹; propan-1-ol does not ✓",
+          "the O–H of the acid is very broad (2500–3300 cm⁻¹); the alcohol O–H is 3200–3600 cm⁻¹ ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "10(c)",
+        "marks": 1,
+        "answer_lines": [
+          "60 ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      }
+    ]
+  },
+  "noise_strings": [
+    "SYNTHETIC FIXTURE - not a Cambridge paper",
+    "9701 doubt-topic bank - written 05",
+    "[Turn over",
+    "<page number>",
+    "[Total: n]",
+    "answer = ........"
+  ]
+}

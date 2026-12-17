@@ -1,0 +1,729 @@
+{
+  "paper_id": "9701_dt_written_02",
+  "synthetic": true,
+  "subject": "chemistry",
+  "syllabus": "9701",
+  "paper_type": "written",
+  "set": 2,
+  "sections": [
+    "1.2",
+    "2.1–2.3",
+    "3.x",
+    "5.1–5.2",
+    "6.1",
+    "9.2",
+    "11.x",
+    "13.x",
+    "16.x",
+    "18–19"
+  ],
+  "question_paper": {
+    "file": "9701_dt_written_02_qp.pdf",
+    "page_count": 6,
+    "total_marks": 41,
+    "questions": [
+      {
+        "number": 1,
+        "stem": "The mass spectrum of 1,2-dibromoethane, C₂H₄Br₂, shows a group of three molecular ion peaks. [Ar: ⁷⁹Br and ⁸¹Br occur in the ratio 1 : 1]",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "1(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State the m/z values of the three peaks.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "The mass spectrum of 1,2-dibromoethane, C₂H₄Br₂, shows a group of three molecular ion peaks. [Ar: ⁷⁹Br and ⁸¹Br occur in the ratio 1 : 1]"
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          },
+          {
+            "id": "1(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "State the ratio of the heights of the three peaks and explain it.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "The mass spectrum of 1,2-dibromoethane, C₂H₄Br₂, shows a group of three molecular ion peaks. [Ar: ⁷⁹Br and ⁸¹Br occur in the ratio 1 : 1]"
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 2,
+        "section": "1.2",
+        "topic": "Mass spectra and isotopes",
+        "gap": "two halogens: M, M+2, M+4"
+      },
+      {
+        "number": 2,
+        "stem": "Magnesium has three isotopes: ²⁴Mg (78.6%), ²⁵Mg (10.1%) and ²⁶Mg (11.3%).",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "2(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Define relative atomic mass.",
+            "marks": 2,
+            "command_word": "Define",
+            "stem_chain": [
+              "Magnesium has three isotopes: ²⁴Mg (78.6%), ²⁵Mg (10.1%) and ²⁶Mg (11.3%)."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          },
+          {
+            "id": "2(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Calculate the relative atomic mass of magnesium to three significant figures.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "Magnesium has three isotopes: ²⁴Mg (78.6%), ²⁵Mg (10.1%) and ²⁶Mg (11.3%)."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 2,
+        "section": "2.1–2.3",
+        "topic": "Atoms, molecules and stoichiometry",
+        "gap": "Ar is a weighted mean; the arithmetic from abundances"
+      },
+      {
+        "number": 3,
+        "stem": "Methane, CH₄, and ammonia, NH₃, have H–X–H bond angles of 109.5° and 107°.",
+        "total_marks": 5,
+        "items": [
+          {
+            "id": "3(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Explain why the bond angle in ammonia is smaller than in methane.",
+            "marks": 3,
+            "command_word": "Explain",
+            "stem_chain": [
+              "Methane, CH₄, and ammonia, NH₃, have H–X–H bond angles of 109.5° and 107°."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 3
+          },
+          {
+            "id": "3(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "State the shape of an SF₆ molecule and the bond angle.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "Methane, CH₄, and ammonia, NH₃, have H–X–H bond angles of 109.5° and 107°."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 3,
+        "section": "3.x",
+        "topic": "Chemical bonding",
+        "gap": "VSEPR: count pairs, arrangement, then the angle"
+      },
+      {
+        "number": 4,
+        "stem": "Enthalpy changes of combustion / kJ mol⁻¹: C(s) −394, H₂(g) −286, CH₄(g) −890.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "4(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Draw an energy cycle and use it to calculate the enthalpy change of formation of methane.",
+            "marks": 3,
+            "command_word": "Draw",
+            "stem_chain": [
+              "Enthalpy changes of combustion / kJ mol⁻¹: C(s) −394, H₂(g) −286, CH₄(g) −890."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          }
+        ],
+        "figure": null,
+        "start_page": 3,
+        "end_page": 3,
+        "section": "5.1–5.2",
+        "topic": "Chemical energetics",
+        "gap": "Hess cycle drawn from combustion data"
+      },
+      {
+        "number": 5,
+        "stem": "Propan-1-ol is oxidised to propanal by acidified potassium dichromate(VI).",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "5(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Write the half-equation for the reduction of Cr₂O₇²⁻ in acid.",
+            "marks": 1,
+            "command_word": "Write",
+            "stem_chain": [
+              "Propan-1-ol is oxidised to propanal by acidified potassium dichromate(VI)."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          },
+          {
+            "id": "5(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Write the overall equation and state the colour change.",
+            "marks": 2,
+            "command_word": "Write",
+            "stem_chain": [
+              "Propan-1-ol is oxidised to propanal by acidified potassium dichromate(VI)."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          }
+        ],
+        "figure": null,
+        "start_page": 3,
+        "end_page": 3,
+        "section": "6.1",
+        "topic": "Redox",
+        "gap": "organic oxidation balanced with electrons"
+      },
+      {
+        "number": 6,
+        "stem": "Chlorides of Period 3 behave differently with water.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "6(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Describe what is seen when SiCl₄ is added to water and write the equation.",
+            "marks": 2,
+            "command_word": "Describe",
+            "stem_chain": [
+              "Chlorides of Period 3 behave differently with water."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 4
+          },
+          {
+            "id": "6(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "State and explain the pH of aqueous NaCl and of aqueous MgCl₂.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "Chlorides of Period 3 behave differently with water."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          }
+        ],
+        "figure": null,
+        "start_page": 3,
+        "end_page": 4,
+        "section": "9.2",
+        "topic": "Period 3",
+        "gap": "chlorides with water: SiCl₄ fumes; NaCl vs MgCl₂"
+      },
+      {
+        "number": 7,
+        "stem": "Hydrogen iodide reduces concentrated sulfuric acid to a mixture of products.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "7(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Explain why HI reduces concentrated sulfuric acid but HCl does not.",
+            "marks": 2,
+            "command_word": "Explain",
+            "stem_chain": [
+              "Hydrogen iodide reduces concentrated sulfuric acid to a mixture of products."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          },
+          {
+            "id": "7(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Name the oxidising agent and give the lowest oxidation state of sulfur formed.",
+            "marks": 2,
+            "command_word": "Name",
+            "stem_chain": [
+              "Hydrogen iodide reduces concentrated sulfuric acid to a mixture of products."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          }
+        ],
+        "figure": null,
+        "start_page": 4,
+        "end_page": 4,
+        "section": "11.x",
+        "topic": "Group 17",
+        "gap": "reducing power increases down the group; the oxidising agent is H₂SO₄"
+      },
+      {
+        "number": 8,
+        "stem": "But-1-ene and but-2-ene are isomers of C₄H₈.",
+        "total_marks": 5,
+        "items": [
+          {
+            "id": "8(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State what is meant by structural isomers.",
+            "marks": 1,
+            "command_word": "State",
+            "stem_chain": [
+              "But-1-ene and but-2-ene are isomers of C₄H₈."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          },
+          {
+            "id": "8(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Explain why but-2-ene shows cis–trans isomerism but but-1-ene does not.",
+            "marks": 3,
+            "command_word": "Explain",
+            "stem_chain": [
+              "But-1-ene and but-2-ene are isomers of C₄H₈."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 5
+          },
+          {
+            "id": "8(c)",
+            "label_path": [
+              "c"
+            ],
+            "text": "State what must be present in a molecule for it to show optical isomerism.",
+            "marks": 1,
+            "command_word": "State",
+            "stem_chain": [
+              "But-1-ene and but-2-ene are isomers of C₄H₈."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          }
+        ],
+        "figure": null,
+        "start_page": 4,
+        "end_page": 5,
+        "section": "13.x",
+        "topic": "Introduction to organic chemistry",
+        "gap": "structural, cis–trans and optical isomerism"
+      },
+      {
+        "number": 9,
+        "stem": "Bromoethane can form ethanol or ethene depending on the conditions.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "9(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State the reagent and conditions to form ethanol.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "Bromoethane can form ethanol or ethene depending on the conditions."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          },
+          {
+            "id": "9(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "State the reagent and conditions to form ethene and name the type of reaction.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "Bromoethane can form ethanol or ethene depending on the conditions."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          }
+        ],
+        "figure": null,
+        "start_page": 5,
+        "end_page": 5,
+        "section": "16.x",
+        "topic": "Halogenoalkanes",
+        "gap": "substitution vs elimination conditions"
+      },
+      {
+        "number": 10,
+        "stem": "Propanal reacts with HCN in the presence of KCN.",
+        "total_marks": 5,
+        "items": [
+          {
+            "id": "10(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State the type of mechanism and name the organic product.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "Propanal reacts with HCN in the presence of KCN."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          },
+          {
+            "id": "10(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Describe the mechanism.",
+            "marks": 3,
+            "command_word": "Describe",
+            "stem_chain": [
+              "Propanal reacts with HCN in the presence of KCN."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          }
+        ],
+        "figure": null,
+        "start_page": 5,
+        "end_page": 5,
+        "section": "18–19",
+        "topic": "Carbonyl compounds and carboxylic acids",
+        "gap": "HCN with carbonyls: nucleophilic ADDITION"
+      }
+    ]
+  },
+  "mark_scheme": {
+    "file": "9701_dt_written_02_ms.pdf",
+    "page_count": 3,
+    "format": "chem_guidance",
+    "columns": [
+      "Question",
+      "Answer",
+      "Marks",
+      "Guidance"
+    ],
+    "total_marks": 41,
+    "rows": [
+      {
+        "id": "1(a)",
+        "marks": 2,
+        "answer_lines": [
+          "186 ✓",
+          "188 ✓",
+          "190 ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": [
+          "allow 186, 188, 190 in any order"
+        ],
+        "page": 2
+      },
+      {
+        "id": "1(b)",
+        "marks": 2,
+        "answer_lines": [
+          "1 : 2 : 1 ✓",
+          "⁷⁹Br⁷⁹Br, ⁷⁹Br⁸¹Br (two ways of combining) and ⁸¹Br⁸¹Br ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "2(a)",
+        "marks": 2,
+        "answer_lines": [
+          "the weighted mean mass of an atom of the element ✓",
+          "compared with one-twelfth of the mass of an atom of carbon-12 ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "2(b)",
+        "marks": 2,
+        "answer_lines": [
+          "(24 × 78.6 + 25 × 10.1 + 26 × 11.3) ÷ 100 ✓",
+          "= 24.3 ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "3(a)",
+        "marks": 3,
+        "answer_lines": [
+          "both have four electron pairs arranged tetrahedrally ✓",
+          "ammonia has one lone pair, methane has none ✓",
+          "lone pair–bonding pair repulsion is greater than bonding pair–bonding pair repulsion ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "3(b)",
+        "marks": 2,
+        "answer_lines": [
+          "octahedral ✓",
+          "90° ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "4(a)",
+        "marks": 3,
+        "answer_lines": [
+          "cycle: C(s) + 2H₂(g) → CH₄(g) (ΔHf) and both routes ending at CO₂(g) + 2H₂O(l) ✓",
+          "ΔHf = ΔHc(C) + 2ΔHc(H₂) − ΔHc(CH₄) = −394 + 2(−286) − (−890) ✓",
+          "ΔHf = −76 kJ mol⁻¹ ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": [
+          "sign required"
+        ],
+        "page": 2
+      },
+      {
+        "id": "5(a)",
+        "marks": 1,
+        "answer_lines": [
+          "Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "5(b)",
+        "marks": 2,
+        "answer_lines": [
+          "3CH₃CH₂CH₂OH + Cr₂O₇²⁻ + 8H⁺ → 3CH₃CH₂CHO + 2Cr³⁺ + 7H₂O ✓",
+          "orange to green ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": [
+          "half-equation CH₃CH₂CH₂OH → CH₃CH₂CHO + 2H⁺ + 2e⁻ allowed as working"
+        ],
+        "page": 2
+      },
+      {
+        "id": "6(a)",
+        "marks": 2,
+        "answer_lines": [
+          "white fumes (of HCl) ✓",
+          "SiCl₄ + 4H₂O → Si(OH)₄ + 4HCl ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": [
+          "allow SiO₂·xH₂O for Si(OH)₄"
+        ],
+        "page": 2
+      },
+      {
+        "id": "6(b)",
+        "marks": 2,
+        "answer_lines": [
+          "NaCl is pH 7 because Na⁺ does not hydrolyse ✓",
+          "MgCl₂ is slightly acidic (about pH 6) because Mg²⁺ is slightly hydrolysed ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "7(a)",
+        "marks": 2,
+        "answer_lines": [
+          "iodide ions are stronger reducing agents than chloride ions ✓",
+          "reducing power increases down the group ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "7(b)",
+        "marks": 2,
+        "answer_lines": [
+          "the oxidising agent is sulfuric acid (not sulfur) ✓",
+          "−2 (in H₂S) ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "8(a)",
+        "marks": 1,
+        "answer_lines": [
+          "same molecular formula but different structural formulae ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "8(b)",
+        "marks": 3,
+        "answer_lines": [
+          "restricted rotation about the C=C bond ✓",
+          "each carbon of the double bond in but-2-ene has two different groups ✓",
+          "in but-1-ene one carbon has two identical H atoms ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "8(c)",
+        "marks": 1,
+        "answer_lines": [
+          "a chiral centre (a carbon atom with four different groups) ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "9(a)",
+        "marks": 2,
+        "answer_lines": [
+          "NaOH(aq) ✓",
+          "warm / reflux ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "9(b)",
+        "marks": 2,
+        "answer_lines": [
+          "NaOH in ethanol, heat ✓",
+          "elimination ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "10(a)",
+        "marks": 2,
+        "answer_lines": [
+          "nucleophilic addition ✓",
+          "2-hydroxybutanenitrile ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "10(b)",
+        "marks": 3,
+        "answer_lines": [
+          "lone pair on CN⁻ attacks the δ+ carbon of C=O ✓",
+          "curly arrow from the C=O π bond to oxygen forming an intermediate anion ✓",
+          "oxygen is protonated by HCN / H₂O ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      }
+    ]
+  },
+  "noise_strings": [
+    "SYNTHETIC FIXTURE - not a Cambridge paper",
+    "9701 doubt-topic bank - written 02",
+    "[Turn over",
+    "<page number>",
+    "[Total: n]",
+    "answer = ........"
+  ]
+}

@@ -1,0 +1,507 @@
+{
+  "paper_id": "9702_dt_mcq_01",
+  "synthetic": true,
+  "subject": "physics",
+  "syllabus": "9702",
+  "paper_type": "mcq",
+  "set": 1,
+  "sections": [
+    "1.1–1.3",
+    "3.1",
+    "3.3",
+    "4.1–4.2",
+    "4.3",
+    "5.1–5.2",
+    "6.1–6.2",
+    "7.1–7.3",
+    "8.1–8.4",
+    "9.1–9.3",
+    "10.1–10.3",
+    "11.1–11.2"
+  ],
+  "question_paper": {
+    "file": "9702_dt_mcq_01_qp.pdf",
+    "page_count": 6,
+    "total_marks": 25,
+    "questions": [
+      {
+        "number": 1,
+        "stem": "Which expression gives the SI base units of the joule?",
+        "topic": "Physical quantities, units, errors and uncertainties",
+        "section": "1.1–1.3",
+        "gap": "joule written as kg m³ s⁻²",
+        "options": {
+          "A": "kg m² s⁻²",
+          "B": "kg m s⁻²",
+          "C": "kg m² s⁻¹",
+          "D": "kg m³ s⁻²"
+        },
+        "key": "A",
+        "marks": 1,
+        "figure": null,
+        "start_page": 2
+      },
+      {
+        "number": 2,
+        "stem": "The symbols v and u are speeds, a is acceleration, s is distance and t is time. Which equation is homogeneous?",
+        "topic": "Physical quantities, units, errors and uncertainties",
+        "section": "1.1–1.3",
+        "gap": "homogeneity of equations",
+        "options": {
+          "A": "v² = u² + 2as",
+          "B": "v² = u² + 2at",
+          "C": "s = ut + at",
+          "D": "v = u + as"
+        },
+        "key": "A",
+        "marks": 1,
+        "figure": null,
+        "start_page": 2
+      },
+      {
+        "number": 3,
+        "stem": "The side of a cube is measured as (2.0 ± 0.1) cm. What is the percentage uncertainty in the volume of the cube?",
+        "topic": "Physical quantities, units, errors and uncertainties",
+        "section": "1.1–1.3",
+        "gap": "powers multiply the percentage uncertainty",
+        "options": {
+          "A": "15%",
+          "B": "5%",
+          "C": "10%",
+          "D": "30%"
+        },
+        "key": "A",
+        "marks": 1,
+        "figure": null,
+        "start_page": 2
+      },
+      {
+        "number": 4,
+        "stem": "Fig. 4.1 shows a trolley of mass 0.40 kg on a smooth table joined to a hanging mass of 0.10 kg. What is the acceleration of the trolley after release?",
+        "topic": "Dynamics: Newton's laws, connected bodies, lifts",
+        "section": "3.1",
+        "gap": "acceleration of the whole system",
+        "options": {
+          "A": "0.98 m s⁻²",
+          "B": "2.0 m s⁻²",
+          "C": "2.5 m s⁻²",
+          "D": "9.8 m s⁻²"
+        },
+        "key": "B",
+        "marks": 1,
+        "figure": {
+          "label": "Fig. 4.1",
+          "kind": "vector",
+          "page": 2
+        },
+        "start_page": 2
+      },
+      {
+        "number": 5,
+        "stem": "A block of mass 2.0 kg is pulled along a rough horizontal surface by a force of 12 N. The friction force is 4.0 N. What is the acceleration of the block?",
+        "topic": "Dynamics: Newton's laws, connected bodies, lifts",
+        "section": "3.1",
+        "gap": "resultant force ma taken as the force asked for",
+        "options": {
+          "A": "2.0 m s⁻²",
+          "B": "4.0 m s⁻²",
+          "C": "6.0 m s⁻²",
+          "D": "8.0 m s⁻²"
+        },
+        "key": "B",
+        "marks": 1,
+        "figure": null,
+        "start_page": 3
+      },
+      {
+        "number": 6,
+        "stem": "A ball of mass 0.20 kg hits a wall at 6.0 m s⁻¹ and rebounds along the same line at 4.0 m s⁻¹. What is the magnitude of the change in momentum of the ball?",
+        "topic": "Momentum",
+        "section": "3.3",
+        "gap": "change in momentum across a reversal taken as a difference",
+        "options": {
+          "A": "0.40 kg m s⁻¹",
+          "B": "0.80 kg m s⁻¹",
+          "C": "1.2 kg m s⁻¹",
+          "D": "2.0 kg m s⁻¹"
+        },
+        "key": "D",
+        "marks": 1,
+        "figure": null,
+        "start_page": 3
+      },
+      {
+        "number": 7,
+        "stem": "Trolley A (0.50 kg) moves at +0.80 m s⁻¹ towards trolley B (0.30 kg) moving at −0.60 m s⁻¹. They stick together. What is their common velocity?",
+        "topic": "Momentum",
+        "section": "3.3",
+        "gap": "direction signs in a collision",
+        "options": {
+          "A": "−0.28 m s⁻¹",
+          "B": "+0.22 m s⁻¹",
+          "C": "+0.28 m s⁻¹",
+          "D": "+0.73 m s⁻¹"
+        },
+        "key": "C",
+        "marks": 1,
+        "figure": null,
+        "start_page": 3
+      },
+      {
+        "number": 8,
+        "stem": "Two objects collide and the total kinetic energy after the collision is less than before. Which statement is correct?",
+        "topic": "Momentum",
+        "section": "3.3",
+        "gap": "elastic vs inelastic",
+        "options": {
+          "A": "momentum is not conserved",
+          "B": "the speed of approach equals the speed of separation",
+          "C": "the collision is elastic",
+          "D": "momentum is conserved and the collision is inelastic"
+        },
+        "key": "D",
+        "marks": 1,
+        "figure": null,
+        "start_page": 3
+      },
+      {
+        "number": 9,
+        "stem": "A uniform beam is pivoted at its centre. A 30 N load is 0.80 m from the pivot on the right. At what distance on the left must a 20 N load be placed to balance the beam?",
+        "topic": "Turning effects of forces; equilibrium",
+        "section": "4.1–4.2",
+        "gap": "principle of moments",
+        "options": {
+          "A": "0.53 m",
+          "B": "0.80 m",
+          "C": "1.2 m",
+          "D": "1.6 m"
+        },
+        "key": "C",
+        "marks": 1,
+        "figure": null,
+        "start_page": 3
+      },
+      {
+        "number": 10,
+        "stem": "A uniform plank of length 4.0 m and weight 80 N rests on supports at its two ends. A 40 N load is placed 1.0 m from the left end. What is the force from the right-hand support?",
+        "topic": "Turning effects of forces; equilibrium",
+        "section": "4.1–4.2",
+        "gap": "support forces from two equilibrium conditions",
+        "options": {
+          "A": "30 N",
+          "B": "50 N",
+          "C": "60 N",
+          "D": "70 N"
+        },
+        "key": "B",
+        "marks": 1,
+        "figure": null,
+        "start_page": 4
+      },
+      {
+        "number": 11,
+        "stem": "What is the increase in pressure from the surface of water to a depth of 3.0 m? (density of water 1000 kg m⁻³)",
+        "topic": "Density and pressure; upthrust",
+        "section": "4.3",
+        "gap": "p = ρgh as an equation",
+        "options": {
+          "A": "2.9 × 10² Pa",
+          "B": "2.9 × 10³ Pa",
+          "C": "2.9 × 10⁴ Pa",
+          "D": "2.9 × 10⁵ Pa"
+        },
+        "key": "C",
+        "marks": 1,
+        "figure": null,
+        "start_page": 4
+      },
+      {
+        "number": 12,
+        "stem": "A cube of side 0.10 m is fully submerged in water. The pressure difference between its bottom and top faces is 980 Pa. What is the upthrust on the cube?",
+        "topic": "Density and pressure; upthrust",
+        "section": "4.3",
+        "gap": "upthrust from the pressure difference top-to-bottom",
+        "options": {
+          "A": "0.98 N",
+          "B": "9.8 N",
+          "C": "98 N",
+          "D": "980 N"
+        },
+        "key": "B",
+        "marks": 1,
+        "figure": null,
+        "start_page": 4
+      },
+      {
+        "number": 13,
+        "stem": "A skydiver has reached terminal velocity. Which statement is correct?",
+        "topic": "Work, energy, power",
+        "section": "5.1–5.2",
+        "gap": "'forces balanced' does not mean 'speed zero'",
+        "options": {
+          "A": "the speed of the skydiver is zero",
+          "B": "the kinetic energy of the skydiver is decreasing",
+          "C": "the upward force is less than the weight",
+          "D": "the resultant force is zero and the speed is constant"
+        },
+        "key": "D",
+        "marks": 1,
+        "figure": null,
+        "start_page": 4
+      },
+      {
+        "number": 14,
+        "stem": "A motor of efficiency 80% raises a load of weight 50 N at a constant speed of 0.40 m s⁻¹. What is the input power to the motor?",
+        "topic": "Work, energy, power",
+        "section": "5.1–5.2",
+        "gap": "efficiency = useful output / total input",
+        "options": {
+          "A": "16 W",
+          "B": "20 W",
+          "C": "25 W",
+          "D": "40 W"
+        },
+        "key": "C",
+        "marks": 1,
+        "figure": null,
+        "start_page": 4
+      },
+      {
+        "number": 15,
+        "stem": "A wire of original length 2.0 m extends by 1.0 mm. What is the strain?",
+        "topic": "Deformation of solids",
+        "section": "6.1–6.2",
+        "gap": "strain inverted",
+        "options": {
+          "A": "5.0 × 10⁻⁵",
+          "B": "5.0 × 10⁻⁴",
+          "C": "5.0 × 10⁻³",
+          "D": "2.0 × 10³"
+        },
+        "key": "B",
+        "marks": 1,
+        "figure": null,
+        "start_page": 4
+      },
+      {
+        "number": 16,
+        "stem": "The intensity of a point source is 8.0 W m⁻² at 2.0 m. What is the intensity at 4.0 m?",
+        "topic": "Waves",
+        "section": "7.1–7.3",
+        "gap": "intensity ∝ 1 / r²",
+        "options": {
+          "A": "1.0 W m⁻²",
+          "B": "2.0 W m⁻²",
+          "C": "4.0 W m⁻²",
+          "D": "16 W m⁻²"
+        },
+        "key": "B",
+        "marks": 1,
+        "figure": null,
+        "start_page": 5
+      },
+      {
+        "number": 17,
+        "stem": "A source emitting 500 Hz moves towards a stationary observer at 20 m s⁻¹. The speed of sound is 340 m s⁻¹. What frequency does the observer detect?",
+        "topic": "Waves",
+        "section": "7.1–7.3",
+        "gap": "Doppler: sign for approaching",
+        "options": {
+          "A": "472 Hz",
+          "B": "500 Hz",
+          "C": "520 Hz",
+          "D": "531 Hz"
+        },
+        "key": "D",
+        "marks": 1,
+        "figure": null,
+        "start_page": 5
+      },
+      {
+        "number": 18,
+        "stem": "What is the necessary condition for two sources to be coherent?",
+        "topic": "Superposition",
+        "section": "8.1–8.4",
+        "gap": "coherence = constant phase difference",
+        "options": {
+          "A": "they emit light of one frequency only",
+          "B": "they have equal amplitudes",
+          "C": "they are in phase",
+          "D": "they have a constant phase difference"
+        },
+        "key": "D",
+        "marks": 1,
+        "figure": null,
+        "start_page": 5
+      },
+      {
+        "number": 19,
+        "stem": "The fringe spacing in a double-slit experiment is 3.0 mm. What is the distance from the central bright fringe to the fourth dark fringe?",
+        "topic": "Superposition",
+        "section": "8.1–8.4",
+        "gap": "dark fringes at (n + ½)x",
+        "options": {
+          "A": "9.00 mm",
+          "B": "10.5 mm",
+          "C": "12.0 mm",
+          "D": "13.5 mm"
+        },
+        "key": "B",
+        "marks": 1,
+        "figure": null,
+        "start_page": 5
+      },
+      {
+        "number": 20,
+        "stem": "A diffraction grating has 600 lines per mm. Light of wavelength 5.0 × 10⁻⁷ m passes through it. What is the highest order of maximum that can be observed?",
+        "topic": "Superposition",
+        "section": "8.1–8.4",
+        "gap": "maximum order from sin θ = 1",
+        "options": {
+          "A": "2",
+          "B": "3",
+          "C": "4",
+          "D": "6"
+        },
+        "key": "B",
+        "marks": 1,
+        "figure": null,
+        "start_page": 5
+      },
+      {
+        "number": 21,
+        "stem": "A wire carries a constant current. The wire narrows to half its original diameter. What happens to the drift velocity of the electrons in the narrow part?",
+        "topic": "Current electricity",
+        "section": "9.1–9.3",
+        "gap": "I = Anvq: which quantity changes when the wire narrows",
+        "options": {
+          "A": "it increases by a factor of four",
+          "B": "it halves",
+          "C": "it is unchanged",
+          "D": "it doubles"
+        },
+        "key": "A",
+        "marks": 1,
+        "figure": null,
+        "start_page": 5
+      },
+      {
+        "number": 22,
+        "stem": "A 2.0 Ω resistor and a 6.0 Ω resistor are connected in parallel across a cell. What is the ratio power in the 2.0 Ω resistor : power in the 6.0 Ω resistor?",
+        "topic": "Current electricity",
+        "section": "9.1–9.3",
+        "gap": "power ratio with p.d. held constant",
+        "options": {
+          "A": "0.33",
+          "B": "1.0",
+          "C": "3.0",
+          "D": "9.0"
+        },
+        "key": "C",
+        "marks": 1,
+        "figure": null,
+        "start_page": 6
+      },
+      {
+        "number": 23,
+        "stem": "A cell of e.m.f. 1.5 V gives a terminal potential difference of 1.2 V when the current is 0.50 A. What is the internal resistance?",
+        "topic": "D.C. circuits",
+        "section": "10.1–10.3",
+        "gap": "internal resistance: current first",
+        "options": {
+          "A": "0.15 Ω",
+          "B": "0.60 Ω",
+          "C": "2.4 Ω",
+          "D": "3.0 Ω"
+        },
+        "key": "B",
+        "marks": 1,
+        "figure": null,
+        "start_page": 6
+      },
+      {
+        "number": 24,
+        "stem": "Fig. 24.1 shows a 12 V cell of negligible internal resistance, a 4.0 kΩ resistor and an 8.0 kΩ resistor in series. A voltmeter of resistance 8.0 kΩ is connected across the 8.0 kΩ resistor. What is the voltmeter reading?",
+        "topic": "D.C. circuits",
+        "section": "10.1–10.3",
+        "gap": "loaded potential divider",
+        "options": {
+          "A": "4.0 V",
+          "B": "6.0 V",
+          "C": "8.0 V",
+          "D": "12 V"
+        },
+        "key": "B",
+        "marks": 1,
+        "figure": {
+          "label": "Fig. 24.1",
+          "kind": "vector",
+          "page": 6
+        },
+        "start_page": 6
+      },
+      {
+        "number": 25,
+        "stem": "Which particle is a meson?",
+        "topic": "Particle and nuclear physics",
+        "section": "11.1–11.2",
+        "gap": "hadron / baryon / meson / lepton classification",
+        "options": {
+          "A": "electron",
+          "B": "neutron",
+          "C": "proton",
+          "D": "pion"
+        },
+        "key": "D",
+        "marks": 1,
+        "figure": null,
+        "start_page": 6
+      }
+    ]
+  },
+  "mark_scheme": {
+    "file": "9702_dt_mcq_01_ms.pdf",
+    "page_count": 1,
+    "format": "mcq_key_grid",
+    "columns": [
+      "Question",
+      "Key",
+      "Question",
+      "Key"
+    ],
+    "total_marks": 25,
+    "keys": {
+      "1": "A",
+      "14": "C",
+      "2": "A",
+      "15": "B",
+      "3": "A",
+      "16": "B",
+      "4": "B",
+      "17": "D",
+      "5": "B",
+      "18": "D",
+      "6": "D",
+      "19": "B",
+      "7": "C",
+      "20": "B",
+      "8": "D",
+      "21": "A",
+      "9": "C",
+      "22": "C",
+      "10": "B",
+      "23": "B",
+      "11": "C",
+      "24": "B",
+      "12": "B",
+      "25": "D",
+      "13": "D"
+    }
+  },
+  "noise_strings": [
+    "SYNTHETIC FIXTURE - not a Cambridge paper",
+    "9702 doubt-topic bank - mcq 01",
+    "[Turn over",
+    "<page number>"
+  ]
+}

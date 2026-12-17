@@ -1,0 +1,504 @@
+{
+  "paper_id": "9701_dt_mcq_02",
+  "synthetic": true,
+  "subject": "chemistry",
+  "syllabus": "9701",
+  "paper_type": "mcq",
+  "set": 2,
+  "sections": [
+    "1.2",
+    "1.3–1.4",
+    "2.1–2.3",
+    "3.x",
+    "4.x",
+    "5.1–5.2",
+    "6.1",
+    "8.3",
+    "9.2",
+    "11.x",
+    "12.1",
+    "13.x",
+    "14–15",
+    "16.x",
+    "17.x",
+    "18–19",
+    "21–22"
+  ],
+  "question_paper": {
+    "file": "9701_dt_mcq_02_qp.pdf",
+    "page_count": 6,
+    "total_marks": 25,
+    "questions": [
+      {
+        "number": 1,
+        "stem": "The molecular ion peak of a hydrocarbon with six carbon atoms has a height of 100 units. What is the expected height of the M+1 peak?",
+        "topic": "Mass spectra and isotopes",
+        "section": "1.2",
+        "gap": "M+1 height = n × 1.1 % of M; the × n and ÷ 100 get dropped",
+        "options": {
+          "A": "0.066 units",
+          "B": "1.1 units",
+          "C": "6.6 units",
+          "D": "66 units"
+        },
+        "key": "C",
+        "marks": 1,
+        "figure": null,
+        "start_page": 2
+      },
+      {
+        "number": 2,
+        "stem": "What is the electronic configuration of the Fe³⁺ ion? (Fe has proton number 26.)",
+        "topic": "Electron configuration and ionisation energy",
+        "section": "1.3–1.4",
+        "gap": "d-block ions lose 4s electrons before 3d",
+        "options": {
+          "A": "[Ar] 3d³",
+          "B": "[Ar] 4s² 3d³",
+          "C": "[Ar] 3d⁵",
+          "D": "[Ar] 4s¹ 3d⁴"
+        },
+        "key": "C",
+        "marks": 1,
+        "figure": null,
+        "start_page": 2
+      },
+      {
+        "number": 3,
+        "stem": "Which Period 3 element has a lower first ionisation energy than the element immediately before it?",
+        "topic": "Electron configuration and ionisation energy",
+        "section": "1.3–1.4",
+        "gap": "the two dips: Al below Mg, S below P",
+        "options": {
+          "A": "S",
+          "B": "Mg",
+          "C": "Si",
+          "D": "Cl"
+        },
+        "key": "A",
+        "marks": 1,
+        "figure": null,
+        "start_page": 2
+      },
+      {
+        "number": 4,
+        "stem": "A compound of sulfur and chlorine contains 47.5% sulfur and 52.5% chlorine by mass and has Mr = 135. What is its molecular formula? [Ar: S, 32.1; Cl, 35.5]",
+        "topic": "Atoms, molecules and stoichiometry",
+        "section": "2.1–2.3",
+        "gap": "empirical formula then the Mr scaling step",
+        "options": {
+          "A": "SCl",
+          "B": "S₂Cl₄",
+          "C": "S₃Cl₃",
+          "D": "S₂Cl₂"
+        },
+        "key": "D",
+        "marks": 1,
+        "figure": null,
+        "start_page": 2
+      },
+      {
+        "number": 5,
+        "stem": "Why does magnesium have a higher melting point than sodium?",
+        "topic": "Chemical bonding",
+        "section": "3.x",
+        "gap": "metallic bonding: two delocalised electrons and the higher charge",
+        "options": {
+          "A": "magnesium atoms are larger than sodium atoms",
+          "B": "magnesium forms covalent bonds between its atoms",
+          "C": "each magnesium atom contributes two delocalised electrons and the Mg²⁺ ion has a higher charge, so the metallic bonding is stronger",
+          "D": "magnesium has more electron shells than sodium"
+        },
+        "key": "C",
+        "marks": 1,
+        "figure": null,
+        "start_page": 2
+      },
+      {
+        "number": 6,
+        "stem": "Which species has a bond angle of approximately 107°?",
+        "topic": "Chemical bonding",
+        "section": "3.x",
+        "gap": "VSEPR standard angles",
+        "options": {
+          "A": "NH₃",
+          "B": "CH₄",
+          "C": "H₂O",
+          "D": "BF₃"
+        },
+        "key": "A",
+        "marks": 1,
+        "figure": null,
+        "start_page": 2
+      },
+      {
+        "number": 7,
+        "stem": "What is the volume, in dm³, of 0.0500 mol of an ideal gas at 300 K and 100 kPa? [R = 8.31 J K⁻¹ mol⁻¹]",
+        "topic": "States of matter",
+        "section": "4.x",
+        "gap": "ideal gas equation in SI units and the m³/dm³ conversion",
+        "options": {
+          "A": "0.00125 dm³",
+          "B": "1.25 dm³",
+          "C": "12.5 dm³",
+          "D": "1250 dm³"
+        },
+        "key": "B",
+        "marks": 1,
+        "figure": null,
+        "start_page": 3
+      },
+      {
+        "number": 8,
+        "stem": "50.0 g of water is heated by the combustion of a fuel. The temperature rises by 6.5 K and 0.0100 mol of fuel is burned. What is the enthalpy change of combustion of the fuel? [specific heat capacity of water 4.18 J g⁻¹ K⁻¹]",
+        "topic": "Chemical energetics",
+        "section": "5.1–5.2",
+        "gap": "calorimetry: joules, moles, sign, kJ mol⁻¹",
+        "options": {
+          "A": "−136000 kJ mol⁻¹",
+          "B": "−136 kJ mol⁻¹",
+          "C": "−0.136 kJ mol⁻¹",
+          "D": "+136 kJ mol⁻¹"
+        },
+        "key": "B",
+        "marks": 1,
+        "figure": null,
+        "start_page": 3
+      },
+      {
+        "number": 9,
+        "stem": "Enthalpy changes of formation: CO₂(g) −394, H₂O(l) −286, C₂H₅OH(l) −277 kJ mol⁻¹. What is the enthalpy change of combustion of ethanol, in kJ mol⁻¹?",
+        "topic": "Chemical energetics",
+        "section": "5.1–5.2",
+        "gap": "Hess cycle with the multipliers and signs",
+        "options": {
+          "A": "−1923",
+          "B": "−1369",
+          "C": "−403",
+          "D": "+1369"
+        },
+        "key": "B",
+        "marks": 1,
+        "figure": null,
+        "start_page": 3
+      },
+      {
+        "number": 10,
+        "stem": "Bond energies / kJ mol⁻¹: H–H 436, Cl–Cl 242, H–Cl 431. What is ΔH for H₂ + Cl₂ → 2HCl?",
+        "topic": "Chemical energetics",
+        "section": "5.1–5.2",
+        "gap": "ΔH = bonds broken − bonds made",
+        "options": {
+          "A": "−247 kJ mol⁻¹",
+          "B": "−184 kJ mol⁻¹",
+          "C": "+184 kJ mol⁻¹",
+          "D": "+247 kJ mol⁻¹"
+        },
+        "key": "B",
+        "marks": 1,
+        "figure": null,
+        "start_page": 3
+      },
+      {
+        "number": 11,
+        "stem": "In the reaction 2Fe³⁺ + 2I⁻ → 2Fe²⁺ + I₂, which species is the oxidising agent?",
+        "topic": "Redox",
+        "section": "6.1",
+        "gap": "the agent is a reactant, not a product",
+        "options": {
+          "A": "I⁻",
+          "B": "Fe³⁺",
+          "C": "Fe²⁺",
+          "D": "I₂"
+        },
+        "key": "B",
+        "marks": 1,
+        "figure": null,
+        "start_page": 3
+      },
+      {
+        "number": 12,
+        "stem": "The temperature of a gas is increased. Which statement about the Boltzmann distribution is correct?",
+        "topic": "Reaction kinetics: catalysts and the Boltzmann distribution",
+        "section": "8.3",
+        "gap": "effect of temperature on the distribution",
+        "options": {
+          "A": "the peak is higher and moves to a lower energy",
+          "B": "the area under the curve increases",
+          "C": "the curve starts at a higher energy",
+          "D": "the peak is lower and moves to a higher energy, and the area under the curve is unchanged"
+        },
+        "key": "D",
+        "marks": 1,
+        "figure": null,
+        "start_page": 4
+      },
+      {
+        "number": 13,
+        "stem": "Which chloride dissolves in water to give a neutral solution?",
+        "topic": "Period 3",
+        "section": "9.2",
+        "gap": "chlorides with water",
+        "options": {
+          "A": "MgCl₂",
+          "B": "NaCl",
+          "C": "AlCl₃",
+          "D": "SiCl₄"
+        },
+        "key": "B",
+        "marks": 1,
+        "figure": null,
+        "start_page": 4
+      },
+      {
+        "number": 14,
+        "stem": "What is formed when excess NaOH(aq) is added to aluminium hydroxide?",
+        "topic": "Period 3",
+        "section": "9.2",
+        "gap": "amphoteric Al(OH)₃ with excess NaOH",
+        "options": {
+          "A": "no reaction occurs",
+          "B": "Al₂O₃ and water",
+          "C": "NaAlCl₄",
+          "D": "Na[Al(OH)₄]"
+        },
+        "key": "D",
+        "marks": 1,
+        "figure": null,
+        "start_page": 4
+      },
+      {
+        "number": 15,
+        "stem": "Which mixture shows a reaction?",
+        "topic": "Group 17",
+        "section": "11.x",
+        "gap": "reactivity decreases down the group",
+        "options": {
+          "A": "bromine + KCl(aq)",
+          "B": "chlorine + KBr(aq)",
+          "C": "iodine + KBr(aq)",
+          "D": "iodine + KCl(aq)"
+        },
+        "key": "B",
+        "marks": 1,
+        "figure": null,
+        "start_page": 4
+      },
+      {
+        "number": 16,
+        "stem": "Solid sodium bromide reacts with concentrated sulfuric acid. Which products are formed?",
+        "topic": "Group 17",
+        "section": "11.x",
+        "gap": "the 'ladder': NaHSO₄ never Na₂SO₄; Br⁻ reduces S(+6) to SO₂",
+        "options": {
+          "A": "NaHSO₄ and HBr only",
+          "B": "Na₂SO₄ and HBr",
+          "C": "NaHSO₄, HBr, I₂ and H₂S",
+          "D": "NaHSO₄, HBr, Br₂ and SO₂"
+        },
+        "key": "D",
+        "marks": 1,
+        "figure": null,
+        "start_page": 4
+      },
+      {
+        "number": 17,
+        "stem": "How does nitrogen monoxide act as a catalyst in the oxidation of SO₂ in the atmosphere?",
+        "topic": "Nitrogen and sulfur",
+        "section": "12.1",
+        "gap": "NOx as a catalyst for SO₂ → SO₃",
+        "options": {
+          "A": "NO reduces SO₂ and is not regenerated",
+          "B": "NO is oxidised to NO₂, which oxidises SO₂ to SO₃ and is reduced back to NO",
+          "C": "NO provides H⁺ ions",
+          "D": "NO lowers the temperature of the reaction"
+        },
+        "key": "B",
+        "marks": 1,
+        "figure": null,
+        "start_page": 4
+      },
+      {
+        "number": 18,
+        "stem": "What is a nucleophile?",
+        "topic": "Introduction to organic chemistry",
+        "section": "13.x",
+        "gap": "nucleophile = electron-pair DONOR",
+        "options": {
+          "A": "an electron-pair acceptor",
+          "B": "a species attracted to a positive charge",
+          "C": "a species that always carries a negative charge",
+          "D": "an electron-pair donor"
+        },
+        "key": "D",
+        "marks": 1,
+        "figure": null,
+        "start_page": 5
+      },
+      {
+        "number": 19,
+        "stem": "What is the product of the reaction of ethene with bromine?",
+        "topic": "Alkanes and alkenes",
+        "section": "14–15",
+        "gap": "Br₂ addition gives the DIBROMO product",
+        "options": {
+          "A": "1,1-dibromoethane",
+          "B": "1,2-dibromoethane",
+          "C": "bromoethane",
+          "D": "1,2-dibromoethene"
+        },
+        "key": "B",
+        "marks": 1,
+        "figure": null,
+        "start_page": 5
+      },
+      {
+        "number": 20,
+        "stem": "Which statement describes the addition polymerisation of ethene?",
+        "topic": "Alkanes and alkenes",
+        "section": "14–15",
+        "gap": "addition polymerisation is not elimination",
+        "options": {
+          "A": "molecules of ethene join with loss of water",
+          "B": "HBr is eliminated from each ethene molecule",
+          "C": "ethene molecules react with a nucleophile",
+          "D": "molecules of ethene join together with no other product formed"
+        },
+        "key": "D",
+        "marks": 1,
+        "figure": null,
+        "start_page": 5
+      },
+      {
+        "number": 21,
+        "stem": "Bromoethane is heated with ethanolic sodium hydroxide. What is the organic product?",
+        "topic": "Halogenoalkanes",
+        "section": "16.x",
+        "gap": "ethanolic NaOH = elimination",
+        "options": {
+          "A": "ethanol",
+          "B": "ethene",
+          "C": "ethane",
+          "D": "ethanoic acid"
+        },
+        "key": "B",
+        "marks": 1,
+        "figure": null,
+        "start_page": 5
+      },
+      {
+        "number": 22,
+        "stem": "Which is the balanced equation for ethanol reacting with sodium?",
+        "topic": "Alcohols",
+        "section": "17.x",
+        "gap": "2ROH + 2Na → 2RONa + H₂ (H₂, not H₂O)",
+        "options": {
+          "A": "C₂H₅OH + Na → C₂H₅ONa + H₂",
+          "B": "2C₂H₅OH + 2Na → 2C₂H₅ONa + H₂O",
+          "C": "C₂H₅OH + 2Na → C₂H₅Na + NaOH",
+          "D": "2C₂H₅OH + 2Na → 2C₂H₅ONa + H₂"
+        },
+        "key": "D",
+        "marks": 1,
+        "figure": null,
+        "start_page": 5
+      },
+      {
+        "number": 23,
+        "stem": "Propan-1-ol is heated with acidified potassium dichromate(VI) and the product is distilled off as it forms. What is the product?",
+        "topic": "Alcohols",
+        "section": "17.x",
+        "gap": "primary alcohol: distil gives the aldehyde",
+        "options": {
+          "A": "propanoic acid",
+          "B": "propanal",
+          "C": "propanone",
+          "D": "propene"
+        },
+        "key": "B",
+        "marks": 1,
+        "figure": null,
+        "start_page": 5
+      },
+      {
+        "number": 24,
+        "stem": "Which reagent gives an orange precipitate with propanone but gives no silver mirror?",
+        "topic": "Carbonyl compounds and carboxylic acids",
+        "section": "18–19",
+        "gap": "tests for carbonyls",
+        "options": {
+          "A": "Tollens' reagent",
+          "B": "Fehling's solution",
+          "C": "acidified potassium dichromate(VI)",
+          "D": "2,4-dinitrophenylhydrazine"
+        },
+        "key": "D",
+        "marks": 1,
+        "figure": null,
+        "start_page": 6
+      },
+      {
+        "number": 25,
+        "stem": "Propan-1-ol is oxidised to propanoic acid. Which change is seen in the infrared spectrum?",
+        "topic": "Organic synthesis and analytical techniques",
+        "section": "21–22",
+        "gap": "IR: what appears when an alcohol is oxidised to an acid",
+        "options": {
+          "A": "a peak at about 1700 cm⁻¹ disappears",
+          "B": "a peak at about 1700 cm⁻¹ appears and the O–H absorption becomes broader and moves to lower wavenumber",
+          "C": "the C–H absorption disappears",
+          "D": "no change in the spectrum"
+        },
+        "key": "B",
+        "marks": 1,
+        "figure": null,
+        "start_page": 6
+      }
+    ]
+  },
+  "mark_scheme": {
+    "file": "9701_dt_mcq_02_ms.pdf",
+    "page_count": 1,
+    "format": "mcq_key_grid",
+    "columns": [
+      "Question",
+      "Key",
+      "Question",
+      "Key"
+    ],
+    "total_marks": 25,
+    "keys": {
+      "1": "C",
+      "14": "D",
+      "2": "C",
+      "15": "B",
+      "3": "A",
+      "16": "D",
+      "4": "D",
+      "17": "B",
+      "5": "C",
+      "18": "D",
+      "6": "A",
+      "19": "B",
+      "7": "B",
+      "20": "D",
+      "8": "B",
+      "21": "B",
+      "9": "B",
+      "22": "D",
+      "10": "B",
+      "23": "B",
+      "11": "B",
+      "24": "D",
+      "12": "D",
+      "25": "B",
+      "13": "B"
+    }
+  },
+  "noise_strings": [
+    "SYNTHETIC FIXTURE - not a Cambridge paper",
+    "9701 doubt-topic bank - mcq 02",
+    "[Turn over",
+    "<page number>"
+  ]
+}

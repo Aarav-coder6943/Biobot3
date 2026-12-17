@@ -1,0 +1,865 @@
+{
+  "paper_id": "9700_s98_22",
+  "synthetic": true,
+  "subject": "biology",
+  "syllabus": "9700",
+  "component": "22",
+  "paper_type": "written",
+  "series": "s",
+  "year": 2098,
+  "question_paper": {
+    "file": "9700_s98_qp_22.pdf",
+    "page_count": 7,
+    "total_marks": 49,
+    "questions": [
+      {
+        "number": 1,
+        "stem": "Microtubules are part of the cytoskeleton.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "1(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State the name of the protein from which microtubules are made.",
+            "marks": 1,
+            "command_word": "State",
+            "stem_chain": [
+              "Microtubules are part of the cytoskeleton."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          },
+          {
+            "id": "1(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Describe the role of microtubules in mitosis.",
+            "marks": 3,
+            "command_word": "Describe",
+            "stem_chain": [
+              "Microtubules are part of the cytoskeleton."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 2,
+        "section": "1",
+        "topic": "Cell structure: microtubules and centrioles",
+        "gap": "microtubules and the spindle"
+      },
+      {
+        "number": 2,
+        "stem": "Two amino acids join together to form a dipeptide.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "2(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Describe how a peptide bond is formed.",
+            "marks": 3,
+            "command_word": "Describe",
+            "stem_chain": [
+              "Two amino acids join together to form a dipeptide."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          },
+          {
+            "id": "2(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "State the name of the bond formed.",
+            "marks": 1,
+            "command_word": "State",
+            "stem_chain": [
+              "Two amino acids join together to form a dipeptide."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 2,
+        "section": "2",
+        "topic": "Biological molecules: amino acids, peptide bond, protein structure",
+        "gap": "peptide bond formation"
+      },
+      {
+        "number": 3,
+        "stem": "DNA replication is semi-conservative.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "3(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State what is meant by semi-conservative replication.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "DNA replication is semi-conservative."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          },
+          {
+            "id": "3(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Explain how complementary base pairing ensures accurate copying.",
+            "marks": 2,
+            "command_word": "Explain",
+            "stem_chain": [
+              "DNA replication is semi-conservative."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 3
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 3,
+        "section": "6.1",
+        "topic": "DNA replication",
+        "gap": "semi-conservative replication"
+      },
+      {
+        "number": 4,
+        "stem": "DNA replicates before cell division.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "4(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Describe the process of DNA replication.",
+            "marks": 4,
+            "command_word": "Describe",
+            "stem_chain": [
+              "DNA replicates before cell division."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          }
+        ],
+        "figure": null,
+        "start_page": 3,
+        "end_page": 3,
+        "section": "6.1",
+        "topic": "DNA replication",
+        "gap": "steps in replication"
+      },
+      {
+        "number": 5,
+        "stem": "Fig. 5.1 shows oxygen dissociation curves for haemoglobin at a normal carbon dioxide concentration (B) and at a high carbon dioxide concentration (C).",
+        "total_marks": 5,
+        "items": [
+          {
+            "id": "5(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State the percentage saturation of haemoglobin at 5.0 kPa for curve B.",
+            "marks": 1,
+            "command_word": "State",
+            "stem_chain": [
+              "Fig. 5.1 shows oxygen dissociation curves for haemoglobin at a normal carbon dioxide concentration (B) and at a high carbon dioxide concentration (C)."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ %",
+            "start_page": 3,
+            "end_page": 4
+          },
+          {
+            "id": "5(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "State the percentage saturation of haemoglobin at 5.0 kPa for curve C.",
+            "marks": 1,
+            "command_word": "State",
+            "stem_chain": [
+              "Fig. 5.1 shows oxygen dissociation curves for haemoglobin at a normal carbon dioxide concentration (B) and at a high carbon dioxide concentration (C)."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ %",
+            "start_page": 4,
+            "end_page": 4
+          },
+          {
+            "id": "5(c)",
+            "label_path": [
+              "c"
+            ],
+            "text": "Explain why curve C lies to the right of curve B.",
+            "marks": 3,
+            "command_word": "Explain",
+            "stem_chain": [
+              "Fig. 5.1 shows oxygen dissociation curves for haemoglobin at a normal carbon dioxide concentration (B) and at a high carbon dioxide concentration (C)."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          }
+        ],
+        "figure": {
+          "label": "Fig. 5.1",
+          "kind": "vector",
+          "page": 3
+        },
+        "start_page": 3,
+        "end_page": 4,
+        "section": "8.1",
+        "topic": "Haemoglobin and oxygen transport",
+        "gap": "reading the curves; Bohr effect"
+      },
+      {
+        "number": 6,
+        "stem": "Carbon dioxide is transported from respiring tissues to the lungs.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "6(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State three ways in which carbon dioxide is transported in the blood.",
+            "marks": 3,
+            "command_word": "State",
+            "stem_chain": [
+              "Carbon dioxide is transported from respiring tissues to the lungs."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          }
+        ],
+        "figure": null,
+        "start_page": 4,
+        "end_page": 4,
+        "section": "8.2",
+        "topic": "Carbon dioxide transport and the chloride shift",
+        "gap": "three ways of carrying CO₂"
+      },
+      {
+        "number": 7,
+        "stem": "Hydrogen ions are produced inside red blood cells.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "7(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Explain why the pH of a red blood cell does not fall greatly and state the effect on oxygen release.",
+            "marks": 3,
+            "command_word": "Explain",
+            "stem_chain": [
+              "Hydrogen ions are produced inside red blood cells."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 5
+          }
+        ],
+        "figure": null,
+        "start_page": 4,
+        "end_page": 5,
+        "section": "8.2",
+        "topic": "Carbon dioxide transport and the chloride shift",
+        "gap": "H⁺ is buffered by haemoglobin"
+      },
+      {
+        "number": 8,
+        "stem": "The wall of the left ventricle is thicker than that of the right ventricle.",
+        "total_marks": 2,
+        "items": [
+          {
+            "id": "8(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Explain why.",
+            "marks": 2,
+            "command_word": "Explain",
+            "stem_chain": [
+              "The wall of the left ventricle is thicker than that of the right ventricle."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          }
+        ],
+        "figure": null,
+        "start_page": 5,
+        "end_page": 5,
+        "section": "8.3",
+        "topic": "Structure of the heart and blood vessels",
+        "gap": "left ventricle wall"
+      },
+      {
+        "number": 9,
+        "stem": "The ventricles begin to contract.",
+        "total_marks": 2,
+        "items": [
+          {
+            "id": "9(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Explain why the atrioventricular valves close.",
+            "marks": 2,
+            "command_word": "Explain",
+            "stem_chain": [
+              "The ventricles begin to contract."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          }
+        ],
+        "figure": null,
+        "start_page": 5,
+        "end_page": 5,
+        "section": "8.4",
+        "topic": "The cardiac cycle",
+        "gap": "why the AV valves close"
+      },
+      {
+        "number": 10,
+        "stem": "The sinoatrial node controls the heartbeat.",
+        "total_marks": 2,
+        "items": [
+          {
+            "id": "10(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State where the sinoatrial node is found and describe its role.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "The sinoatrial node controls the heartbeat."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          }
+        ],
+        "figure": null,
+        "start_page": 5,
+        "end_page": 5,
+        "section": "8.5",
+        "topic": "Control of the heartbeat",
+        "gap": "SAN"
+      },
+      {
+        "number": 11,
+        "stem": "Malaria is an infectious disease.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "11(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State the pathogen and the vector of malaria and how it is transmitted.",
+            "marks": 3,
+            "command_word": "State",
+            "stem_chain": [
+              "Malaria is an infectious disease."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 6
+          }
+        ],
+        "figure": null,
+        "start_page": 5,
+        "end_page": 6,
+        "section": "10.1",
+        "topic": "Infectious diseases: malaria and cholera",
+        "gap": "malaria: pathogen, vector, transmission"
+      },
+      {
+        "number": 12,
+        "stem": "Cholera is an infectious disease.",
+        "total_marks": 2,
+        "items": [
+          {
+            "id": "12(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State the pathogen that causes cholera and how it is transmitted.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "Cholera is an infectious disease."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 6,
+            "end_page": 6
+          }
+        ],
+        "figure": null,
+        "start_page": 6,
+        "end_page": 6,
+        "section": "10.1",
+        "topic": "Infectious diseases: malaria and cholera",
+        "gap": "cholera: cause and transmission"
+      },
+      {
+        "number": 13,
+        "stem": "Neutrophils and macrophages are phagocytes.",
+        "total_marks": 2,
+        "items": [
+          {
+            "id": "13(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State two differences between neutrophils and macrophages.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "Neutrophils and macrophages are phagocytes."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 6,
+            "end_page": 6
+          }
+        ],
+        "figure": null,
+        "start_page": 6,
+        "end_page": 6,
+        "section": "11.1",
+        "topic": "Phagocytes and the non-specific response",
+        "gap": "neutrophils and macrophages"
+      },
+      {
+        "number": 14,
+        "stem": "The immune system responds to pathogens and antigens.",
+        "total_marks": 2,
+        "items": [
+          {
+            "id": "14(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Define the terms pathogen and antigen.",
+            "marks": 2,
+            "command_word": "Define",
+            "stem_chain": [
+              "The immune system responds to pathogens and antigens."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 6,
+            "end_page": 6
+          }
+        ],
+        "figure": null,
+        "start_page": 6,
+        "end_page": 6,
+        "section": "11.1",
+        "topic": "Phagocytes and the non-specific response",
+        "gap": "definitions"
+      },
+      {
+        "number": 15,
+        "stem": "An antibody is a Y-shaped protein.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "15(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Describe the structure of an antibody.",
+            "marks": 3,
+            "command_word": "Describe",
+            "stem_chain": [
+              "An antibody is a Y-shaped protein."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 6,
+            "end_page": 7
+          }
+        ],
+        "figure": null,
+        "start_page": 6,
+        "end_page": 7,
+        "section": "11.2",
+        "topic": "Lymphocytes and antibodies",
+        "gap": "antibody structure"
+      },
+      {
+        "number": 16,
+        "stem": "B cells give rise to two types of cell.",
+        "total_marks": 2,
+        "items": [
+          {
+            "id": "16(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State the function of plasma cells and of memory cells.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "B cells give rise to two types of cell."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 7,
+            "end_page": 7
+          }
+        ],
+        "figure": null,
+        "start_page": 7,
+        "end_page": 7,
+        "section": "11.2",
+        "topic": "Lymphocytes and antibodies",
+        "gap": "plasma cells and memory cells"
+      },
+      {
+        "number": 17,
+        "stem": "A high proportion of a population is vaccinated.",
+        "total_marks": 2,
+        "items": [
+          {
+            "id": "17(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Explain how herd immunity protects people who are not vaccinated.",
+            "marks": 2,
+            "command_word": "Explain",
+            "stem_chain": [
+              "A high proportion of a population is vaccinated."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 7,
+            "end_page": 7
+          }
+        ],
+        "figure": null,
+        "start_page": 7,
+        "end_page": 7,
+        "section": "11.3",
+        "topic": "Types of immunity, vaccination and herd immunity",
+        "gap": "herd immunity"
+      }
+    ]
+  },
+  "mark_scheme": {
+    "file": "9700_s98_ms_22.pdf",
+    "page_count": 3,
+    "format": "bio_semicolon",
+    "columns": [
+      "Question",
+      "Answer",
+      "Marks"
+    ],
+    "total_marks": 49,
+    "rows": [
+      {
+        "id": "1(a)",
+        "marks": 1,
+        "answer_lines": [
+          "tubulin ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "1(b)",
+        "marks": 3,
+        "answer_lines": [
+          "form the spindle ;",
+          "attach to the centromeres of the chromosomes ;",
+          "shorten to pull sister chromatids to opposite poles ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "2(a)",
+        "marks": 3,
+        "answer_lines": [
+          "condensation reaction ;",
+          "water is removed ;",
+          "between the carboxyl group of one amino acid and the amine group of the other ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "2(b)",
+        "marks": 1,
+        "answer_lines": [
+          "peptide bond ;",
+          "I covalent"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "3(a)",
+        "marks": 2,
+        "answer_lines": [
+          "each new DNA molecule has one original strand ;",
+          "and one newly synthesised strand ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "3(b)",
+        "marks": 2,
+        "answer_lines": [
+          "adenine pairs only with thymine and cytosine only with guanine ;",
+          "hydrogen bonds hold the bases together ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "4(a)",
+        "marks": 4,
+        "answer_lines": [
+          "helicase unwinds the double helix by breaking hydrogen bonds ;",
+          "both strands act as templates ;",
+          "free nucleotides pair with complementary bases ;",
+          "DNA polymerase joins the nucleotides ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "5(a)",
+        "marks": 1,
+        "answer_lines": [
+          "72 (allow 70–74) ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "5(b)",
+        "marks": 1,
+        "answer_lines": [
+          "50 (allow 48–52) ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "5(c)",
+        "marks": 3,
+        "answer_lines": [
+          "Bohr effect ;",
+          "high carbon dioxide / low pH lowers the affinity of haemoglobin for oxygen ;",
+          "so more oxygen is released in respiring tissues ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "6(a)",
+        "marks": 3,
+        "answer_lines": [
+          "as hydrogencarbonate ions in the plasma (most) ;",
+          "as carbaminohaemoglobin ;",
+          "dissolved in the plasma ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "7(a)",
+        "marks": 3,
+        "answer_lines": [
+          "hydrogen ions combine with haemoglobin forming haemoglobinic acid ;",
+          "which acts as a buffer ;",
+          "this causes haemoglobin to release oxygen (Bohr effect) ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "8(a)",
+        "marks": 2,
+        "answer_lines": [
+          "more muscle so it contracts with more force ;",
+          "generates a higher pressure to pump blood around the whole body (the lungs need a lower pressure) ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "9(a)",
+        "marks": 2,
+        "answer_lines": [
+          "pressure in the ventricles becomes higher than in the atria ;",
+          "pushing the valve flaps shut ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "10(a)",
+        "marks": 2,
+        "answer_lines": [
+          "in the wall of the right atrium ;",
+          "initiates a wave of excitation that spreads over the atria causing them to contract ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "11(a)",
+        "marks": 3,
+        "answer_lines": [
+          "Plasmodium (a protoctist) ;",
+          "female Anopheles mosquito ;",
+          "transmitted when the mosquito bites and injects saliva containing the pathogen ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "12(a)",
+        "marks": 2,
+        "answer_lines": [
+          "Vibrio cholerae (a bacterium) ;",
+          "contaminated water or food (faecal–oral) ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "13(a)",
+        "marks": 2,
+        "answer_lines": [
+          "any two from:",
+          "neutrophils are short-lived, macrophages longer-lived ;",
+          "macrophages develop from monocytes ;",
+          "macrophages present antigens on their surface ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "14(a)",
+        "marks": 2,
+        "answer_lines": [
+          "pathogen: a disease-causing organism ;",
+          "antigen: a molecule on a pathogen (or cell) that triggers an immune response ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "15(a)",
+        "marks": 3,
+        "answer_lines": [
+          "four polypeptides: two heavy and two light chains ;",
+          "joined by disulfide bonds ;",
+          "variable regions form antigen-binding sites complementary to the antigen ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "16(a)",
+        "marks": 2,
+        "answer_lines": [
+          "plasma cells secrete large amounts of specific antibody ;",
+          "memory cells remain in the blood and give a faster, larger response on re-exposure ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "17(a)",
+        "marks": 2,
+        "answer_lines": [
+          "most of the population is immune so the pathogen cannot spread easily ;",
+          "so non-immune individuals are less likely to meet an infected person ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      }
+    ]
+  },
+  "noise_strings": [
+    "SYNTHETIC FIXTURE - not a Cambridge paper",
+    "9700/22/M/J/98",
+    "[Turn over",
+    "<page number>",
+    "[Total: n]",
+    "answer = ........"
+  ]
+}

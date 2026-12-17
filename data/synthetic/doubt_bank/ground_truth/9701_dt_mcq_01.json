@@ -1,0 +1,516 @@
+{
+  "paper_id": "9701_dt_mcq_01",
+  "synthetic": true,
+  "subject": "chemistry",
+  "syllabus": "9701",
+  "paper_type": "mcq",
+  "set": 1,
+  "sections": [
+    "1.2",
+    "1.3–1.4",
+    "2.1–2.3",
+    "3.x",
+    "4.x",
+    "5.1–5.2",
+    "6.1",
+    "8.3",
+    "9.2",
+    "11.x",
+    "12.1",
+    "13.x",
+    "14–15",
+    "16.x",
+    "17.x",
+    "18–19",
+    "21–22"
+  ],
+  "question_paper": {
+    "file": "9701_dt_mcq_01_qp.pdf",
+    "page_count": 7,
+    "total_marks": 25,
+    "questions": [
+      {
+        "number": 1,
+        "stem": "Which ratio of peak heights M : (M+2) is expected in the mass spectrum of a molecule containing one chlorine atom?",
+        "topic": "Mass spectra and isotopes",
+        "section": "1.2",
+        "gap": "one chlorine gives M : M+2 = 3 : 1",
+        "options": {
+          "A": "3 : 1",
+          "B": "1 : 1",
+          "C": "9 : 6 : 1",
+          "D": "1 : 2 : 1"
+        },
+        "key": "A",
+        "marks": 1,
+        "figure": null,
+        "start_page": 2
+      },
+      {
+        "number": 2,
+        "stem": "Fig. 2.1 shows part of the mass spectrum of CH₃Br. The peaks at m/z 94 and 96 are of equal height. Which species gives the peak at m/z 96?",
+        "topic": "Mass spectra and isotopes",
+        "section": "1.2",
+        "gap": "M+2 is the same molecule with the heavier isotope, not a fragment that gained H",
+        "options": {
+          "A": "[CH₃⁸¹Br]⁺",
+          "B": "[CH₃⁷⁹Br + H]⁺",
+          "C": "[CH₃⁷⁹Br]⁺",
+          "D": "[CH₂⁸¹Br]⁺"
+        },
+        "key": "A",
+        "marks": 1,
+        "figure": {
+          "label": "Fig. 2.1",
+          "kind": "vector",
+          "page": 2
+        },
+        "start_page": 2
+      },
+      {
+        "number": 3,
+        "stem": "Which equation represents the first ionisation energy of chlorine?",
+        "topic": "Electron configuration and ionisation energy",
+        "section": "1.3–1.4",
+        "gap": "ionisation energy equations start from gaseous atoms",
+        "options": {
+          "A": "Cl₂(g) → Cl₂⁺(g) + e⁻",
+          "B": "½Cl₂(g) → Cl⁺(g) + e⁻",
+          "C": "Cl(g) + e⁻ → Cl⁻(g)",
+          "D": "Cl(g) → Cl⁺(g) + e⁻"
+        },
+        "key": "D",
+        "marks": 1,
+        "figure": null,
+        "start_page": 2
+      },
+      {
+        "number": 4,
+        "stem": "Which statement defines relative atomic mass?",
+        "topic": "Atoms, molecules and stoichiometry",
+        "section": "2.1–2.3",
+        "gap": "Ar is the WEIGHTED mean mass",
+        "options": {
+          "A": "the mass of one atom of the element compared with one-twelfth of the mass of one carbon-12 atom",
+          "B": "the mean mass of a molecule of the element compared with the mass of one hydrogen atom",
+          "C": "the weighted mean mass of an atom of the element compared with one-twelfth of the mass of one carbon-12 atom",
+          "D": "the mass of the most abundant isotope compared with one-twelfth of the mass of one carbon-12 atom"
+        },
+        "key": "C",
+        "marks": 1,
+        "figure": null,
+        "start_page": 3
+      },
+      {
+        "number": 5,
+        "stem": "Which equation for the complete combustion of propane is balanced?",
+        "topic": "Atoms, molecules and stoichiometry",
+        "section": "2.1–2.3",
+        "gap": "balance by atom-check, not by inventing a molecule",
+        "options": {
+          "A": "C₃H₈ + 5O₂ → 3CO₂ + 4H₂O",
+          "B": "C₃H₈ + O₂ → 3CO₂ + 4H₂O",
+          "C": "C₃H₈ + 3O₂ → 3CO₂ + 4H₂O",
+          "D": "C₃H₈ + 4O₂ → 3CO₂ + 4H₂O"
+        },
+        "key": "A",
+        "marks": 1,
+        "figure": null,
+        "start_page": 3
+      },
+      {
+        "number": 6,
+        "stem": "In which species is there a dative covalent bond?",
+        "topic": "Chemical bonding",
+        "section": "3.x",
+        "gap": "dative bond: both electrons from one atom",
+        "options": {
+          "A": "CH₄",
+          "B": "H₂O",
+          "C": "CO₂",
+          "D": "NH₄⁺"
+        },
+        "key": "D",
+        "marks": 1,
+        "figure": null,
+        "start_page": 3
+      },
+      {
+        "number": 7,
+        "stem": "Which molecule has no overall dipole moment?",
+        "topic": "Chemical bonding",
+        "section": "3.x",
+        "gap": "dipole moment is intramolecular (shape + electronegativity)",
+        "options": {
+          "A": "H₂O",
+          "B": "NH₃",
+          "C": "CCl₄",
+          "D": "CHCl₃"
+        },
+        "key": "C",
+        "marks": 1,
+        "figure": null,
+        "start_page": 3
+      },
+      {
+        "number": 8,
+        "stem": "Which statement is an assumption of the ideal gas model?",
+        "topic": "States of matter",
+        "section": "4.x",
+        "gap": "assumptions of the ideal gas model",
+        "options": {
+          "A": "the molecules attract each other strongly",
+          "B": "collisions between molecules lose kinetic energy",
+          "C": "all molecules have the same speed",
+          "D": "the volume of the molecules is negligible compared with the volume of the container"
+        },
+        "key": "D",
+        "marks": 1,
+        "figure": null,
+        "start_page": 3
+      },
+      {
+        "number": 9,
+        "stem": "25.0 cm³ of 1.00 mol dm⁻³ HCl is mixed with 30.0 cm³ of 1.00 mol dm⁻³ NaOH. The temperature rises by 6.0 K. What is the enthalpy change of neutralisation per mole of water formed? [4.18 J g⁻¹ K⁻¹; density 1.00 g cm⁻³]",
+        "topic": "Chemical energetics",
+        "section": "5.1–5.2",
+        "gap": "divide by the moles of the LIMITING reagent",
+        "options": {
+          "A": "−55200 kJ mol⁻¹",
+          "B": "−55.2 kJ mol⁻¹",
+          "C": "−46.0 kJ mol⁻¹",
+          "D": "−25.1 kJ mol⁻¹"
+        },
+        "key": "B",
+        "marks": 1,
+        "figure": null,
+        "start_page": 4
+      },
+      {
+        "number": 10,
+        "stem": "Fig. 10.1 shows the reaction pathway for an exothermic reaction. The activation energy of the forward reaction is 45 kJ mol⁻¹ and ΔH for the forward reaction is −30 kJ mol⁻¹. What is the activation energy of the reverse reaction?",
+        "topic": "Chemical energetics",
+        "section": "5.1–5.2",
+        "gap": "reverse activation energy",
+        "options": {
+          "A": "15 kJ mol⁻¹",
+          "B": "30 kJ mol⁻¹",
+          "C": "45 kJ mol⁻¹",
+          "D": "75 kJ mol⁻¹"
+        },
+        "key": "D",
+        "marks": 1,
+        "figure": {
+          "label": "Fig. 10.1",
+          "kind": "vector",
+          "page": 4
+        },
+        "start_page": 4
+      },
+      {
+        "number": 11,
+        "stem": "What is the oxidation number of chromium in the dichromate(VI) ion, Cr₂O₇²⁻?",
+        "topic": "Redox",
+        "section": "6.1",
+        "gap": "oxidation numbers",
+        "options": {
+          "A": "+6",
+          "B": "+3",
+          "C": "+7",
+          "D": "+12"
+        },
+        "key": "A",
+        "marks": 1,
+        "figure": null,
+        "start_page": 4
+      },
+      {
+        "number": 12,
+        "stem": "Fig. 12.1 shows the Boltzmann distribution for a gas with the activation energies of an uncatalysed and a catalysed reaction. Why does the catalyst increase the rate?",
+        "topic": "Reaction kinetics: catalysts and the Boltzmann distribution",
+        "section": "8.3",
+        "gap": "a catalyst lowers Ea so a greater proportion have energy ≥ Ea",
+        "options": {
+          "A": "the average kinetic energy of the molecules increases",
+          "B": "the total number of molecules increases",
+          "C": "a greater proportion of molecules have energy greater than or equal to the activation energy",
+          "D": "the distribution curve moves to higher energy"
+        },
+        "key": "C",
+        "marks": 1,
+        "figure": {
+          "label": "Fig. 12.1",
+          "kind": "vector",
+          "page": 5
+        },
+        "start_page": 5
+      },
+      {
+        "number": 13,
+        "stem": "Which oxide reacts with water to form a solution of pH 1–2?",
+        "topic": "Period 3",
+        "section": "9.2",
+        "gap": "oxide solutions: P₄O₁₀ gives pH 1–2",
+        "options": {
+          "A": "P₄O₁₀",
+          "B": "Na₂O",
+          "C": "MgO",
+          "D": "Al₂O₃"
+        },
+        "key": "A",
+        "marks": 1,
+        "figure": null,
+        "start_page": 5
+      },
+      {
+        "number": 14,
+        "stem": "Which order of melting points is correct, from highest to lowest?",
+        "topic": "Period 3",
+        "section": "9.2",
+        "gap": "melting point order Cl₂ < P₄ < S₈ and Si highest",
+        "options": {
+          "A": "Si > P₄ > S₈ > Cl₂",
+          "B": "S₈ > Si > P₄ > Cl₂",
+          "C": "Si > S₈ > P₄ > Cl₂",
+          "D": "Cl₂ > P₄ > S₈ > Si"
+        },
+        "key": "C",
+        "marks": 1,
+        "figure": null,
+        "start_page": 5
+      },
+      {
+        "number": 15,
+        "stem": "Chlorine water is added to aqueous potassium iodide. What is observed?",
+        "topic": "Group 17",
+        "section": "11.x",
+        "gap": "displacement colours",
+        "options": {
+          "A": "the solution turns brown",
+          "B": "no change",
+          "C": "the solution turns orange",
+          "D": "purple vapour is given off at room temperature"
+        },
+        "key": "A",
+        "marks": 1,
+        "figure": null,
+        "start_page": 5
+      },
+      {
+        "number": 16,
+        "stem": "What are the colour of silver bromide and its solubility in aqueous ammonia?",
+        "topic": "Group 17",
+        "section": "11.x",
+        "gap": "AgBr: cream, soluble in concentrated NH₃ only",
+        "options": {
+          "A": "cream; soluble in dilute NH₃",
+          "B": "white; soluble in dilute NH₃",
+          "C": "cream; soluble only in concentrated NH₃",
+          "D": "yellow; insoluble in concentrated NH₃"
+        },
+        "key": "C",
+        "marks": 1,
+        "figure": null,
+        "start_page": 6
+      },
+      {
+        "number": 17,
+        "stem": "Why is nitrogen gas unreactive?",
+        "topic": "Nitrogen and sulfur",
+        "section": "12.1",
+        "gap": "N₂ is unreactive: strong triple bond AND non-polar",
+        "options": {
+          "A": "the N≡N bond is very strong and the molecule is non-polar",
+          "B": "the N≡N bond is weak and polar",
+          "C": "nitrogen has a low relative molecular mass",
+          "D": "nitrogen atoms have no lone pairs"
+        },
+        "key": "A",
+        "marks": 1,
+        "figure": null,
+        "start_page": 6
+      },
+      {
+        "number": 18,
+        "stem": "What is the name of CH₃CH(CH₃)CH₂CH₂CH₃?",
+        "topic": "Introduction to organic chemistry",
+        "section": "13.x",
+        "gap": "naming branched alkanes",
+        "options": {
+          "A": "3-methylpentane",
+          "B": "4-methylpentane",
+          "C": "2-methylpentane",
+          "D": "2,3-dimethylbutane"
+        },
+        "key": "C",
+        "marks": 1,
+        "figure": null,
+        "start_page": 6
+      },
+      {
+        "number": 19,
+        "stem": "Which compound shows cis–trans isomerism?",
+        "topic": "Introduction to organic chemistry",
+        "section": "13.x",
+        "gap": "cis–trans needs two different groups on EACH carbon",
+        "options": {
+          "A": "but-2-ene",
+          "B": "but-1-ene",
+          "C": "2-methylpropene",
+          "D": "propene"
+        },
+        "key": "A",
+        "marks": 1,
+        "figure": null,
+        "start_page": 6
+      },
+      {
+        "number": 20,
+        "stem": "Which carbocation is the most stable?",
+        "topic": "Alkanes and alkenes",
+        "section": "14–15",
+        "gap": "carbocation stability: tertiary > secondary > primary",
+        "options": {
+          "A": "CH₃⁺",
+          "B": "CH₃CH₂⁺",
+          "C": "(CH₃)₃C⁺",
+          "D": "(CH₃)₂CH⁺"
+        },
+        "key": "C",
+        "marks": 1,
+        "figure": null,
+        "start_page": 6
+      },
+      {
+        "number": 21,
+        "stem": "Which describes the mechanism of the reaction of bromoethane with hot NaOH(aq)?",
+        "topic": "Halogenoalkanes",
+        "section": "16.x",
+        "gap": "SN2: one-step, bimolecular, primary",
+        "options": {
+          "A": "SN2: one step, bimolecular nucleophilic substitution",
+          "B": "SN1: two steps through a carbocation",
+          "C": "electrophilic addition",
+          "D": "free-radical substitution"
+        },
+        "key": "A",
+        "marks": 1,
+        "figure": null,
+        "start_page": 6
+      },
+      {
+        "number": 22,
+        "stem": "Which reagent and conditions convert bromoethane into propanenitrile?",
+        "topic": "Halogenoalkanes",
+        "section": "16.x",
+        "gap": "nitrile route",
+        "options": {
+          "A": "NaOH(aq), reflux",
+          "B": "NH₃ in ethanol, sealed tube",
+          "C": "KCN in ethanol, reflux",
+          "D": "HBr, heat"
+        },
+        "key": "C",
+        "marks": 1,
+        "figure": null,
+        "start_page": 7
+      },
+      {
+        "number": 23,
+        "stem": "Which alcohol is not oxidised by acidified potassium dichromate(VI)?",
+        "topic": "Alcohols",
+        "section": "17.x",
+        "gap": "tertiary alcohols are not oxidised",
+        "options": {
+          "A": "2-methylpropan-2-ol",
+          "B": "propan-1-ol",
+          "C": "propan-2-ol",
+          "D": "butan-1-ol"
+        },
+        "key": "A",
+        "marks": 1,
+        "figure": null,
+        "start_page": 7
+      },
+      {
+        "number": 24,
+        "stem": "What is the mechanism of the reaction of propanal with HCN and KCN?",
+        "topic": "Carbonyl compounds and carboxylic acids",
+        "section": "18–19",
+        "gap": "HCN with carbonyls is nucleophilic ADDITION",
+        "options": {
+          "A": "nucleophilic substitution",
+          "B": "electrophilic addition",
+          "C": "nucleophilic addition",
+          "D": "free-radical substitution"
+        },
+        "key": "C",
+        "marks": 1,
+        "figure": null,
+        "start_page": 7
+      },
+      {
+        "number": 25,
+        "stem": "Which sequence converts bromoethane into propanoic acid?",
+        "topic": "Organic synthesis and analytical techniques",
+        "section": "21–22",
+        "gap": "multi-step routes with reagents at every step",
+        "options": {
+          "A": "KCN in ethanol, reflux; then dilute H₂SO₄, reflux",
+          "B": "NaOH(aq), reflux; then acidified K₂Cr₂O₇, reflux",
+          "C": "ethanolic NaOH; then HBr",
+          "D": "NH₃ in ethanol; then dilute acid"
+        },
+        "key": "A",
+        "marks": 1,
+        "figure": null,
+        "start_page": 7
+      }
+    ]
+  },
+  "mark_scheme": {
+    "file": "9701_dt_mcq_01_ms.pdf",
+    "page_count": 1,
+    "format": "mcq_key_grid",
+    "columns": [
+      "Question",
+      "Key",
+      "Question",
+      "Key"
+    ],
+    "total_marks": 25,
+    "keys": {
+      "1": "A",
+      "14": "C",
+      "2": "A",
+      "15": "A",
+      "3": "D",
+      "16": "C",
+      "4": "C",
+      "17": "A",
+      "5": "A",
+      "18": "C",
+      "6": "D",
+      "19": "A",
+      "7": "C",
+      "20": "C",
+      "8": "D",
+      "21": "A",
+      "9": "B",
+      "22": "C",
+      "10": "D",
+      "23": "A",
+      "11": "A",
+      "24": "C",
+      "12": "C",
+      "25": "A",
+      "13": "A"
+    }
+  },
+  "noise_strings": [
+    "SYNTHETIC FIXTURE - not a Cambridge paper",
+    "9701 doubt-topic bank - mcq 01",
+    "[Turn over",
+    "<page number>"
+  ]
+}

@@ -1,0 +1,685 @@
+{
+  "paper_id": "9701_dt_written_04",
+  "synthetic": true,
+  "subject": "chemistry",
+  "syllabus": "9701",
+  "paper_type": "written",
+  "set": 4,
+  "sections": [
+    "1.3–1.4",
+    "2.1–2.3",
+    "4.x",
+    "5.1–5.2",
+    "8.3",
+    "11.x",
+    "12.1",
+    "14–15",
+    "17.x",
+    "21–22"
+  ],
+  "question_paper": {
+    "file": "9701_dt_written_04_qp.pdf",
+    "page_count": 6,
+    "total_marks": 41,
+    "questions": [
+      {
+        "number": 1,
+        "stem": "Iron has proton number 26.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "1(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Write the full electronic configuration of the Fe²⁺ ion.",
+            "marks": 1,
+            "command_word": "Write",
+            "stem_chain": [
+              "Iron has proton number 26."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          },
+          {
+            "id": "1(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Write the electronic configuration of the Fe³⁺ ion and state the number of unpaired electrons.",
+            "marks": 2,
+            "command_word": "Write",
+            "stem_chain": [
+              "Iron has proton number 26."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          },
+          {
+            "id": "1(c)",
+            "label_path": [
+              "c"
+            ],
+            "text": "Explain why the 4s electrons are lost before the 3d electrons when iron forms ions.",
+            "marks": 1,
+            "command_word": "Explain",
+            "stem_chain": [
+              "Iron has proton number 26."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 2,
+        "section": "1.3–1.4",
+        "topic": "Electron configuration and ionisation energy",
+        "gap": "d-block ions lose 4s before 3d"
+      },
+      {
+        "number": 2,
+        "stem": "Butane, C₄H₁₀, burns completely in oxygen.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "2(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Write the balanced equation for the complete combustion of butane.",
+            "marks": 2,
+            "command_word": "Write",
+            "stem_chain": [
+              "Butane, C₄H₁₀, burns completely in oxygen."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          },
+          {
+            "id": "2(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Calculate the volume of oxygen, measured at r.t.p., needed to burn 0.0500 mol of butane completely.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "Butane, C₄H₁₀, burns completely in oxygen."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ dm³",
+            "start_page": 2,
+            "end_page": 2
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 2,
+        "section": "2.1–2.3",
+        "topic": "Atoms, molecules and stoichiometry",
+        "gap": "balance by recounting atoms"
+      },
+      {
+        "number": 3,
+        "stem": "1.20 g of a gas occupies 0.500 dm³ at 300 K and 100 kPa. [R = 8.31 J K⁻¹ mol⁻¹]",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "3(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the relative molecular mass of the gas.",
+            "marks": 3,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "1.20 g of a gas occupies 0.500 dm³ at 300 K and 100 kPa. [R = 8.31 J K⁻¹ mol⁻¹]"
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 3
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 3,
+        "section": "4.x",
+        "topic": "States of matter",
+        "gap": "ideal gas equation in SI units"
+      },
+      {
+        "number": 4,
+        "stem": "Fig. 4.1 shows the reaction pathway for an exothermic reaction with ΔH = −92 kJ mol⁻¹ and a forward activation energy of 60 kJ mol⁻¹.",
+        "total_marks": 5,
+        "items": [
+          {
+            "id": "4(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Identify the quantities shown by the arrows P, Q and R.",
+            "marks": 3,
+            "command_word": "Identify",
+            "stem_chain": [
+              "Fig. 4.1 shows the reaction pathway for an exothermic reaction with ΔH = −92 kJ mol⁻¹ and a forward activation energy of 60 kJ mol⁻¹."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          },
+          {
+            "id": "4(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Calculate the activation energy and the enthalpy change of the reverse reaction.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "Fig. 4.1 shows the reaction pathway for an exothermic reaction with ΔH = −92 kJ mol⁻¹ and a forward activation energy of 60 kJ mol⁻¹."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          }
+        ],
+        "figure": {
+          "label": "Fig. 4.1",
+          "kind": "vector",
+          "page": 3
+        },
+        "start_page": 3,
+        "end_page": 3,
+        "section": "5.1–5.2",
+        "topic": "Chemical energetics",
+        "gap": "energy profile: forward and reverse Ea; ΔH of the reverse reaction"
+      },
+      {
+        "number": 5,
+        "stem": "The rate of a gas-phase reaction increases when the temperature is raised.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "5(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Explain, using the Boltzmann distribution, why a small rise in temperature greatly increases the rate.",
+            "marks": 3,
+            "command_word": "Explain",
+            "stem_chain": [
+              "The rate of a gas-phase reaction increases when the temperature is raised."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 4
+          },
+          {
+            "id": "5(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "State why increasing concentration also increases the rate.",
+            "marks": 1,
+            "command_word": "State",
+            "stem_chain": [
+              "The rate of a gas-phase reaction increases when the temperature is raised."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          }
+        ],
+        "figure": null,
+        "start_page": 3,
+        "end_page": 4,
+        "section": "8.3",
+        "topic": "Reaction kinetics: catalysts and the Boltzmann distribution",
+        "gap": "temperature and concentration effects"
+      },
+      {
+        "number": 6,
+        "stem": "Chlorine water is added separately to aqueous potassium bromide and aqueous potassium iodide.",
+        "total_marks": 6,
+        "items": [
+          {
+            "id": "6(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Describe the observation and write the ionic equation for each reaction.",
+            "marks": 4,
+            "command_word": "Describe",
+            "stem_chain": [
+              "Chlorine water is added separately to aqueous potassium bromide and aqueous potassium iodide."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          },
+          {
+            "id": "6(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "State and explain whether iodine reacts with aqueous potassium bromide.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "Chlorine water is added separately to aqueous potassium bromide and aqueous potassium iodide."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          }
+        ],
+        "figure": null,
+        "start_page": 4,
+        "end_page": 4,
+        "section": "11.x",
+        "topic": "Group 17",
+        "gap": "displacement colours and ionic equations"
+      },
+      {
+        "number": 7,
+        "stem": "Nitrogen monoxide is formed in car engines and catalyses the oxidation of sulfur dioxide in the atmosphere.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "7(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Explain how nitrogen monoxide is formed in a car engine.",
+            "marks": 2,
+            "command_word": "Explain",
+            "stem_chain": [
+              "Nitrogen monoxide is formed in car engines and catalyses the oxidation of sulfur dioxide in the atmosphere."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 5
+          },
+          {
+            "id": "7(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Write two equations to show how NO catalyses the oxidation of SO₂ to SO₃.",
+            "marks": 2,
+            "command_word": "Write",
+            "stem_chain": [
+              "Nitrogen monoxide is formed in car engines and catalyses the oxidation of sulfur dioxide in the atmosphere."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          }
+        ],
+        "figure": null,
+        "start_page": 4,
+        "end_page": 5,
+        "section": "12.1",
+        "topic": "Nitrogen and sulfur",
+        "gap": "NOx formation and catalysis"
+      },
+      {
+        "number": 8,
+        "stem": "Ethene reacts with bromine.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "8(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Describe the mechanism of the reaction.",
+            "marks": 4,
+            "command_word": "Describe",
+            "stem_chain": [
+              "Ethene reacts with bromine."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          }
+        ],
+        "figure": null,
+        "start_page": 5,
+        "end_page": 5,
+        "section": "14–15",
+        "topic": "Alkanes and alkenes",
+        "gap": "electrophilic addition: induced dipole, curly arrows, carbocation"
+      },
+      {
+        "number": 9,
+        "stem": "Propan-1-ol is a primary alcohol.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "9(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Write the equation for the reaction of propan-1-ol with sodium.",
+            "marks": 1,
+            "command_word": "Write",
+            "stem_chain": [
+              "Propan-1-ol is a primary alcohol."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          },
+          {
+            "id": "9(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "State the reagents and conditions to oxidise propan-1-ol to propanal and the colour change.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "Propan-1-ol is a primary alcohol."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          }
+        ],
+        "figure": null,
+        "start_page": 5,
+        "end_page": 5,
+        "section": "17.x",
+        "topic": "Alcohols",
+        "gap": "sodium reaction; oxidation to the aldehyde"
+      },
+      {
+        "number": 10,
+        "stem": "Propan-1-ol is converted into butanoic acid in three steps.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "10(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State the reagents and conditions for each step and name the intermediates.",
+            "marks": 4,
+            "command_word": "State",
+            "stem_chain": [
+              "Propan-1-ol is converted into butanoic acid in three steps."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 6,
+            "end_page": 6
+          }
+        ],
+        "figure": null,
+        "start_page": 6,
+        "end_page": 6,
+        "section": "21–22",
+        "topic": "Organic synthesis and analytical techniques",
+        "gap": "multi-step route: reagents and conditions at every step"
+      }
+    ]
+  },
+  "mark_scheme": {
+    "file": "9701_dt_written_04_ms.pdf",
+    "page_count": 3,
+    "format": "chem_guidance",
+    "columns": [
+      "Question",
+      "Answer",
+      "Marks",
+      "Guidance"
+    ],
+    "total_marks": 41,
+    "rows": [
+      {
+        "id": "1(a)",
+        "marks": 1,
+        "answer_lines": [
+          "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁶ ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": [
+          "allow [Ar] 3d⁶"
+        ],
+        "page": 2
+      },
+      {
+        "id": "1(b)",
+        "marks": 2,
+        "answer_lines": [
+          "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁵ ✓",
+          "5 unpaired electrons ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": [
+          "allow [Ar] 3d⁵"
+        ],
+        "page": 2
+      },
+      {
+        "id": "1(c)",
+        "marks": 1,
+        "answer_lines": [
+          "once the 3d subshell is occupied the 4s electrons are higher in energy / the outer electrons ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "2(a)",
+        "marks": 2,
+        "answer_lines": [
+          "products are CO₂ and H₂O ✓",
+          "2C₄H₁₀ + 13O₂ → 8CO₂ + 10H₂O ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": [
+          "allow C₄H₁₀ + 6½O₂ → 4CO₂ + 5H₂O"
+        ],
+        "page": 2
+      },
+      {
+        "id": "2(b)",
+        "marks": 2,
+        "answer_lines": [
+          "n(O₂) = 0.0500 × 6.5 = 0.325 mol ✓",
+          "V = 0.325 × 24.0 = 7.80 dm³ ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": [
+          "allow ecf from the equation"
+        ],
+        "page": 2
+      },
+      {
+        "id": "3(a)",
+        "marks": 3,
+        "answer_lines": [
+          "V = 0.500 × 10⁻³ m³ and p = 100 000 Pa ✓",
+          "n = pV / RT = 0.0201 mol ✓",
+          "Mr = 1.20 ÷ 0.0201 = 60 ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": [
+          "allow 59.8 to 60"
+        ],
+        "page": 2
+      },
+      {
+        "id": "4(a)",
+        "marks": 3,
+        "answer_lines": [
+          "P = activation energy of the forward reaction ✓",
+          "Q = enthalpy change of the forward reaction ✓",
+          "R = activation energy of the reverse reaction ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "4(b)",
+        "marks": 2,
+        "answer_lines": [
+          "activation energy of reverse = 60 + 92 = 152 kJ mol⁻¹ ✓",
+          "ΔH of reverse = +92 kJ mol⁻¹ ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": [
+          "sign required"
+        ],
+        "page": 2
+      },
+      {
+        "id": "5(a)",
+        "marks": 3,
+        "answer_lines": [
+          "the peak moves to a higher energy and is lower, with the area unchanged ✓",
+          "a much greater proportion of molecules have energy ≥ the activation energy ✓",
+          "so more successful collisions per second ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "5(b)",
+        "marks": 1,
+        "answer_lines": [
+          "more particles per unit volume so collisions are more frequent (the proportion with energy ≥ Ea is unchanged) ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "6(a)",
+        "marks": 4,
+        "answer_lines": [
+          "with bromide: orange / brown solution; Cl₂ + 2Br⁻ → 2Cl⁻ + Br₂ ✓",
+          "with iodide: brown solution; Cl₂ + 2I⁻ → 2Cl⁻ + I₂ ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": [
+          "purple vapour only seen on heating"
+        ],
+        "page": 2
+      },
+      {
+        "id": "6(b)",
+        "marks": 2,
+        "answer_lines": [
+          "no reaction ✓",
+          "iodine is a weaker oxidising agent than bromine ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "7(a)",
+        "marks": 2,
+        "answer_lines": [
+          "high temperature or spark provides the energy ✓",
+          "N₂ + O₂ → 2NO ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "7(b)",
+        "marks": 2,
+        "answer_lines": [
+          "2NO + O₂ → 2NO₂ ✓",
+          "NO₂ + SO₂ → NO + SO₃ ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "8(a)",
+        "marks": 4,
+        "answer_lines": [
+          "the π electrons of C=C induce a dipole in the Br–Br bond ✓",
+          "curly arrow from the C=C to the δ+ Br and from the Br–Br bond to the δ− Br ✓",
+          "carbocation intermediate (BrCH₂CH₂⁺) and Br⁻ formed ✓",
+          "curly arrow from a lone pair on Br⁻ to the C⁺ gives 1,2-dibromoethane ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "9(a)",
+        "marks": 1,
+        "answer_lines": [
+          "2CH₃CH₂CH₂OH + 2Na → 2CH₃CH₂CH₂ONa + H₂ ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "9(b)",
+        "marks": 2,
+        "answer_lines": [
+          "acidified potassium dichromate(VI), heat, distil off the product as it forms ✓",
+          "orange to green ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "10(a)",
+        "marks": 4,
+        "answer_lines": [
+          "step 1: HBr (or KBr and concentrated H₂SO₄), heat, giving 1-bromopropane ✓",
+          "step 2: KCN in ethanol, reflux, giving butanenitrile ✓",
+          "step 3: dilute H₂SO₄, reflux, giving butanoic acid ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      }
+    ]
+  },
+  "noise_strings": [
+    "SYNTHETIC FIXTURE - not a Cambridge paper",
+    "9701 doubt-topic bank - written 04",
+    "[Turn over",
+    "<page number>",
+    "[Total: n]",
+    "answer = ........"
+  ]
+}

@@ -1,0 +1,620 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R 22 0 R 24 0 R 26 0 R] /Count 11 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 2383 >>
+stream
+0.035 0.075 0.14 rg 0 0 960 540 re f
+0.29 0.82 0.91 rg 0 0 8 540 re f
+BT /B 9 Tf 0.29 0.82 0.91 rg 1 Tc 44 504 Td (SYSTEM OVERVIEW) Tj ET
+BT /B 28 Tf 0.94 0.96 0.98 rg 0 Tc 44 463 Td (A tutor that learns from approved fixes) Tj ET
+BT /R 11 Tf 0.66 0.73 0.82 rg 0 Tc 44 438 Td (Cambridge AS Biology, Chemistry and Physics ∑ local, paper-grounded corrective RAG) Tj ET
+0.1 0.18 0.28 RG 0.8 w 44 418 m 916 418 l S
+BT /B 8 Tf 0.66 0.73 0.82 rg 0.7 Tc 44 21 Td (BIOBOT  /  END-TO-END ARCHITECTURE) Tj ET
+BT /B 9 Tf 0.29 0.82 0.91 rg 0 Tc 900 21 Td (01) Tj ET
+BT /B 15 Tf 0.94 0.96 0.98 rg 0 Tc 48 355 Td (Three connected flows:) Tj ET
+0.075 0.13 0.22 rg 48 214 260 112 re f
+0.29 0.82 0.91 rg 48 322 260 4 re f
+BT /B 12 Tf 0.94 0.96 0.98 rg 0 Tc 62 301 Td (01  INGEST) Tj ET
+BT /R 10 Tf 0.66 0.73 0.82 rg 0 Tc 62 280 Td (Papers and notes become answerable chunks) Tj ET
+BT /R 10 Tf 0.66 0.73 0.82 rg 0 Tc 62 266 Td (with citations and mark-scheme wording.) Tj ET
+0.075 0.13 0.22 rg 350 214 260 112 re f
+0.35 0.86 0.67 rg 350 322 260 4 re f
+BT /B 12 Tf 0.94 0.96 0.98 rg 0 Tc 364 301 Td (02  ANSWER) Tj ET
+BT /R 10 Tf 0.66 0.73 0.82 rg 0 Tc 364 280 Td (Each question is filtered, retrieved and) Tj ET
+BT /R 10 Tf 0.66 0.73 0.82 rg 0 Tc 364 266 Td (graded before the local model responds.) Tj ET
+0.075 0.13 0.22 rg 652 214 260 112 re f
+1 0.72 0.32 rg 652 322 260 4 re f
+BT /B 12 Tf 0.94 0.96 0.98 rg 0 Tc 666 301 Td (03  LEARN) Tj ET
+BT /R 10 Tf 0.66 0.73 0.82 rg 0 Tc 666 280 Td (An approved correction flows back into the) Tj ET
+BT /R 10 Tf 0.66 0.73 0.82 rg 0 Tc 666 266 Td (same index and ranks first when relevant.) Tj ET
+0.29 0.82 0.91 RG 1.5 w 308 270 m 344 270 l S
+0.29 0.82 0.91 rg 344 270 m 338 274 l 338 266 l h f
+0.29 0.82 0.91 RG 1.5 w 610 270 m 646 270 l S
+0.29 0.82 0.91 rg 646 270 m 640 274 l 640 266 l h f
+BT /B 10 Tf 0.29 0.82 0.91 rg 0 Tc 48 142 Td (Interface) Tj ET
+BT /B 13 Tf 0.94 0.96 0.98 rg 0 Tc 48 119 Td (Web app or CLI) Tj ET
+BT /B 10 Tf 0.29 0.82 0.91 rg 0 Tc 350 142 Td (Application) Tj ET
+BT /B 13 Tf 0.94 0.96 0.98 rg 0 Tc 350 119 Td (FastAPI ∑ tutor ∑ retriever) Tj ET
+BT /B 10 Tf 0.29 0.82 0.91 rg 0 Tc 652 142 Td (Local services) Tj ET
+BT /B 13 Tf 0.94 0.96 0.98 rg 0 Tc 652 119 Td (Ollama ∑ MiniLM ∑ Chroma ∑ SQLite) Tj ET
+BT /R 11 Tf 0.66 0.73 0.82 rg 0 Tc 48 68 Td (No hosted model API. No fine-tuning. The store itself is the learning mechanism.) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 2833 >>
+stream
+0.035 0.075 0.14 rg 0 0 960 540 re f
+0.29 0.82 0.91 rg 0 0 8 540 re f
+BT /B 9 Tf 0.29 0.82 0.91 rg 1 Tc 44 504 Td (RUNTIME MAP) Tj ET
+BT /B 28 Tf 0.94 0.96 0.98 rg 0 Tc 44 463 Td (One local application, three state layers) Tj ET
+BT /R 11 Tf 0.66 0.73 0.82 rg 0 Tc 44 438 Td (Services are built once at startup; requests share them. The app binds to localhost only.) Tj ET
+0.1 0.18 0.28 RG 0.8 w 44 418 m 916 418 l S
+BT /B 8 Tf 0.66 0.73 0.82 rg 0.7 Tc 44 21 Td (BIOBOT  /  END-TO-END ARCHITECTURE) Tj ET
+BT /B 9 Tf 0.29 0.82 0.91 rg 0 Tc 900 21 Td (02) Tj ET
+0.075 0.13 0.22 rg 48 278 190 100 re f
+0.29 0.82 0.91 rg 48 374 190 4 re f
+BT /B 12 Tf 0.94 0.96 0.98 rg 0 Tc 62 353 Td (Browser / CLI) Tj ET
+BT /R 10 Tf 0.66 0.73 0.82 rg 0 Tc 62 332 Td (web UI ∑ biobot ask) Tj ET
+0.075 0.13 0.22 rg 278 278 190 100 re f
+0.35 0.86 0.67 rg 278 374 190 4 re f
+BT /B 12 Tf 0.94 0.96 0.98 rg 0 Tc 292 353 Td (FastAPI) Tj ET
+BT /R 10 Tf 0.66 0.73 0.82 rg 0 Tc 292 332 Td (chat ∑ sources ∑ feedback) Tj ET
+0.075 0.13 0.22 rg 508 278 190 100 re f
+1 0.72 0.32 rg 508 374 190 4 re f
+BT /B 12 Tf 0.94 0.96 0.98 rg 0 Tc 522 353 Td (Tutor services) Tj ET
+BT /R 10 Tf 0.66 0.73 0.82 rg 0 Tc 522 332 Td (retriever ∑ prompt ∑ stream) Tj ET
+0.075 0.13 0.22 rg 738 278 174 100 re f
+1 0.43 0.38 rg 738 374 174 4 re f
+BT /B 12 Tf 0.94 0.96 0.98 rg 0 Tc 752 353 Td (Ollama) Tj ET
+BT /R 10 Tf 0.66 0.73 0.82 rg 0 Tc 752 332 Td (local model endpoint) Tj ET
+0.29 0.82 0.91 RG 1.5 w 238 328 m 272 328 l S
+0.29 0.82 0.91 rg 272 328 m 266 332 l 266 324 l h f
+0.29 0.82 0.91 RG 1.5 w 468 328 m 502 328 l S
+0.29 0.82 0.91 rg 502 328 m 496 332 l 496 324 l h f
+0.29 0.82 0.91 RG 1.5 w 698 328 m 732 328 l S
+0.29 0.82 0.91 rg 732 328 m 726 332 l 726 324 l h f
+0.075 0.13 0.22 rg 80 108 230 100 re f
+0.29 0.82 0.91 rg 80 204 230 4 re f
+BT /B 12 Tf 0.94 0.96 0.98 rg 0 Tc 94 183 Td (Chroma ∑ vector_db/) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 94 162 Td (as_stem_v3: paper, note and correction) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 94 148 Td (chunks + vectors) Tj ET
+0.075 0.13 0.22 rg 365 108 230 100 re f
+0.35 0.86 0.67 rg 365 204 230 4 re f
+BT /B 12 Tf 0.94 0.96 0.98 rg 0 Tc 379 183 Td (SQLite ∑ var/biobot.db) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 379 162 Td (Chats, messages, feedback, corrections) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 379 148 Td (and eval runs) Tj ET
+0.075 0.13 0.22 rg 650 108 230 100 re f
+1 0.72 0.32 rg 650 204 230 4 re f
+BT /B 12 Tf 0.94 0.96 0.98 rg 0 Tc 664 183 Td (Working artifacts) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 664 162 Td (data/processed JSON + cropped) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 664 148 Td (data/figures) Tj ET
+0.66 0.73 0.82 RG 1.5 w 625 278 m 195 215 l S
+0.66 0.73 0.82 rg 195 215 m 189 219 l 189 211 l h f
+0.66 0.73 0.82 RG 1.5 w 380 278 m 480 215 l S
+0.66 0.73 0.82 rg 480 215 m 474 219 l 474 211 l h f
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 3979 >>
+stream
+0.035 0.075 0.14 rg 0 0 960 540 re f
+0.29 0.82 0.91 rg 0 0 8 540 re f
+BT /B 9 Tf 0.29 0.82 0.91 rg 1 Tc 44 504 Td (FLOW 01 ∑ INGEST) Tj ET
+BT /B 28 Tf 0.94 0.96 0.98 rg 0 Tc 44 463 Td (Turn PDFs into traceable evidence) Tj ET
+BT /R 11 Tf 0.66 0.73 0.82 rg 0 Tc 44 438 Td (Each source is processed independently; warnings and failures appear in the ingest report.) Tj ET
+0.1 0.18 0.28 RG 0.8 w 44 418 m 916 418 l S
+BT /B 8 Tf 0.66 0.73 0.82 rg 0.7 Tc 44 21 Td (BIOBOT  /  END-TO-END ARCHITECTURE) Tj ET
+BT /B 9 Tf 0.29 0.82 0.91 rg 0 Tc 900 21 Td (03) Tj ET
+0.075 0.13 0.22 rg 48 292 270 78 re f
+0.29 0.82 0.91 rg 48 366 270 4 re f
+BT /B 12 Tf 0.94 0.96 0.98 rg 0 Tc 62 345 Td (1 ∑ Discover) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 62 324 Td (Pair question papers and mark schemes by) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 62 310 Td (filename.) Tj ET
+0.66 0.73 0.82 RG 1.5 w 318 331 m 342 331 l S
+0.66 0.73 0.82 rg 342 331 m 336 335 l 336 327 l h f
+0.075 0.13 0.22 rg 350 292 270 78 re f
+0.35 0.86 0.67 rg 350 366 270 4 re f
+BT /B 12 Tf 0.94 0.96 0.98 rg 0 Tc 364 345 Td (2 ∑ Extract) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 364 324 Td (PyMuPDF preserves text, page positions and) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 364 310 Td (layout.) Tj ET
+0.66 0.73 0.82 RG 1.5 w 620 331 m 644 331 l S
+0.66 0.73 0.82 rg 644 331 m 638 335 l 638 327 l h f
+0.075 0.13 0.22 rg 652 292 270 78 re f
+1 0.72 0.32 rg 652 366 270 4 re f
+BT /B 12 Tf 0.94 0.96 0.98 rg 0 Tc 666 345 Td (3 ∑ Clean) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 666 324 Td (Classify lines; retain empty pages; surface) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 666 310 Td (ambiguity.) Tj ET
+0.66 0.73 0.82 RG 1.5 w 787 292 m 787 267 l S
+0.66 0.73 0.82 rg 787 267 m 781 271 l 781 263 l h f
+0.075 0.13 0.22 rg 48 182 270 78 re f
+0.29 0.82 0.91 rg 48 256 270 4 re f
+BT /B 12 Tf 0.94 0.96 0.98 rg 0 Tc 62 235 Td (4 ∑ Segment) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 62 214 Td (Build questions, parts, notes sections and) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 62 200 Td (tables.) Tj ET
+0.66 0.73 0.82 RG 1.5 w 318 221 m 342 221 l S
+0.66 0.73 0.82 rg 342 221 m 336 225 l 336 217 l h f
+0.075 0.13 0.22 rg 350 182 270 78 re f
+0.35 0.86 0.67 rg 350 256 270 4 re f
+BT /B 12 Tf 0.94 0.96 0.98 rg 0 Tc 364 235 Td (5 ∑ Parse scheme) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 364 214 Td (Shared geometry; subject-specific notation.) Tj ET
+0.66 0.73 0.82 RG 1.5 w 620 221 m 644 221 l S
+0.66 0.73 0.82 rg 644 221 m 638 225 l 638 217 l h f
+0.075 0.13 0.22 rg 652 182 270 78 re f
+1 0.72 0.32 rg 652 256 270 4 re f
+BT /B 12 Tf 0.94 0.96 0.98 rg 0 Tc 666 235 Td (6 ∑ Link) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 666 214 Td (Attach rows to leaf parts; report mismatches.) Tj ET
+0.66 0.73 0.82 RG 1.5 w 787 182 m 787 157 l S
+0.66 0.73 0.82 rg 787 157 m 781 161 l 781 153 l h f
+0.075 0.13 0.22 rg 48 72 270 78 re f
+0.29 0.82 0.91 rg 48 146 270 4 re f
+BT /B 12 Tf 0.94 0.96 0.98 rg 0 Tc 62 125 Td (7 ∑ Figures) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 62 104 Td (Crop referenced figures; flag raster; no OCR.) Tj ET
+0.66 0.73 0.82 RG 1.5 w 318 111 m 342 111 l S
+0.66 0.73 0.82 rg 342 111 m 336 115 l 336 107 l h f
+0.075 0.13 0.22 rg 350 72 270 78 re f
+0.35 0.86 0.67 rg 350 146 270 4 re f
+BT /B 12 Tf 0.94 0.96 0.98 rg 0 Tc 364 125 Td (8 ∑ Chunk) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 364 104 Td (One chunk per part; stable ID and content) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 364 90 Td (hash.) Tj ET
+0.66 0.73 0.82 RG 1.5 w 620 111 m 644 111 l S
+0.66 0.73 0.82 rg 644 111 m 638 115 l 638 107 l h f
+0.075 0.13 0.22 rg 652 72 270 78 re f
+1 0.72 0.32 rg 652 146 270 4 re f
+BT /B 12 Tf 0.94 0.96 0.98 rg 0 Tc 666 125 Td (9 ∑ Embed + sync) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 666 104 Td (Embed search_text; update Chroma by content) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 666 90 Td (hash.) Tj ET
+BT /B 10 Tf 0.29 0.82 0.91 rg 0 Tc 50 64 Td (A bad PDF cannot stop the run or erase its previous chunks; a genuinely missing PDF is removed.) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 2506 >>
+stream
+0.035 0.075 0.14 rg 0 0 960 540 re f
+0.29 0.82 0.91 rg 0 0 8 540 re f
+BT /B 9 Tf 0.29 0.82 0.91 rg 1 Tc 44 504 Td (FLOW 01 ∑ INDEXING) Tj ET
+BT /B 28 Tf 0.94 0.96 0.98 rg 0 Tc 44 463 Td (A chunk has two views, each with one job) Tj ET
+BT /R 11 Tf 0.66 0.73 0.82 rg 0 Tc 44 438 Td (Search stays within the embedder limit; the tutor receives the full answer context.) Tj ET
+0.1 0.18 0.28 RG 0.8 w 44 418 m 916 418 l S
+BT /B 8 Tf 0.66 0.73 0.82 rg 0.7 Tc 44 21 Td (BIOBOT  /  END-TO-END ARCHITECTURE) Tj ET
+BT /B 9 Tf 0.29 0.82 0.91 rg 0 Tc 900 21 Td (04) Tj ET
+0.075 0.13 0.22 rg 48 245 390 128 re f
+0.29 0.82 0.91 rg 48 369 390 4 re f
+BT /B 12 Tf 0.94 0.96 0.98 rg 0 Tc 62 348 Td (text ∑ for the tutor) Tj ET
+BT /R 11 Tf 0.66 0.73 0.82 rg 0 Tc 62 327 Td (Citation ∑ stem ∑ part ∑ marks ∑ mark points ∑ guidance ∑ table) Tj ET
+BT /R 11 Tf 0.66 0.73 0.82 rg 0 Tc 62 313 Td (and figure notes) Tj ET
+0.075 0.13 0.22 rg 522 245 390 128 re f
+0.35 0.86 0.67 rg 522 369 390 4 re f
+BT /B 12 Tf 0.94 0.96 0.98 rg 0 Tc 536 348 Td (search_text ∑ for embedding) Tj ET
+BT /R 11 Tf 0.66 0.73 0.82 rg 0 Tc 536 327 Td (Part wording first, then nearby stem and context; capped at the) Tj ET
+BT /R 11 Tf 0.66 0.73 0.82 rg 0 Tc 536 313 Td (MiniLM token budget.) Tj ET
+1 0.72 0.32 RG 1.5 w 438 309 m 516 309 l S
+1 0.72 0.32 rg 516 309 m 510 313 l 510 305 l h f
+BT /B 9 Tf 1 0.72 0.32 rg 0 Tc 451 326 Td (same chunk) Tj ET
+0.075 0.13 0.22 rg 48 93 260 100 re f
+0.29 0.82 0.91 rg 48 189 260 4 re f
+BT /B 12 Tf 0.94 0.96 0.98 rg 0 Tc 62 168 Td (Stable identity) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 62 147 Td (paper_id:part_id) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 62 133 Td (Re-ingest updates existing chunks.) Tj ET
+0.075 0.13 0.22 rg 350 93 260 100 re f
+0.35 0.86 0.67 rg 350 189 260 4 re f
+BT /B 12 Tf 0.94 0.96 0.98 rg 0 Tc 364 168 Td (Content hash) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 364 147 Td (Text + metadata decides add, update, skip) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 364 133 Td (or delete.) Tj ET
+0.075 0.13 0.22 rg 652 93 260 100 re f
+1 0.72 0.32 rg 652 189 260 4 re f
+BT /B 12 Tf 0.94 0.96 0.98 rg 0 Tc 666 168 Td (Model-pinned collection) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 666 147 Td (Embedding model mismatch is an error, not a) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 666 133 Td (warning.) Tj ET
+0.66 0.73 0.82 RG 1.5 w 308 143 m 344 143 l S
+0.66 0.73 0.82 rg 344 143 m 338 147 l 338 139 l h f
+0.66 0.73 0.82 RG 1.5 w 610 143 m 646 143 l S
+0.66 0.73 0.82 rg 646 143 m 640 147 l 640 139 l h f
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Contents 11 0 R >>
+endobj
+13 0 obj
+<< /Length 2985 >>
+stream
+0.035 0.075 0.14 rg 0 0 960 540 re f
+0.29 0.82 0.91 rg 0 0 8 540 re f
+BT /B 9 Tf 0.29 0.82 0.91 rg 1 Tc 44 504 Td (FLOW 02 ∑ RETRIEVAL) Tj ET
+BT /B 28 Tf 0.94 0.96 0.98 rg 0 Tc 44 463 Td (Every answer starts with a subject-filtered search) Tj ET
+BT /R 11 Tf 0.66 0.73 0.82 rg 0 Tc 44 438 Td (Follow-ups are re-graded. Prior question context is added to retrieval only when needed.) Tj ET
+0.1 0.18 0.28 RG 0.8 w 44 418 m 916 418 l S
+BT /B 8 Tf 0.66 0.73 0.82 rg 0.7 Tc 44 21 Td (BIOBOT  /  END-TO-END ARCHITECTURE) Tj ET
+BT /B 9 Tf 0.29 0.82 0.91 rg 0 Tc 900 21 Td (05) Tj ET
+0.075 0.13 0.22 rg 48 284 270 90 re f
+0.29 0.82 0.91 rg 48 370 270 4 re f
+BT /B 12 Tf 0.94 0.96 0.98 rg 0 Tc 62 349 Td (Question) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 62 328 Td (Text + selected subject) Tj ET
+0.66 0.73 0.82 RG 1.5 w 318 329 m 342 329 l S
+0.66 0.73 0.82 rg 342 329 m 336 333 l 336 325 l h f
+0.66 0.73 0.82 RG 1.5 w 183 284 m 183 254 l S
+0.66 0.73 0.82 rg 183 254 m 177 258 l 177 250 l h f
+0.075 0.13 0.22 rg 350 284 270 90 re f
+0.35 0.86 0.67 rg 350 370 270 4 re f
+BT /B 12 Tf 0.94 0.96 0.98 rg 0 Tc 364 349 Td (Embed) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 364 328 Td (Same model that built the store) Tj ET
+0.66 0.73 0.82 RG 1.5 w 620 329 m 644 329 l S
+0.66 0.73 0.82 rg 644 329 m 638 333 l 638 325 l h f
+0.66 0.73 0.82 RG 1.5 w 485 284 m 485 254 l S
+0.66 0.73 0.82 rg 485 254 m 479 258 l 479 250 l h f
+0.075 0.13 0.22 rg 652 284 270 90 re f
+1 0.72 0.32 rg 652 370 270 4 re f
+BT /B 12 Tf 0.94 0.96 0.98 rg 0 Tc 666 349 Td (Filter) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 666 328 Td (Chroma subject = selected subject) Tj ET
+0.66 0.73 0.82 RG 1.5 w 787 284 m 787 254 l S
+0.66 0.73 0.82 rg 787 254 m 781 258 l 781 250 l h f
+0.075 0.13 0.22 rg 48 160 270 90 re f
+0.29 0.82 0.91 rg 48 246 270 4 re f
+BT /B 12 Tf 0.94 0.96 0.98 rg 0 Tc 62 225 Td (Candidates) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 62 204 Td (Overfetch 3◊; query approved fixes too) Tj ET
+0.66 0.73 0.82 RG 1.5 w 318 205 m 342 205 l S
+0.66 0.73 0.82 rg 342 205 m 336 209 l 336 201 l h f
+0.075 0.13 0.22 rg 350 160 270 90 re f
+0.35 0.86 0.67 rg 350 246 270 4 re f
+BT /B 12 Tf 0.94 0.96 0.98 rg 0 Tc 364 225 Td (Rank) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 364 204 Td (Corrections lead; MMR balances relevance and) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 364 190 Td (variety) Tj ET
+0.66 0.73 0.82 RG 1.5 w 620 205 m 644 205 l S
+0.66 0.73 0.82 rg 644 205 m 638 209 l 638 201 l h f
+0.075 0.13 0.22 rg 652 160 270 90 re f
+1 0.72 0.32 rg 652 246 270 4 re f
+BT /B 12 Tf 0.94 0.96 0.98 rg 0 Tc 666 225 Td (Grade) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 666 204 Td (Strong / weak / none from configured) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 666 190 Td (thresholds) Tj ET
+0.1 0.18 0.28 rg 48 76 864 64 re f
+BT /B 9 Tf 0.29 0.82 0.91 rg 1 Tc 66 116 Td (GATE BEHAVIOR) Tj ET
+BT /R 11 Tf 0.94 0.96 0.98 rg 0 Tc 66 92 Td (Below weak floor ? grade NONE and zero chunks enter the prompt. Corrections must also clear the weak floor.) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Contents 13 0 R >>
+endobj
+15 0 obj
+<< /Length 2932 >>
+stream
+0.035 0.075 0.14 rg 0 0 960 540 re f
+0.29 0.82 0.91 rg 0 0 8 540 re f
+BT /B 9 Tf 0.29 0.82 0.91 rg 1 Tc 44 504 Td (FLOW 02 ∑ GENERATION) Tj ET
+BT /B 28 Tf 0.94 0.96 0.98 rg 0 Tc 44 463 Td (The tutor must obey the retrieval grade) Tj ET
+BT /R 11 Tf 0.66 0.73 0.82 rg 0 Tc 44 438 Td (Coverage rules are part of the system prompt; prompt wording cannot upgrade the evidence.) Tj ET
+0.1 0.18 0.28 RG 0.8 w 44 418 m 916 418 l S
+BT /B 8 Tf 0.66 0.73 0.82 rg 0.7 Tc 44 21 Td (BIOBOT  /  END-TO-END ARCHITECTURE) Tj ET
+BT /B 9 Tf 0.29 0.82 0.91 rg 0 Tc 900 21 Td (06) Tj ET
+0.075 0.13 0.22 rg 48 258 190 104 re f
+0.29 0.82 0.91 rg 48 358 190 4 re f
+BT /B 12 Tf 0.94 0.96 0.98 rg 0 Tc 62 337 Td (Build rules) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 62 316 Td (common + subject + MCQ + grade) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 62 302 Td (coverage) Tj ET
+0.075 0.13 0.22 rg 278 258 190 104 re f
+0.35 0.86 0.67 rg 278 358 190 4 re f
+BT /B 12 Tf 0.94 0.96 0.98 rg 0 Tc 292 337 Td (Context budget) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 292 316 Td (Protect system + current ask;) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 292 302 Td (drop oldest turns, then lowest-) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 292 288 Td (ranked source.) Tj ET
+0.075 0.13 0.22 rg 508 258 190 104 re f
+1 0.72 0.32 rg 508 358 190 4 re f
+BT /B 12 Tf 0.94 0.96 0.98 rg 0 Tc 522 337 Td (Python arithmetic) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 522 316 Td (Evaluate requested arithmetic) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 522 302 Td (and pass the result to the) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 522 288 Td (model.) Tj ET
+0.075 0.13 0.22 rg 738 258 174 104 re f
+1 0.43 0.38 rg 738 358 174 4 re f
+BT /B 12 Tf 0.94 0.96 0.98 rg 0 Tc 752 337 Td (Ollama) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 752 316 Td (Stream tokens from local) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 752 302 Td (model.) Tj ET
+0.29 0.82 0.91 RG 1.5 w 238 310 m 272 310 l S
+0.29 0.82 0.91 rg 272 310 m 266 314 l 266 306 l h f
+0.29 0.82 0.91 RG 1.5 w 468 310 m 502 310 l S
+0.29 0.82 0.91 rg 502 310 m 496 314 l 496 306 l h f
+0.29 0.82 0.91 RG 1.5 w 698 310 m 732 310 l S
+0.29 0.82 0.91 rg 732 310 m 726 314 l 726 306 l h f
+0.075 0.13 0.22 rg 48 106 864 104 re f
+BT /B 10 Tf 0.29 0.82 0.91 rg 1 Tc 66 181 Td (GRADE ? RESPONSE CONTRACT) Tj ET
+BT /B 10 Tf 0.35 0.86 0.67 rg 0 Tc 66 156 Td (STRONG) Tj ET
+BT /R 10 Tf 0.94 0.96 0.98 rg 0 Tc 147 156 Td (Use relevant mark-scheme wording and cite sources.) Tj ET
+BT /B 10 Tf 1 0.72 0.32 rg 0 Tc 66 132 Td (WEAK) Tj ET
+BT /R 10 Tf 0.94 0.96 0.98 rg 0 Tc 147 132 Td (Answer only the supported overlap; identify partial coverage.) Tj ET
+BT /B 10 Tf 1 0.43 0.38 rg 0 Tc 66 108 Td (NONE) Tj ET
+BT /R 10 Tf 0.94 0.96 0.98 rg 0 Tc 147 108 Td (Say papers do not cover it; no source chunks are sent.) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 48 68 Td (Answer carries grade, similarity, citations, chunk IDs, correction use and computed arithmetic.) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Contents 15 0 R >>
+endobj
+17 0 obj
+<< /Length 2967 >>
+stream
+0.035 0.075 0.14 rg 0 0 960 540 re f
+0.29 0.82 0.91 rg 0 0 8 540 re f
+BT /B 9 Tf 0.29 0.82 0.91 rg 1 Tc 44 504 Td (FLOW 02 ∑ WEB REQUEST) Tj ET
+BT /B 28 Tf 0.94 0.96 0.98 rg 0 Tc 44 463 Td (From POST to a persisted, streaming answer) Tj ET
+BT /R 11 Tf 0.66 0.73 0.82 rg 0 Tc 44 438 Td (Chat history comes from SQLite and goes back after generation; the server keeps no chat state.) Tj ET
+0.1 0.18 0.28 RG 0.8 w 44 418 m 916 418 l S
+BT /B 8 Tf 0.66 0.73 0.82 rg 0.7 Tc 44 21 Td (BIOBOT  /  END-TO-END ARCHITECTURE) Tj ET
+BT /B 9 Tf 0.29 0.82 0.91 rg 0 Tc 900 21 Td (07) Tj ET
+0.075 0.13 0.22 rg 48 278 190 100 re f
+0.29 0.82 0.91 rg 48 374 190 4 re f
+BT /B 12 Tf 0.94 0.96 0.98 rg 0 Tc 62 353 Td (1 ∑ Browser) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 62 332 Td (POST /api/chat) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 62 318 Td (question + subject + chat_id) Tj ET
+0.075 0.13 0.22 rg 278 278 190 100 re f
+0.35 0.86 0.67 rg 278 374 190 4 re f
+BT /B 12 Tf 0.94 0.96 0.98 rg 0 Tc 292 353 Td (2 ∑ Route) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 292 332 Td (Validate chat subject; load) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 292 318 Td (history via repo) Tj ET
+0.075 0.13 0.22 rg 508 278 190 100 re f
+1 0.72 0.32 rg 508 374 190 4 re f
+BT /B 12 Tf 0.94 0.96 0.98 rg 0 Tc 522 353 Td (3 ∑ Tutor) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 522 332 Td (Retrieve ? grade ? prompt ?) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 522 318 Td (Ollama stream) Tj ET
+0.075 0.13 0.22 rg 738 278 174 100 re f
+1 0.43 0.38 rg 738 374 174 4 re f
+BT /B 12 Tf 0.94 0.96 0.98 rg 0 Tc 752 353 Td (4 ∑ SSE) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 752 332 Td (start ? token? ? done \(or) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 752 318 Td (error\)) Tj ET
+0.29 0.82 0.91 RG 1.5 w 238 328 m 272 328 l S
+0.29 0.82 0.91 rg 272 328 m 266 332 l 266 324 l h f
+0.29 0.82 0.91 RG 1.5 w 468 328 m 502 328 l S
+0.29 0.82 0.91 rg 502 328 m 496 332 l 496 324 l h f
+0.29 0.82 0.91 RG 1.5 w 698 328 m 732 328 l S
+0.29 0.82 0.91 rg 732 328 m 726 332 l 726 324 l h f
+0.66 0.73 0.82 RG 1.5 w 825 278 m 825 224 l S
+0.66 0.73 0.82 rg 825 224 m 819 228 l 819 220 l h f
+0.075 0.13 0.22 rg 583 116 329 96 re f
+0.35 0.86 0.67 rg 583 208 329 4 re f
+BT /B 12 Tf 0.94 0.96 0.98 rg 0 Tc 597 187 Td (5 ∑ Persist) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 597 166 Td (Messages, grade, similarity and citations saved) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 597 152 Td (through db/repo.py.) Tj ET
+0.66 0.73 0.82 RG 1.5 w 583 164 m 527 164 l S
+0.66 0.73 0.82 rg 527 164 m 521 168 l 521 160 l h f
+0.075 0.13 0.22 rg 188 116 329 96 re f
+0.29 0.82 0.91 rg 188 208 329 4 re f
+BT /B 12 Tf 0.94 0.96 0.98 rg 0 Tc 202 187 Td (6 ∑ Render) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 202 166 Td (Show answer, coverage, source cards and cropped) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 202 152 Td (figures.) Tj ET
+BT /R 10 Tf 0.66 0.73 0.82 rg 0 Tc 48 69 Td (repo.py is the only SQL boundary; routes, tutor and retriever do not open the database.) Tj ET
+endstream
+endobj
+18 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Contents 17 0 R >>
+endobj
+19 0 obj
+<< /Length 2586 >>
+stream
+0.035 0.075 0.14 rg 0 0 960 540 re f
+0.29 0.82 0.91 rg 0 0 8 540 re f
+BT /B 9 Tf 0.29 0.82 0.91 rg 1 Tc 44 504 Td (FLOW 03 ∑ CORRECTIONS) Tj ET
+BT /B 28 Tf 0.94 0.96 0.98 rg 0 Tc 44 463 Td (An approved fix changes future retrieval) Tj ET
+BT /R 11 Tf 0.66 0.73 0.82 rg 0 Tc 44 438 Td (Feedback is stored in SQLite; approval publishes a correction into the same subject-filtered collection.) Tj ET
+0.1 0.18 0.28 RG 0.8 w 44 418 m 916 418 l S
+BT /B 8 Tf 0.66 0.73 0.82 rg 0.7 Tc 44 21 Td (BIOBOT  /  END-TO-END ARCHITECTURE) Tj ET
+BT /B 9 Tf 0.29 0.82 0.91 rg 0 Tc 900 21 Td (08) Tj ET
+0.075 0.13 0.22 rg 48 264 190 94 re f
+0.29 0.82 0.91 rg 48 354 190 4 re f
+BT /B 12 Tf 0.94 0.96 0.98 rg 0 Tc 62 333 Td (Student feedback) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 62 312 Td (Thumbs down + ?Fix this answer?) Tj ET
+0.075 0.13 0.22 rg 278 264 190 94 re f
+0.35 0.86 0.67 rg 278 354 190 4 re f
+BT /B 12 Tf 0.94 0.96 0.98 rg 0 Tc 292 333 Td (SQLite correction) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 292 312 Td (Exactly pending or approved) Tj ET
+0.075 0.13 0.22 rg 508 264 190 94 re f
+1 0.72 0.32 rg 508 354 190 4 re f
+BT /B 12 Tf 0.94 0.96 0.98 rg 0 Tc 522 333 Td (Approval) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 522 312 Td (Manual approval or local auto-) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 522 298 Td (approve) Tj ET
+0.075 0.13 0.22 rg 738 264 174 94 re f
+1 0.43 0.38 rg 738 354 174 4 re f
+BT /B 12 Tf 0.94 0.96 0.98 rg 0 Tc 752 333 Td (Publish) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 752 312 Td (Same vector store;) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 752 298 Td (kind=correction) Tj ET
+0.29 0.82 0.91 RG 1.5 w 238 311 m 272 311 l S
+0.29 0.82 0.91 rg 272 311 m 266 315 l 266 307 l h f
+0.29 0.82 0.91 RG 1.5 w 468 311 m 502 311 l S
+0.29 0.82 0.91 rg 502 311 m 496 315 l 496 307 l h f
+0.29 0.82 0.91 RG 1.5 w 698 311 m 732 311 l S
+0.29 0.82 0.91 rg 732 311 m 726 315 l 726 307 l h f
+0.66 0.73 0.82 RG 1.5 w 825 264 m 825 215 l S
+0.66 0.73 0.82 rg 825 215 m 819 219 l 819 211 l h f
+0.075 0.13 0.22 rg 278 112 420 90 re f
+0.35 0.86 0.67 rg 278 198 420 4 re f
+BT /B 12 Tf 0.94 0.96 0.98 rg 0 Tc 292 177 Td (Next matching ask) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 292 156 Td (Approved fixes rank first, but need similarity above weak floor; only) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 292 142 Td (returned fixes are used.) Tj ET
+0.66 0.73 0.82 RG 1.5 w 738 156 m 704 156 l S
+0.66 0.73 0.82 rg 704 156 m 698 160 l 698 152 l h f
+BT /R 10 Tf 0.66 0.73 0.82 rg 0 Tc 48 74 Td (Correction IDs derive from the database row: editing and re-approving updates the existing vector.) Tj ET
+endstream
+endobj
+20 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Contents 19 0 R >>
+endobj
+21 0 obj
+<< /Length 2306 >>
+stream
+0.035 0.075 0.14 rg 0 0 960 540 re f
+0.29 0.82 0.91 rg 0 0 8 540 re f
+BT /B 9 Tf 0.29 0.82 0.91 rg 1 Tc 44 504 Td (STATE & BOUNDARIES) Tj ET
+BT /B 28 Tf 0.94 0.96 0.98 rg 0 Tc 44 463 Td (What persists, and where) Tj ET
+BT /R 11 Tf 0.66 0.73 0.82 rg 0 Tc 44 438 Td (Restarting the server loses no user data: local files persist and services reopen them.) Tj ET
+0.1 0.18 0.28 RG 0.8 w 44 418 m 916 418 l S
+BT /B 8 Tf 0.66 0.73 0.82 rg 0.7 Tc 44 21 Td (BIOBOT  /  END-TO-END ARCHITECTURE) Tj ET
+BT /B 9 Tf 0.29 0.82 0.91 rg 0 Tc 900 21 Td (09) Tj ET
+0.075 0.13 0.22 rg 48 280 260 104 re f
+0.29 0.82 0.91 rg 48 380 260 4 re f
+BT /B 12 Tf 0.94 0.96 0.98 rg 0 Tc 62 359 Td (Chroma ∑ vector_db/) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 62 338 Td (One collection: papers, notes, approved) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 62 324 Td (fixes and vectors.) Tj ET
+0.075 0.13 0.22 rg 350 280 260 104 re f
+0.35 0.86 0.67 rg 350 380 260 4 re f
+BT /B 12 Tf 0.94 0.96 0.98 rg 0 Tc 364 359 Td (SQLite ∑ var/biobot.db) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 364 338 Td (Chats, messages, feedback, corrections and) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 364 324 Td (eval runs.) Tj ET
+0.075 0.13 0.22 rg 652 280 260 104 re f
+1 0.72 0.32 rg 652 380 260 4 re f
+BT /B 12 Tf 0.94 0.96 0.98 rg 0 Tc 666 359 Td (Parsed artifacts) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 666 338 Td (data/processed/*.json and) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 666 324 Td (data/figures/*.png) Tj ET
+BT /B 10 Tf 0.29 0.82 0.91 rg 1 Tc 48 232 Td (BOUNDARIES THAT SHAPE THE PRODUCT) Tj ET
+BT /B 11 Tf 0.94 0.96 0.98 rg 0 Tc 48 183 Td (Local only) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 48 165 Td (No login or rate-limit layer; host is restricted.) Tj ET
+BT /B 11 Tf 0.94 0.96 0.98 rg 0 Tc 482 183 Td (No OCR) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 482 165 Td (Raster figures are cropped and flagged, not read.) Tj ET
+BT /B 11 Tf 0.94 0.96 0.98 rg 0 Tc 48 114 Td (No silent model mix) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 48 96 Td (New embedding model requires an explicit index rebuild.) Tj ET
+BT /B 11 Tf 0.94 0.96 0.98 rg 0 Tc 482 114 Td (Evidence discipline) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 482 96 Td (Grade none sends no chunks; citations trace retrieved) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 482 84 Td (evidence.) Tj ET
+endstream
+endobj
+22 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Contents 21 0 R >>
+endobj
+23 0 obj
+<< /Length 2817 >>
+stream
+0.035 0.075 0.14 rg 0 0 960 540 re f
+0.29 0.82 0.91 rg 0 0 8 540 re f
+BT /B 9 Tf 0.29 0.82 0.91 rg 1 Tc 44 504 Td (OPERATIONS) Tj ET
+BT /B 28 Tf 0.94 0.96 0.98 rg 0 Tc 44 463 Td (The lifecycle: set up, ingest, serve, evaluate) Tj ET
+BT /R 11 Tf 0.66 0.73 0.82 rg 0 Tc 44 438 Td (Generated practice papers stay out of the index unless INCLUDE_SYNTHETIC=true.) Tj ET
+0.1 0.18 0.28 RG 0.8 w 44 418 m 916 418 l S
+BT /B 8 Tf 0.66 0.73 0.82 rg 0.7 Tc 44 21 Td (BIOBOT  /  END-TO-END ARCHITECTURE) Tj ET
+BT /B 9 Tf 0.29 0.82 0.91 rg 0 Tc 900 21 Td (10) Tj ET
+0.075 0.13 0.22 rg 48 260 200 106 re f
+0.29 0.82 0.91 rg 48 362 200 4 re f
+BT /B 12 Tf 0.94 0.96 0.98 rg 0 Tc 62 341 Td (1 ∑ Initialize) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 62 320 Td (biobot init) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 62 306 Td (Create local folders) Tj ET
+0.075 0.13 0.22 rg 294 260 200 106 re f
+0.35 0.86 0.67 rg 294 362 200 4 re f
+BT /B 12 Tf 0.94 0.96 0.98 rg 0 Tc 308 341 Td (2 ∑ Add sources) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 308 320 Td (data/raw/<subject>/*.pdf) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 308 306 Td (Optional PDF notes) Tj ET
+0.075 0.13 0.22 rg 540 260 190 106 re f
+1 0.72 0.32 rg 540 362 190 4 re f
+BT /B 12 Tf 0.94 0.96 0.98 rg 0 Tc 554 341 Td (3 ∑ Index) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 554 320 Td (biobot ingest) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 554 306 Td (Parse and sync changed chunks) Tj ET
+0.075 0.13 0.22 rg 776 260 136 106 re f
+1 0.43 0.38 rg 776 362 136 4 re f
+BT /B 12 Tf 0.94 0.96 0.98 rg 0 Tc 790 341 Td (4 ∑ Run) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 790 320 Td (biobot serve) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 790 306 Td (localhost:8000) Tj ET
+0.29 0.82 0.91 RG 1.5 w 248 312 m 286 312 l S
+0.29 0.82 0.91 rg 286 312 m 280 316 l 280 308 l h f
+0.29 0.82 0.91 RG 1.5 w 494 312 m 532 312 l S
+0.29 0.82 0.91 rg 532 312 m 526 316 l 526 308 l h f
+0.29 0.82 0.91 RG 1.5 w 730 312 m 768 312 l S
+0.29 0.82 0.91 rg 768 312 m 762 316 l 762 308 l h f
+0.075 0.13 0.22 rg 190 108 250 100 re f
+0.29 0.82 0.91 rg 190 204 250 4 re f
+BT /B 12 Tf 0.94 0.96 0.98 rg 0 Tc 204 183 Td (Ask) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 204 162 Td (biobot ask --subject biology) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 204 148 Td (?Explain water movement in xylem [3]?) Tj ET
+0.075 0.13 0.22 rg 520 108 250 100 re f
+0.35 0.86 0.67 rg 520 204 250 4 re f
+BT /B 12 Tf 0.94 0.96 0.98 rg 0 Tc 534 183 Td (Measure) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 534 162 Td (biobot eval) Tj ET
+BT /R 9 Tf 0.66 0.73 0.82 rg 0 Tc 534 148 Td (Only held-out split counts as score.) Tj ET
+1 0.72 0.32 RG 1.5 w 440 158 m 514 158 l S
+1 0.72 0.32 rg 514 158 m 508 162 l 508 154 l h f
+BT /R 10 Tf 0.66 0.73 0.82 rg 0 Tc 48 70 Td (Configuration comes from .env / environment; relative paths resolve from the project root.) Tj ET
+endstream
+endobj
+24 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Contents 23 0 R >>
+endobj
+25 0 obj
+<< /Length 1948 >>
+stream
+0.035 0.075 0.14 rg 0 0 960 540 re f
+0.29 0.82 0.91 rg 0 0 8 540 re f
+BT /B 9 Tf 0.29 0.82 0.91 rg 1 Tc 44 504 Td (ARCHITECTURE RECAP) Tj ET
+BT /B 28 Tf 0.94 0.96 0.98 rg 0 Tc 44 463 Td (The critical path is deliberately ordered) Tj ET
+BT /R 11 Tf 0.66 0.73 0.82 rg 0 Tc 44 438 Td (Each separation protects a concrete correctness property.) Tj ET
+0.1 0.18 0.28 RG 0.8 w 44 418 m 916 418 l S
+BT /B 8 Tf 0.66 0.73 0.82 rg 0.7 Tc 44 21 Td (BIOBOT  /  END-TO-END ARCHITECTURE) Tj ET
+BT /B 9 Tf 0.29 0.82 0.91 rg 0 Tc 900 21 Td (11) Tj ET
+0.075 0.13 0.22 rg 48 346 864 39 re f
+BT /B 11 Tf 0.29 0.82 0.91 rg 0 Tc 62 368 Td (Ingest per file) Tj ET
+BT /R 9 Tf 0.94 0.96 0.98 rg 0 Tc 250 368 Td (A parser failure is reported without stopping other PDFs or erasing old chunks.) Tj ET
+0.075 0.13 0.22 rg 48 296 864 39 re f
+BT /B 11 Tf 0.35 0.86 0.67 rg 0 Tc 62 318 Td (Dual-text chunks) Tj ET
+BT /R 9 Tf 0.94 0.96 0.98 rg 0 Tc 250 318 Td (Search fits embedder limits; tutor still gets full citations and mark-scheme context.) Tj ET
+0.075 0.13 0.22 rg 48 246 864 39 re f
+BT /B 11 Tf 1 0.72 0.32 rg 0 Tc 62 268 Td (Retrieve, then grade) Tj ET
+BT /R 9 Tf 0.94 0.96 0.98 rg 0 Tc 250 268 Td (Subject filter + correction priority + MMR; grade exists before generation.) Tj ET
+0.075 0.13 0.22 rg 48 196 864 39 re f
+BT /B 11 Tf 1 0.43 0.38 rg 0 Tc 62 218 Td (Prompt follows grade) Tj ET
+BT /R 9 Tf 0.94 0.96 0.98 rg 0 Tc 250 218 Td (Coverage rules and sources are budgeted while protecting the current question.) Tj ET
+0.075 0.13 0.22 rg 48 146 864 39 re f
+BT /B 11 Tf 0.29 0.82 0.91 rg 0 Tc 62 168 Td (Repository boundary) Tj ET
+BT /R 9 Tf 0.94 0.96 0.98 rg 0 Tc 250 168 Td (All SQL stays in repo.py; every row carries user_id.) Tj ET
+0.075 0.13 0.22 rg 48 96 864 39 re f
+BT /B 11 Tf 0.35 0.86 0.67 rg 0 Tc 62 118 Td (Write-back learning) Tj ET
+BT /R 9 Tf 0.94 0.96 0.98 rg 0 Tc 250 118 Td (Approved fix becomes a first-ranked, floor-checked correction chunk.) Tj ET
+endstream
+endobj
+26 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Contents 25 0 R >>
+endobj
+xref
+0 27
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000191 00000 n 
+0000000261 00000 n 
+0000000336 00000 n 
+0000002771 00000 n 
+0000002905 00000 n 
+0000005790 00000 n 
+0000005924 00000 n 
+0000009955 00000 n 
+0000010090 00000 n 
+0000012649 00000 n 
+0000012785 00000 n 
+0000015823 00000 n 
+0000015959 00000 n 
+0000018944 00000 n 
+0000019080 00000 n 
+0000022100 00000 n 
+0000022236 00000 n 
+0000024875 00000 n 
+0000025011 00000 n 
+0000027370 00000 n 
+0000027506 00000 n 
+0000030376 00000 n 
+0000030512 00000 n 
+0000032513 00000 n 
+trailer
+<< /Size 27 /Root 1 0 R >>
+startxref
+32649
+%%EOF

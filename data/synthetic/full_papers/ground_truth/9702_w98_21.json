@@ -1,0 +1,1258 @@
+{
+  "paper_id": "9702_w98_21",
+  "synthetic": true,
+  "subject": "physics",
+  "syllabus": "9702",
+  "component": "21",
+  "paper_type": "written",
+  "series": "w",
+  "year": 2098,
+  "question_paper": {
+    "file": "9702_w98_qp_21.pdf",
+    "page_count": 9,
+    "total_marks": 67,
+    "questions": [
+      {
+        "number": 1,
+        "stem": "The speed v of a transverse wave on a stretched string depends on the tension T and the mass per unit length μ of the string. A student suggests v = √(T / μ).",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "1(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Show that this equation is homogeneous.",
+            "marks": 3,
+            "command_word": "Show",
+            "stem_chain": [
+              "The speed v of a transverse wave on a stretched string depends on the tension T and the mass per unit length μ of the string. A student suggests v = √(T / μ)."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 2,
+        "section": "1.1–1.3",
+        "topic": "Physical quantities, units, errors and uncertainties",
+        "gap": "homogeneity of equations"
+      },
+      {
+        "number": 2,
+        "stem": "Two forces of 6.0 N and 8.0 N act at right angles on the same point.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "2(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the magnitude and direction of the resultant force. State the direction relative to the 8.0 N force.",
+            "marks": 3,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "Two forces of 6.0 N and 8.0 N act at right angles on the same point."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          },
+          {
+            "id": "2(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "State the difference between a scalar and a vector quantity.",
+            "marks": 1,
+            "command_word": "State",
+            "stem_chain": [
+              "Two forces of 6.0 N and 8.0 N act at right angles on the same point."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 2,
+        "section": "1.1–1.3",
+        "topic": "Physical quantities, units, errors and uncertainties",
+        "gap": "scalars vs vectors; vector addition"
+      },
+      {
+        "number": 3,
+        "stem": "A block of mass 3.0 kg is pulled along a rough horizontal surface by a force of 20 N. The friction force is 6.0 N.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "3(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State the resultant force on the block.",
+            "marks": 1,
+            "command_word": "State",
+            "stem_chain": [
+              "A block of mass 3.0 kg is pulled along a rough horizontal surface by a force of 20 N. The friction force is 6.0 N."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          },
+          {
+            "id": "3(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Calculate the acceleration of the block.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A block of mass 3.0 kg is pulled along a rough horizontal surface by a force of 20 N. The friction force is 6.0 N."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ m s⁻²",
+            "start_page": 2,
+            "end_page": 2
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 3,
+        "section": "3.1",
+        "topic": "Dynamics: Newton's laws, connected bodies, lifts",
+        "gap": "resultant force written as the force asked for"
+      },
+      {
+        "number": 4,
+        "stem": "A ball of mass 0.15 kg hits a wall at 8.0 m s⁻¹ and rebounds along the same line at 6.0 m s⁻¹. The contact time is 0.020 s.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "4(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the magnitude of the change in momentum of the ball.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A ball of mass 0.15 kg hits a wall at 8.0 m s⁻¹ and rebounds along the same line at 6.0 m s⁻¹. The contact time is 0.020 s."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ kg m s⁻¹",
+            "start_page": 3,
+            "end_page": 3
+          },
+          {
+            "id": "4(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Calculate the average force exerted by the wall on the ball.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A ball of mass 0.15 kg hits a wall at 8.0 m s⁻¹ and rebounds along the same line at 6.0 m s⁻¹. The contact time is 0.020 s."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ N",
+            "start_page": 3,
+            "end_page": 3
+          }
+        ],
+        "figure": null,
+        "start_page": 3,
+        "end_page": 3,
+        "section": "3.3",
+        "topic": "Momentum",
+        "gap": "change in momentum across a reversal is 2mv-type; F = Δp / Δt"
+      },
+      {
+        "number": 5,
+        "stem": "A particle A of mass 2.0 kg moving at 3.0 m s⁻¹ collides with a stationary particle B of mass 1.0 kg. After the collision A moves at 2.0 m s⁻¹ at 60° to its original direction.",
+        "total_marks": 5,
+        "items": [
+          {
+            "id": "5(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State the principle of conservation of momentum.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "A particle A of mass 2.0 kg moving at 3.0 m s⁻¹ collides with a stationary particle B of mass 1.0 kg. After the collision A moves at 2.0 m s⁻¹ at 60° to its original direction."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          },
+          {
+            "id": "5(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Calculate the speed of B after the collision.",
+            "marks": 3,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A particle A of mass 2.0 kg moving at 3.0 m s⁻¹ collides with a stationary particle B of mass 1.0 kg. After the collision A moves at 2.0 m s⁻¹ at 60° to its original direction."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ m s⁻¹",
+            "start_page": 3,
+            "end_page": 3
+          }
+        ],
+        "figure": null,
+        "start_page": 3,
+        "end_page": 3,
+        "section": "3.3",
+        "topic": "Momentum",
+        "gap": "conservation of momentum in two dimensions"
+      },
+      {
+        "number": 6,
+        "stem": "A uniform horizontal beam of length 2.0 m and weight 80 N is hinged to a wall at its left end. A light cable joins the right end of the beam to the wall above the hinge. The cable makes an angle of 30° with the beam.",
+        "total_marks": 6,
+        "items": [
+          {
+            "id": "6(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the tension in the cable.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A uniform horizontal beam of length 2.0 m and weight 80 N is hinged to a wall at its left end. A light cable joins the right end of the beam to the wall above the hinge. The cable makes an angle of 30° with the beam."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ N",
+            "start_page": 3,
+            "end_page": 4
+          },
+          {
+            "id": "6(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Calculate the horizontal and vertical components of the force of the hinge on the beam.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A uniform horizontal beam of length 2.0 m and weight 80 N is hinged to a wall at its left end. A light cable joins the right end of the beam to the wall above the hinge. The cable makes an angle of 30° with the beam."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          },
+          {
+            "id": "6(c)",
+            "label_path": [
+              "c"
+            ],
+            "text": "A load is now hung from the middle of the beam. State and explain what happens to the horizontal force of the hinge.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "A uniform horizontal beam of length 2.0 m and weight 80 N is hinged to a wall at its left end. A light cable joins the right end of the beam to the wall above the hinge. The cable makes an angle of 30° with the beam."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          }
+        ],
+        "figure": null,
+        "start_page": 3,
+        "end_page": 4,
+        "section": "4.1–4.2",
+        "topic": "Turning effects of forces; equilibrium",
+        "gap": "hinge forces from the two equilibrium conditions"
+      },
+      {
+        "number": 7,
+        "stem": "A uniform plank of length 4.0 m and weight 80 N rests on supports at its ends. A load of 40 N is placed 1.0 m from the left-hand end.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "7(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the force from each support.",
+            "marks": 3,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A uniform plank of length 4.0 m and weight 80 N rests on supports at its ends. A load of 40 N is placed 1.0 m from the left-hand end."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ N",
+            "start_page": 4,
+            "end_page": 4
+          }
+        ],
+        "figure": null,
+        "start_page": 4,
+        "end_page": 4,
+        "section": "4.1–4.2",
+        "topic": "Turning effects of forces; equilibrium",
+        "gap": "equilibrium: two conditions"
+      },
+      {
+        "number": 8,
+        "stem": "A block of mass 0.50 kg and density 2500 kg m⁻³ is suspended from a newton-meter and lowered fully into water of density 1000 kg m⁻³.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "8(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the reading on the newton-meter.",
+            "marks": 3,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A block of mass 0.50 kg and density 2500 kg m⁻³ is suspended from a newton-meter and lowered fully into water of density 1000 kg m⁻³."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ N",
+            "start_page": 4,
+            "end_page": 4
+          }
+        ],
+        "figure": null,
+        "start_page": 4,
+        "end_page": 4,
+        "section": "4.3",
+        "topic": "Density and pressure; upthrust",
+        "gap": "upthrust = weight of fluid displaced"
+      },
+      {
+        "number": 9,
+        "stem": "A motor of efficiency 85% lifts a load of mass 120 kg at a constant speed of 0.50 m s⁻¹.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "9(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the input power to the motor.",
+            "marks": 3,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A motor of efficiency 85% lifts a load of mass 120 kg at a constant speed of 0.50 m s⁻¹."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ W",
+            "start_page": 5,
+            "end_page": 5
+          }
+        ],
+        "figure": null,
+        "start_page": 4,
+        "end_page": 5,
+        "section": "5.1–5.2",
+        "topic": "Work, energy, power",
+        "gap": "P = Fv; efficiency = useful output / total input"
+      },
+      {
+        "number": 10,
+        "stem": "A spring obeys Hooke's law up to a force of 8.0 N, where its extension is 4.0 cm.",
+        "total_marks": 6,
+        "items": [
+          {
+            "id": "10(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the spring constant.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A spring obeys Hooke's law up to a force of 8.0 N, where its extension is 4.0 cm."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ N m⁻¹",
+            "start_page": 5,
+            "end_page": 5
+          },
+          {
+            "id": "10(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Calculate the energy stored in the spring at an extension of 4.0 cm.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A spring obeys Hooke's law up to a force of 8.0 N, where its extension is 4.0 cm."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ J",
+            "start_page": 5,
+            "end_page": 5
+          },
+          {
+            "id": "10(c)",
+            "label_path": [
+              "c"
+            ],
+            "text": "State the difference between the limit of proportionality and the elastic limit.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "A spring obeys Hooke's law up to a force of 8.0 N, where its extension is 4.0 cm."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          }
+        ],
+        "figure": null,
+        "start_page": 5,
+        "end_page": 5,
+        "section": "6.1–6.2",
+        "topic": "Deformation of solids",
+        "gap": "Hooke's law; elastic energy; limits"
+      },
+      {
+        "number": 11,
+        "stem": "Fig. 11.1 shows the trace on a CRO screen. The time-base is set to 5.0 ms per division and the Y-gain to 2.0 V per division.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "11(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Determine the frequency of the signal.",
+            "marks": 2,
+            "command_word": "Determine",
+            "stem_chain": [
+              "Fig. 11.1 shows the trace on a CRO screen. The time-base is set to 5.0 ms per division and the Y-gain to 2.0 V per division."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ Hz",
+            "start_page": 6,
+            "end_page": 6
+          },
+          {
+            "id": "11(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Determine the amplitude of the signal.",
+            "marks": 2,
+            "command_word": "Determine",
+            "stem_chain": [
+              "Fig. 11.1 shows the trace on a CRO screen. The time-base is set to 5.0 ms per division and the Y-gain to 2.0 V per division."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ V",
+            "start_page": 6,
+            "end_page": 6
+          }
+        ],
+        "figure": {
+          "label": "Fig. 11.1",
+          "kind": "vector",
+          "page": 6
+        },
+        "start_page": 6,
+        "end_page": 6,
+        "section": "7.1–7.3",
+        "topic": "Waves",
+        "gap": "reading a CRO trace: time-base and y-gain"
+      },
+      {
+        "number": 12,
+        "stem": "Two torches placed side by side do not produce an interference pattern on a wall.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "12(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State what is meant by coherent sources.",
+            "marks": 1,
+            "command_word": "State",
+            "stem_chain": [
+              "Two torches placed side by side do not produce an interference pattern on a wall."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 6,
+            "end_page": 6
+          },
+          {
+            "id": "12(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Explain why the torches do not produce an observable interference pattern.",
+            "marks": 2,
+            "command_word": "Explain",
+            "stem_chain": [
+              "Two torches placed side by side do not produce an interference pattern on a wall."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 6,
+            "end_page": 6
+          }
+        ],
+        "figure": null,
+        "start_page": 6,
+        "end_page": 7,
+        "section": "8.1–8.4",
+        "topic": "Superposition",
+        "gap": "coherence is a constant phase difference"
+      },
+      {
+        "number": 13,
+        "stem": "A stretched string of length 0.80 m is fixed at both ends. Its fundamental frequency is 150 Hz.",
+        "total_marks": 5,
+        "items": [
+          {
+            "id": "13(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the speed of the waves on the string.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A stretched string of length 0.80 m is fixed at both ends. Its fundamental frequency is 150 Hz."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ m s⁻¹",
+            "start_page": 7,
+            "end_page": 7
+          },
+          {
+            "id": "13(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "State the frequency of the next possible stationary wave on the string.",
+            "marks": 1,
+            "command_word": "State",
+            "stem_chain": [
+              "A stretched string of length 0.80 m is fixed at both ends. Its fundamental frequency is 150 Hz."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ Hz",
+            "start_page": 7,
+            "end_page": 7
+          },
+          {
+            "id": "13(c)",
+            "label_path": [
+              "c"
+            ],
+            "text": "A pipe of length 0.25 m is closed at one end. Calculate its fundamental frequency (speed of sound 340 m s⁻¹).",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A stretched string of length 0.80 m is fixed at both ends. Its fundamental frequency is 150 Hz."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ Hz",
+            "start_page": 7,
+            "end_page": 7
+          }
+        ],
+        "figure": null,
+        "start_page": 7,
+        "end_page": 7,
+        "section": "8.1–8.4",
+        "topic": "Superposition",
+        "gap": "stationary waves: allowed frequencies, strings and pipes"
+      },
+      {
+        "number": 14,
+        "stem": "A wire X of diameter d carries a current I. Wire Y is made of the same material and has diameter 2d. It carries the same current.",
+        "total_marks": 2,
+        "items": [
+          {
+            "id": "14(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Determine the ratio drift velocity in X : drift velocity in Y.",
+            "marks": 2,
+            "command_word": "Determine",
+            "stem_chain": [
+              "A wire X of diameter d carries a current I. Wire Y is made of the same material and has diameter 2d. It carries the same current."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 7,
+            "end_page": 7
+          }
+        ],
+        "figure": null,
+        "start_page": 7,
+        "end_page": 7,
+        "section": "9.1–9.3",
+        "topic": "Current electricity",
+        "gap": "I = Anvq: which quantity changes"
+      },
+      {
+        "number": 15,
+        "stem": "A cell of e.m.f. 12 V and negligible internal resistance is connected across a 6.0 Ω lamp and a 3.0 Ω lamp in parallel. A third lamp of 6.0 Ω is then added in parallel.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "15(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the total resistance before and after the third lamp is added.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A cell of e.m.f. 12 V and negligible internal resistance is connected across a 6.0 Ω lamp and a 3.0 Ω lamp in parallel. A third lamp of 6.0 Ω is then added in parallel."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ Ω",
+            "start_page": 7,
+            "end_page": 7
+          },
+          {
+            "id": "15(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "State and explain the effect on the current in the original 6.0 Ω lamp.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "A cell of e.m.f. 12 V and negligible internal resistance is connected across a 6.0 Ω lamp and a 3.0 Ω lamp in parallel. A third lamp of 6.0 Ω is then added in parallel."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 8,
+            "end_page": 8
+          }
+        ],
+        "figure": null,
+        "start_page": 7,
+        "end_page": 8,
+        "section": "10.1–10.3",
+        "topic": "D.C. circuits",
+        "gap": "adding a branch: what each branch does"
+      },
+      {
+        "number": 16,
+        "stem": "Fig. 16.1 shows a 12 V cell of negligible internal resistance connected to a 4.0 kΩ resistor in series with an 8.0 kΩ resistor. A voltmeter of resistance 8.0 kΩ is connected across the 8.0 kΩ resistor.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "16(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the potential difference across the 8.0 kΩ resistor when the voltmeter is not connected.",
+            "marks": 1,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "Fig. 16.1 shows a 12 V cell of negligible internal resistance connected to a 4.0 kΩ resistor in series with an 8.0 kΩ resistor. A voltmeter of resistance 8.0 kΩ is connected across the 8.0 kΩ resistor."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ V",
+            "start_page": 8,
+            "end_page": 8
+          },
+          {
+            "id": "16(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Calculate the voltmeter reading.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "Fig. 16.1 shows a 12 V cell of negligible internal resistance connected to a 4.0 kΩ resistor in series with an 8.0 kΩ resistor. A voltmeter of resistance 8.0 kΩ is connected across the 8.0 kΩ resistor."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ V",
+            "start_page": 8,
+            "end_page": 8
+          }
+        ],
+        "figure": {
+          "label": "Fig. 16.1",
+          "kind": "vector",
+          "page": 8
+        },
+        "start_page": 8,
+        "end_page": 8,
+        "section": "10.1–10.3",
+        "topic": "D.C. circuits",
+        "gap": "potential dividers: loaded sliders and reasoning about split currents"
+      },
+      {
+        "number": 17,
+        "stem": "A proton consists of two up quarks and one down quark. An up quark has charge +2/3 e and a down quark has charge −1/3 e.",
+        "total_marks": 6,
+        "items": [
+          {
+            "id": "17(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Show that the charge of the proton is +1 e.",
+            "marks": 2,
+            "command_word": "Show",
+            "stem_chain": [
+              "A proton consists of two up quarks and one down quark. An up quark has charge +2/3 e and a down quark has charge −1/3 e."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 8,
+            "end_page": 9
+          },
+          {
+            "id": "17(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Determine the quark composition of a neutron.",
+            "marks": 2,
+            "command_word": "Determine",
+            "stem_chain": [
+              "A proton consists of two up quarks and one down quark. An up quark has charge +2/3 e and a down quark has charge −1/3 e."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 9,
+            "end_page": 9
+          },
+          {
+            "id": "17(c)",
+            "label_path": [
+              "c"
+            ],
+            "text": "State whether a proton is a baryon or a meson. Justify your answer.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "A proton consists of two up quarks and one down quark. An up quark has charge +2/3 e and a down quark has charge −1/3 e."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 9,
+            "end_page": 9
+          }
+        ],
+        "figure": null,
+        "start_page": 8,
+        "end_page": 9,
+        "section": "11.1–11.2",
+        "topic": "Particle and nuclear physics",
+        "gap": "quark composition, charge sums with signs, hadron classification"
+      }
+    ]
+  },
+  "mark_scheme": {
+    "file": "9702_w98_ms_21.pdf",
+    "page_count": 3,
+    "format": "phys_marks_codes",
+    "columns": [
+      "Question",
+      "Answer",
+      "Marks"
+    ],
+    "total_marks": 67,
+    "rows": [
+      {
+        "id": "1(a)",
+        "marks": 3,
+        "answer_lines": [
+          "base units of T are kg m s⁻²",
+          "base units of μ are kg m⁻¹, so T / μ has units m² s⁻²",
+          "√(m² s⁻²) = m s⁻¹, the units of v"
+        ],
+        "mark_codes": [
+          "B1",
+          "B1",
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "2(a)",
+        "marks": 3,
+        "answer_lines": [
+          "R² = 6.0² + 8.0²",
+          "R = 10.0 N",
+          "θ = tan⁻¹(6.0 / 8.0) = 37° to the 8.0 N force"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "2(b)",
+        "marks": 1,
+        "answer_lines": [
+          "a vector has magnitude and direction; a scalar has magnitude only"
+        ],
+        "mark_codes": [
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "3(a)",
+        "marks": 1,
+        "answer_lines": [
+          "14 N"
+        ],
+        "mark_codes": [
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "3(b)",
+        "marks": 2,
+        "answer_lines": [
+          "a = F / m = 14 / 3.0",
+          "a = 4.7 m s⁻²"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "4(a)",
+        "marks": 2,
+        "answer_lines": [
+          "Δp = 0.15 × (8.0 + 6.0)",
+          "Δp = 2.1 kg m s⁻¹"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "4(b)",
+        "marks": 2,
+        "answer_lines": [
+          "F = Δp / Δt = 2.1 / 0.020",
+          "F = 100 N"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "5(a)",
+        "marks": 2,
+        "answer_lines": [
+          "total momentum of a system of bodies is constant",
+          "provided no external resultant force acts"
+        ],
+        "mark_codes": [
+          "B1",
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "5(b)",
+        "marks": 3,
+        "answer_lines": [
+          "horizontal: 6.0 = 2.0 × 2.0 cos 60° + 1.0 × vₓ so vₓ = 4.0 m s⁻¹",
+          "vertical: v_y = 2.0 × 2.0 sin 60° = 3.46 m s⁻¹",
+          "v = √(vₓ² + v_y²) = 5.29 m s⁻¹"
+        ],
+        "mark_codes": [
+          "C1",
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "6(a)",
+        "marks": 2,
+        "answer_lines": [
+          "moments about the hinge: T sin 30° × 2.0 = 80 × 1.0",
+          "T = 80 N"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "6(b)",
+        "marks": 2,
+        "answer_lines": [
+          "horizontal = T cos 30° = 69 N",
+          "vertical = 80 − T sin 30° = 40 N"
+        ],
+        "mark_codes": [
+          "A1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "6(c)",
+        "marks": 2,
+        "answer_lines": [
+          "it increases",
+          "tension must increase to balance the extra moment so its horizontal component T cos 30° increases"
+        ],
+        "mark_codes": [
+          "B1",
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "7(a)",
+        "marks": 3,
+        "answer_lines": [
+          "moments about the left end: R × 4.0 = 80 × 2.0 + 40 × 1.0",
+          "right support = 50 N",
+          "left support = 120 − 50 = 70 N"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "8(a)",
+        "marks": 3,
+        "answer_lines": [
+          "V = m / ρ = 2.0 × 10⁻⁴ m³, upthrust = ρgV = 1.96 N",
+          "reading = weight − upthrust = 4.91 − 1.96 = 2.9 N"
+        ],
+        "mark_codes": [
+          "C1",
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "9(a)",
+        "marks": 3,
+        "answer_lines": [
+          "useful power = Fv = 120 × 9.81 × 0.50",
+          "= 589 W",
+          "input power = 589 / 0.85 = 690 W"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "10(a)",
+        "marks": 2,
+        "answer_lines": [
+          "k = F / x = 8.0 / 0.040",
+          "k = 200 N m⁻¹"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "10(b)",
+        "marks": 2,
+        "answer_lines": [
+          "E = ½Fx = ½ × 8.0 × 0.040",
+          "E = 0.16 J"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "10(c)",
+        "marks": 2,
+        "answer_lines": [
+          "beyond the limit of proportionality force is no longer proportional to extension",
+          "beyond the elastic limit the material does not return to its original length when the force is removed"
+        ],
+        "mark_codes": [
+          "B1",
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "11(a)",
+        "marks": 2,
+        "answer_lines": [
+          "period = 5.0 divisions × 5.0 ms = 25 ms",
+          "f = 1 / T = 40 Hz"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "11(b)",
+        "marks": 2,
+        "answer_lines": [
+          "amplitude = 2.0 divisions",
+          "= 2.0 × 2.0 = 4.0 V"
+        ],
+        "mark_codes": [
+          "B1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "12(a)",
+        "marks": 1,
+        "answer_lines": [
+          "sources with a constant phase difference"
+        ],
+        "mark_codes": [
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "12(b)",
+        "marks": 2,
+        "answer_lines": [
+          "the light is emitted in random bursts so the phase difference between the sources changes",
+          "so the sources are not coherent"
+        ],
+        "mark_codes": [
+          "B1",
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "13(a)",
+        "marks": 2,
+        "answer_lines": [
+          "λ = 2L = 1.6 m",
+          "v = fλ = 150 × 1.6 = 240 m s⁻¹"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "13(b)",
+        "marks": 1,
+        "answer_lines": [
+          "300 Hz"
+        ],
+        "mark_codes": [
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "13(c)",
+        "marks": 2,
+        "answer_lines": [
+          "λ = 4L = 1.0 m",
+          "f = 340 Hz"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "14(a)",
+        "marks": 2,
+        "answer_lines": [
+          "I = Anvq with n and q the same so v ∝ 1 / A",
+          "A ∝ d² so ratio = 4 : 1"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "15(a)",
+        "marks": 2,
+        "answer_lines": [
+          "before: 1/R = 1/6.0 + 1/3.0 so R = 2.0 Ω",
+          "after: 1/R = 1/6.0 + 1/3.0 + 1/6.0 so R = 1.5 Ω"
+        ],
+        "mark_codes": [
+          "B1",
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "15(b)",
+        "marks": 2,
+        "answer_lines": [
+          "unchanged (2.0 A)",
+          "the p.d. across each parallel branch is still 12 V"
+        ],
+        "mark_codes": [
+          "B1",
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "16(a)",
+        "marks": 1,
+        "answer_lines": [
+          "V = 12 × 8.0 / (4.0 + 8.0) = 8.0 V"
+        ],
+        "mark_codes": [
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "16(b)",
+        "marks": 2,
+        "answer_lines": [
+          "parallel combination of 8.0 kΩ and 8.0 kΩ = 4.0 kΩ",
+          "V = 12 × 4.0 / (4.0 + 4.0) = 6.0 V"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "17(a)",
+        "marks": 2,
+        "answer_lines": [
+          "(+2/3) + (+2/3) + (−1/3)",
+          "= +1 e"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "17(b)",
+        "marks": 2,
+        "answer_lines": [
+          "udd",
+          "charge (+2/3) + 2 × (−1/3) = 0"
+        ],
+        "mark_codes": [
+          "B1",
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "17(c)",
+        "marks": 2,
+        "answer_lines": [
+          "baryon",
+          "made of three quarks"
+        ],
+        "mark_codes": [
+          "B1",
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 3
+      }
+    ]
+  },
+  "noise_strings": [
+    "SYNTHETIC FIXTURE - not a Cambridge paper",
+    "9702/21/O/N/98",
+    "[Turn over",
+    "<page number>",
+    "[Total: n]",
+    "answer = ........"
+  ]
+}

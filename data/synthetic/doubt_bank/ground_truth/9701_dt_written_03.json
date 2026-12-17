@@ -1,0 +1,812 @@
+{
+  "paper_id": "9701_dt_written_03",
+  "synthetic": true,
+  "subject": "chemistry",
+  "syllabus": "9701",
+  "paper_type": "written",
+  "set": 3,
+  "sections": [
+    "1.2",
+    "2.1–2.3",
+    "3.x",
+    "5.1–5.2",
+    "8.3",
+    "9.2",
+    "12.1",
+    "14–15",
+    "16.x",
+    "18–19"
+  ],
+  "question_paper": {
+    "file": "9701_dt_written_03_qp.pdf",
+    "page_count": 7,
+    "total_marks": 44,
+    "questions": [
+      {
+        "number": 1,
+        "stem": "A hydrocarbon has eight carbon atoms. The molecular ion peak is 40 mm high. The abundance of ¹³C is 1.1%.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "1(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the height of the M+1 peak.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A hydrocarbon has eight carbon atoms. The molecular ion peak is 40 mm high. The abundance of ¹³C is 1.1%."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ mm",
+            "start_page": 2,
+            "end_page": 2
+          },
+          {
+            "id": "1(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "A different hydrocarbon has an M+1 peak 3.3% of the height of its M peak. Deduce its number of carbon atoms.",
+            "marks": 2,
+            "command_word": "Deduce",
+            "stem_chain": [
+              "A hydrocarbon has eight carbon atoms. The molecular ion peak is 40 mm high. The abundance of ¹³C is 1.1%."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 2,
+        "section": "1.2",
+        "topic": "Mass spectra and isotopes",
+        "gap": "M+1 height = n × 1.1 % of M"
+      },
+      {
+        "number": 2,
+        "stem": "A compound of sulfur and chlorine contains 47.5% sulfur and 52.5% chlorine by mass. Its relative molecular mass is 135. [Ar: S, 32.1; Cl, 35.5]",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "2(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the empirical formula of the compound.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A compound of sulfur and chlorine contains 47.5% sulfur and 52.5% chlorine by mass. Its relative molecular mass is 135. [Ar: S, 32.1; Cl, 35.5]"
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          },
+          {
+            "id": "2(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Deduce the molecular formula.",
+            "marks": 2,
+            "command_word": "Deduce",
+            "stem_chain": [
+              "A compound of sulfur and chlorine contains 47.5% sulfur and 52.5% chlorine by mass. Its relative molecular mass is 135. [Ar: S, 32.1; Cl, 35.5]"
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 2,
+        "section": "2.1–2.3",
+        "topic": "Atoms, molecules and stoichiometry",
+        "gap": "empirical formula from percentages, then the Mr scaling step"
+      },
+      {
+        "number": 3,
+        "stem": "Tetrachloromethane, CCl₄, contains polar bonds.",
+        "total_marks": 5,
+        "items": [
+          {
+            "id": "3(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Explain why a molecule of CCl₄ has no overall dipole moment.",
+            "marks": 2,
+            "command_word": "Explain",
+            "stem_chain": [
+              "Tetrachloromethane, CCl₄, contains polar bonds."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          },
+          {
+            "id": "3(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "State one difference between a dipole moment and hydrogen bonding.",
+            "marks": 1,
+            "command_word": "State",
+            "stem_chain": [
+              "Tetrachloromethane, CCl₄, contains polar bonds."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          },
+          {
+            "id": "3(c)",
+            "label_path": [
+              "c"
+            ],
+            "text": "Describe heterolytic fission and give an example.",
+            "marks": 2,
+            "command_word": "Describe",
+            "stem_chain": [
+              "Tetrachloromethane, CCl₄, contains polar bonds."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 3,
+        "section": "3.x",
+        "topic": "Chemical bonding",
+        "gap": "dipole moment vs hydrogen bonding; heterolytic fission"
+      },
+      {
+        "number": 4,
+        "stem": "Enthalpy changes of formation / kJ mol⁻¹: CaCO₃(s) −1207, CaO(s) −635, CO₂(g) −394.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "4(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the enthalpy change for CaCO₃(s) → CaO(s) + CO₂(g).",
+            "marks": 3,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "Enthalpy changes of formation / kJ mol⁻¹: CaCO₃(s) −1207, CaO(s) −635, CO₂(g) −394."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          }
+        ],
+        "figure": null,
+        "start_page": 3,
+        "end_page": 3,
+        "section": "5.1–5.2",
+        "topic": "Chemical energetics",
+        "gap": "Hess cycle from formation data"
+      },
+      {
+        "number": 5,
+        "stem": "Fig. 5.1 shows the Boltzmann distribution of molecular energies for a gas, with the activation energies of an uncatalysed and a catalysed reaction marked.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "5(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Explain how a catalyst increases the rate of reaction.",
+            "marks": 3,
+            "command_word": "Explain",
+            "stem_chain": [
+              "Fig. 5.1 shows the Boltzmann distribution of molecular energies for a gas, with the activation energies of an uncatalysed and a catalysed reaction marked."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          },
+          {
+            "id": "5(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "State the effect of the catalyst on the area under the curve.",
+            "marks": 1,
+            "command_word": "State",
+            "stem_chain": [
+              "Fig. 5.1 shows the Boltzmann distribution of molecular energies for a gas, with the activation energies of an uncatalysed and a catalysed reaction marked."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          }
+        ],
+        "figure": {
+          "label": "Fig. 5.1",
+          "kind": "vector",
+          "page": 4
+        },
+        "start_page": 4,
+        "end_page": 4,
+        "section": "8.3",
+        "topic": "Reaction kinetics: catalysts and the Boltzmann distribution",
+        "gap": "catalyst: lower Ea, greater proportion ≥ Ea"
+      },
+      {
+        "number": 6,
+        "stem": "Melting points of Period 3 elements vary with structure.",
+        "total_marks": 6,
+        "items": [
+          {
+            "id": "6(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Explain why silicon has the highest melting point in Period 3.",
+            "marks": 2,
+            "command_word": "Explain",
+            "stem_chain": [
+              "Melting points of Period 3 elements vary with structure."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          },
+          {
+            "id": "6(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Explain why the melting points are in the order Cl₂ < P₄ < S₈.",
+            "marks": 2,
+            "command_word": "Explain",
+            "stem_chain": [
+              "Melting points of Period 3 elements vary with structure."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 5
+          },
+          {
+            "id": "6(c)",
+            "label_path": [
+              "c"
+            ],
+            "text": "Write the equation for the thermal decomposition of calcium nitrate and describe the gas seen.",
+            "marks": 2,
+            "command_word": "Write",
+            "stem_chain": [
+              "Melting points of Period 3 elements vary with structure."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          }
+        ],
+        "figure": null,
+        "start_page": 4,
+        "end_page": 5,
+        "section": "9.2",
+        "topic": "Period 3",
+        "gap": "melting-point pattern; Group 2 nitrate decomposition"
+      },
+      {
+        "number": 7,
+        "stem": "Nitrogen gas is unreactive but ammonia is a base.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "7(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Explain why nitrogen is unreactive.",
+            "marks": 2,
+            "command_word": "Explain",
+            "stem_chain": [
+              "Nitrogen gas is unreactive but ammonia is a base."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          },
+          {
+            "id": "7(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Explain why ammonia acts as a base.",
+            "marks": 2,
+            "command_word": "Explain",
+            "stem_chain": [
+              "Nitrogen gas is unreactive but ammonia is a base."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          }
+        ],
+        "figure": null,
+        "start_page": 5,
+        "end_page": 5,
+        "section": "12.1",
+        "topic": "Nitrogen and sulfur",
+        "gap": "N₂ unreactive; ammonia as a base"
+      },
+      {
+        "number": 8,
+        "stem": "Methane reacts with chlorine in the presence of ultraviolet light.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "8(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Write equations for the initiation step and the two propagation steps.",
+            "marks": 3,
+            "command_word": "Write",
+            "stem_chain": [
+              "Methane reacts with chlorine in the presence of ultraviolet light."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          },
+          {
+            "id": "8(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Write an equation for a termination step.",
+            "marks": 1,
+            "command_word": "Write",
+            "stem_chain": [
+              "Methane reacts with chlorine in the presence of ultraviolet light."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 6
+          }
+        ],
+        "figure": null,
+        "start_page": 5,
+        "end_page": 6,
+        "section": "14–15",
+        "topic": "Alkanes and alkenes",
+        "gap": "free-radical substitution: initiation, propagation, termination"
+      },
+      {
+        "number": 9,
+        "stem": "Bromoethane can be converted into propanoic acid.",
+        "total_marks": 6,
+        "items": [
+          {
+            "id": "9(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State the reagent and conditions for converting bromoethane into propanenitrile.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "Bromoethane can be converted into propanoic acid."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 6,
+            "end_page": 6
+          },
+          {
+            "id": "9(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "State the reagent and conditions for converting propanenitrile into propanoic acid.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "Bromoethane can be converted into propanoic acid."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 6,
+            "end_page": 6
+          },
+          {
+            "id": "9(c)",
+            "label_path": [
+              "c"
+            ],
+            "text": "Explain why iodoethane hydrolyses faster than chloroethane.",
+            "marks": 2,
+            "command_word": "Explain",
+            "stem_chain": [
+              "Bromoethane can be converted into propanoic acid."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 6,
+            "end_page": 6
+          }
+        ],
+        "figure": null,
+        "start_page": 6,
+        "end_page": 6,
+        "section": "16.x",
+        "topic": "Halogenoalkanes",
+        "gap": "nitrile route for chain extension; rate and bond strength"
+      },
+      {
+        "number": 10,
+        "stem": "Carbonyl compounds and carboxylic acids can be reduced.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "10(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Write an equation, using [H], for the reduction of propanone.",
+            "marks": 1,
+            "command_word": "Write",
+            "stem_chain": [
+              "Carbonyl compounds and carboxylic acids can be reduced."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 6,
+            "end_page": 6
+          },
+          {
+            "id": "10(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Write an equation, using [H], for the reduction of propanoic acid by excess LiAlH₄.",
+            "marks": 1,
+            "command_word": "Write",
+            "stem_chain": [
+              "Carbonyl compounds and carboxylic acids can be reduced."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 6,
+            "end_page": 6
+          },
+          {
+            "id": "10(c)",
+            "label_path": [
+              "c"
+            ],
+            "text": "State a test that distinguishes propanal from propanone, with the result for each.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "Carbonyl compounds and carboxylic acids can be reduced."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 6,
+            "end_page": 7
+          }
+        ],
+        "figure": null,
+        "start_page": 6,
+        "end_page": 7,
+        "section": "18–19",
+        "topic": "Carbonyl compounds and carboxylic acids",
+        "gap": "reduction: [H] bookkeeping; tests for carbonyls"
+      }
+    ]
+  },
+  "mark_scheme": {
+    "file": "9701_dt_written_03_ms.pdf",
+    "page_count": 3,
+    "format": "chem_guidance",
+    "columns": [
+      "Question",
+      "Answer",
+      "Marks",
+      "Guidance"
+    ],
+    "total_marks": 44,
+    "rows": [
+      {
+        "id": "1(a)",
+        "marks": 2,
+        "answer_lines": [
+          "8 × 1.1 ÷ 100 × 40 ✓",
+          "= 3.5 mm ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": [
+          "allow 3.52 mm"
+        ],
+        "page": 2
+      },
+      {
+        "id": "1(b)",
+        "marks": 2,
+        "answer_lines": [
+          "3.3 ÷ 1.1 ✓",
+          "= 3 carbon atoms ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "2(a)",
+        "marks": 2,
+        "answer_lines": [
+          "S: 47.5 ÷ 32.1 = 1.48 and Cl: 52.5 ÷ 35.5 = 1.48 ✓",
+          "ratio 1 : 1 so the empirical formula is SCl ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "2(b)",
+        "marks": 2,
+        "answer_lines": [
+          "empirical formula mass = 67.6 and 135 ÷ 67.6 = 2 ✓",
+          "S₂Cl₂ ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "3(a)",
+        "marks": 2,
+        "answer_lines": [
+          "each C–Cl bond is polar because Cl is more electronegative than C ✓",
+          "the molecule is tetrahedral so the dipoles cancel ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "3(b)",
+        "marks": 1,
+        "answer_lines": [
+          "a dipole moment is a property within a molecule; hydrogen bonding is a force between molecules ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "3(c)",
+        "marks": 2,
+        "answer_lines": [
+          "a covalent bond breaks and both electrons go to one atom, forming a cation and an anion ✓",
+          "Cl₂ → Cl⁺ + Cl⁻ ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "4(a)",
+        "marks": 3,
+        "answer_lines": [
+          "ΔH = Σ ΔHf(products) − Σ ΔHf(reactants) ✓",
+          "= (−635 − 394) − (−1207) ✓",
+          "= +178 kJ mol⁻¹ ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": [
+          "sign required"
+        ],
+        "page": 2
+      },
+      {
+        "id": "5(a)",
+        "marks": 3,
+        "answer_lines": [
+          "provides an alternative pathway with a lower activation energy ✓",
+          "a greater proportion of molecules have energy ≥ the activation energy ✓",
+          "more successful collisions per second ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "5(b)",
+        "marks": 1,
+        "answer_lines": [
+          "none / the area is unchanged because the number of molecules is unchanged ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "6(a)",
+        "marks": 2,
+        "answer_lines": [
+          "giant covalent structure ✓",
+          "many strong covalent bonds must be broken ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "6(b)",
+        "marks": 2,
+        "answer_lines": [
+          "simple molecules with instantaneous dipole–induced dipole forces ✓",
+          "larger molecules with more electrons give stronger forces ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "6(c)",
+        "marks": 2,
+        "answer_lines": [
+          "2Ca(NO₃)₂ → 2CaO + 4NO₂ + O₂ ✓",
+          "brown gas (NO₂) ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "7(a)",
+        "marks": 2,
+        "answer_lines": [
+          "the N≡N triple bond is very strong ✓",
+          "and the molecule is non-polar ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "7(b)",
+        "marks": 2,
+        "answer_lines": [
+          "the nitrogen atom has a lone pair of electrons ✓",
+          "which accepts H⁺ forming a dative bond (NH₃ + H⁺ → NH₄⁺) ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "8(a)",
+        "marks": 3,
+        "answer_lines": [
+          "Cl₂ → 2Cl• ✓",
+          "CH₄ + Cl• → CH₃• + HCl ✓",
+          "CH₃• + Cl₂ → CH₃Cl + Cl• ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "8(b)",
+        "marks": 1,
+        "answer_lines": [
+          "CH₃• + Cl• → CH₃Cl ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": [
+          "allow 2Cl• → Cl₂ or 2CH₃• → C₂H₆"
+        ],
+        "page": 3
+      },
+      {
+        "id": "9(a)",
+        "marks": 2,
+        "answer_lines": [
+          "KCN in ethanol ✓",
+          "reflux ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "9(b)",
+        "marks": 2,
+        "answer_lines": [
+          "dilute H₂SO₄ (or HCl) ✓",
+          "reflux ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": [
+          "allow dilute NaOH(aq) reflux then acidify"
+        ],
+        "page": 3
+      },
+      {
+        "id": "9(c)",
+        "marks": 2,
+        "answer_lines": [
+          "the C–I bond is weaker than the C–Cl bond ✓",
+          "so it breaks more easily ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "10(a)",
+        "marks": 1,
+        "answer_lines": [
+          "CH₃COCH₃ + 2[H] → CH₃CH(OH)CH₃ ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "10(b)",
+        "marks": 1,
+        "answer_lines": [
+          "CH₃CH₂COOH + 4[H] → CH₃CH₂CH₂OH + H₂O ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": [
+          "LiAlH₄ in dry ether"
+        ],
+        "page": 3
+      },
+      {
+        "id": "10(c)",
+        "marks": 2,
+        "answer_lines": [
+          "Tollens' reagent (warm) ✓",
+          "silver mirror with propanal, no change with propanone ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      }
+    ]
+  },
+  "noise_strings": [
+    "SYNTHETIC FIXTURE - not a Cambridge paper",
+    "9701 doubt-topic bank - written 03",
+    "[Turn over",
+    "<page number>",
+    "[Total: n]",
+    "answer = ........"
+  ]
+}

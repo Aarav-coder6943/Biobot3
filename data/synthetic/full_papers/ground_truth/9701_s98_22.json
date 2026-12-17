@@ -1,0 +1,1333 @@
+{
+  "paper_id": "9701_s98_22",
+  "synthetic": true,
+  "subject": "chemistry",
+  "syllabus": "9701",
+  "component": "22",
+  "paper_type": "written",
+  "series": "s",
+  "year": 2098,
+  "question_paper": {
+    "file": "9701_s98_qp_22.pdf",
+    "page_count": 10,
+    "total_marks": 74,
+    "questions": [
+      {
+        "number": 1,
+        "stem": "Fig. 1.1 shows the mass spectrum of chloroethane, C₂H₅Cl. There are peaks at m/z 64 and 66.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "1(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State the ratio of the heights of the peaks at m/z 64 and m/z 66 and explain it.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "Fig. 1.1 shows the mass spectrum of chloroethane, C₂H₅Cl. There are peaks at m/z 64 and 66."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          },
+          {
+            "id": "1(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Identify the species responsible for the peak at m/z 66.",
+            "marks": 1,
+            "command_word": "Identify",
+            "stem_chain": [
+              "Fig. 1.1 shows the mass spectrum of chloroethane, C₂H₅Cl. There are peaks at m/z 64 and 66."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          }
+        ],
+        "figure": {
+          "label": "Fig. 1.1",
+          "kind": "vector",
+          "page": 2
+        },
+        "start_page": 2,
+        "end_page": 2,
+        "section": "1.2",
+        "topic": "Mass spectra and isotopes",
+        "gap": "M and M+2 for one Cl; M+2 is the isotope, not a fragment"
+      },
+      {
+        "number": 2,
+        "stem": "Iron has proton number 26.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "2(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Write the full electronic configuration of the Fe²⁺ ion.",
+            "marks": 1,
+            "command_word": "Write",
+            "stem_chain": [
+              "Iron has proton number 26."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          },
+          {
+            "id": "2(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Write the electronic configuration of the Fe³⁺ ion and state the number of unpaired electrons.",
+            "marks": 2,
+            "command_word": "Write",
+            "stem_chain": [
+              "Iron has proton number 26."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          },
+          {
+            "id": "2(c)",
+            "label_path": [
+              "c"
+            ],
+            "text": "Explain why the 4s electrons are lost before the 3d electrons when iron forms ions.",
+            "marks": 1,
+            "command_word": "Explain",
+            "stem_chain": [
+              "Iron has proton number 26."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 3,
+        "section": "1.3–1.4",
+        "topic": "Electron configuration and ionisation energy",
+        "gap": "d-block ions lose 4s before 3d"
+      },
+      {
+        "number": 3,
+        "stem": "Magnesium has three isotopes: ²⁴Mg (78.6%), ²⁵Mg (10.1%) and ²⁶Mg (11.3%).",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "3(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Define relative atomic mass.",
+            "marks": 2,
+            "command_word": "Define",
+            "stem_chain": [
+              "Magnesium has three isotopes: ²⁴Mg (78.6%), ²⁵Mg (10.1%) and ²⁶Mg (11.3%)."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          },
+          {
+            "id": "3(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Calculate the relative atomic mass of magnesium to three significant figures.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "Magnesium has three isotopes: ²⁴Mg (78.6%), ²⁵Mg (10.1%) and ²⁶Mg (11.3%)."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          }
+        ],
+        "figure": null,
+        "start_page": 3,
+        "end_page": 3,
+        "section": "2.1–2.3",
+        "topic": "Atoms, molecules and stoichiometry",
+        "gap": "Ar is a weighted mean; the arithmetic from abundances"
+      },
+      {
+        "number": 4,
+        "stem": "Sodium and magnesium are both metals in Period 3.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "4(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Describe metallic bonding.",
+            "marks": 2,
+            "command_word": "Describe",
+            "stem_chain": [
+              "Sodium and magnesium are both metals in Period 3."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          },
+          {
+            "id": "4(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Explain why magnesium has a higher melting point than sodium.",
+            "marks": 2,
+            "command_word": "Explain",
+            "stem_chain": [
+              "Sodium and magnesium are both metals in Period 3."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          }
+        ],
+        "figure": null,
+        "start_page": 3,
+        "end_page": 3,
+        "section": "3.x",
+        "topic": "Chemical bonding",
+        "gap": "metallic bonding: delocalised electrons free to move"
+      },
+      {
+        "number": 5,
+        "stem": "Tetrachloromethane, CCl₄, contains polar bonds.",
+        "total_marks": 5,
+        "items": [
+          {
+            "id": "5(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Explain why a molecule of CCl₄ has no overall dipole moment.",
+            "marks": 2,
+            "command_word": "Explain",
+            "stem_chain": [
+              "Tetrachloromethane, CCl₄, contains polar bonds."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 4
+          },
+          {
+            "id": "5(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "State one difference between a dipole moment and hydrogen bonding.",
+            "marks": 1,
+            "command_word": "State",
+            "stem_chain": [
+              "Tetrachloromethane, CCl₄, contains polar bonds."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          },
+          {
+            "id": "5(c)",
+            "label_path": [
+              "c"
+            ],
+            "text": "Describe heterolytic fission and give an example.",
+            "marks": 2,
+            "command_word": "Describe",
+            "stem_chain": [
+              "Tetrachloromethane, CCl₄, contains polar bonds."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          }
+        ],
+        "figure": null,
+        "start_page": 3,
+        "end_page": 4,
+        "section": "3.x",
+        "topic": "Chemical bonding",
+        "gap": "dipole moment vs hydrogen bonding; heterolytic fission"
+      },
+      {
+        "number": 6,
+        "stem": "Excess zinc powder is added to 50.0 cm³ of 1.00 mol dm⁻³ copper(II) sulfate solution. The temperature rises by 10.0 K. [density 1.00 g cm⁻³]",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "6(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the heat energy released.",
+            "marks": 1,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "Excess zinc powder is added to 50.0 cm³ of 1.00 mol dm⁻³ copper(II) sulfate solution. The temperature rises by 10.0 K. [density 1.00 g cm⁻³]"
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ J",
+            "start_page": 4,
+            "end_page": 4
+          },
+          {
+            "id": "6(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Calculate the enthalpy change for the reaction, in kJ mol⁻¹, including its sign.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "Excess zinc powder is added to 50.0 cm³ of 1.00 mol dm⁻³ copper(II) sulfate solution. The temperature rises by 10.0 K. [density 1.00 g cm⁻³]"
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ kJ mol⁻¹",
+            "start_page": 4,
+            "end_page": 4
+          }
+        ],
+        "figure": null,
+        "start_page": 4,
+        "end_page": 4,
+        "section": "5.1–5.2",
+        "topic": "Chemical energetics",
+        "gap": "calorimetry: joules, moles of the limiting reagent, sign, kJ mol⁻¹"
+      },
+      {
+        "number": 7,
+        "stem": "Fig. 7.1 shows the reaction pathway for an exothermic reaction with ΔH = −92 kJ mol⁻¹ and a forward activation energy of 60 kJ mol⁻¹.",
+        "total_marks": 5,
+        "items": [
+          {
+            "id": "7(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Identify the quantities shown by the arrows P, Q and R.",
+            "marks": 3,
+            "command_word": "Identify",
+            "stem_chain": [
+              "Fig. 7.1 shows the reaction pathway for an exothermic reaction with ΔH = −92 kJ mol⁻¹ and a forward activation energy of 60 kJ mol⁻¹."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          },
+          {
+            "id": "7(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Calculate the activation energy and the enthalpy change of the reverse reaction.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "Fig. 7.1 shows the reaction pathway for an exothermic reaction with ΔH = −92 kJ mol⁻¹ and a forward activation energy of 60 kJ mol⁻¹."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          }
+        ],
+        "figure": {
+          "label": "Fig. 7.1",
+          "kind": "vector",
+          "page": 5
+        },
+        "start_page": 5,
+        "end_page": 5,
+        "section": "5.1–5.2",
+        "topic": "Chemical energetics",
+        "gap": "energy profile: forward and reverse Ea; ΔH of the reverse reaction"
+      },
+      {
+        "number": 8,
+        "stem": "Propan-1-ol is oxidised to propanal by acidified potassium dichromate(VI).",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "8(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Write the half-equation for the reduction of Cr₂O₇²⁻ in acid.",
+            "marks": 1,
+            "command_word": "Write",
+            "stem_chain": [
+              "Propan-1-ol is oxidised to propanal by acidified potassium dichromate(VI)."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          },
+          {
+            "id": "8(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Write the overall equation and state the colour change.",
+            "marks": 2,
+            "command_word": "Write",
+            "stem_chain": [
+              "Propan-1-ol is oxidised to propanal by acidified potassium dichromate(VI)."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 6
+          }
+        ],
+        "figure": null,
+        "start_page": 5,
+        "end_page": 6,
+        "section": "6.1",
+        "topic": "Redox",
+        "gap": "organic oxidation balanced with electrons"
+      },
+      {
+        "number": 9,
+        "stem": "Sodium oxide and phosphorus(V) oxide each react with water.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "9(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Write the equation and state the approximate pH of the solution formed from sodium oxide.",
+            "marks": 2,
+            "command_word": "Write",
+            "stem_chain": [
+              "Sodium oxide and phosphorus(V) oxide each react with water."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 6,
+            "end_page": 6
+          },
+          {
+            "id": "9(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Write the equation and state the approximate pH of the solution formed from phosphorus(V) oxide.",
+            "marks": 2,
+            "command_word": "Write",
+            "stem_chain": [
+              "Sodium oxide and phosphorus(V) oxide each react with water."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 6,
+            "end_page": 6
+          }
+        ],
+        "figure": null,
+        "start_page": 6,
+        "end_page": 6,
+        "section": "9.2",
+        "topic": "Period 3",
+        "gap": "oxides: basic, acidic, pH values and equations"
+      },
+      {
+        "number": 10,
+        "stem": "Melting points of Period 3 elements vary with structure.",
+        "total_marks": 6,
+        "items": [
+          {
+            "id": "10(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Explain why silicon has the highest melting point in Period 3.",
+            "marks": 2,
+            "command_word": "Explain",
+            "stem_chain": [
+              "Melting points of Period 3 elements vary with structure."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 6,
+            "end_page": 6
+          },
+          {
+            "id": "10(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Explain why the melting points are in the order Cl₂ < P₄ < S₈.",
+            "marks": 2,
+            "command_word": "Explain",
+            "stem_chain": [
+              "Melting points of Period 3 elements vary with structure."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 6,
+            "end_page": 6
+          },
+          {
+            "id": "10(c)",
+            "label_path": [
+              "c"
+            ],
+            "text": "Write the equation for the thermal decomposition of calcium nitrate and describe the gas seen.",
+            "marks": 2,
+            "command_word": "Write",
+            "stem_chain": [
+              "Melting points of Period 3 elements vary with structure."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 6,
+            "end_page": 7
+          }
+        ],
+        "figure": null,
+        "start_page": 6,
+        "end_page": 7,
+        "section": "9.2",
+        "topic": "Period 3",
+        "gap": "melting-point pattern; Group 2 nitrate decomposition"
+      },
+      {
+        "number": 11,
+        "stem": "Solid sodium chloride and solid sodium bromide are each warmed with concentrated sulfuric acid.",
+        "total_marks": 5,
+        "items": [
+          {
+            "id": "11(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Write the equation for the reaction with sodium chloride and state what is observed.",
+            "marks": 2,
+            "command_word": "Write",
+            "stem_chain": [
+              "Solid sodium chloride and solid sodium bromide are each warmed with concentrated sulfuric acid."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 7,
+            "end_page": 7
+          },
+          {
+            "id": "11(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Describe and explain the reaction with sodium bromide.",
+            "marks": 3,
+            "command_word": "Describe",
+            "stem_chain": [
+              "Solid sodium chloride and solid sodium bromide are each warmed with concentrated sulfuric acid."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 7,
+            "end_page": 7
+          }
+        ],
+        "figure": null,
+        "start_page": 7,
+        "end_page": 7,
+        "section": "11.x",
+        "topic": "Group 17",
+        "gap": "solid halide + concentrated H₂SO₄: NaHSO₄ never Na₂SO₄"
+      },
+      {
+        "number": 12,
+        "stem": "Nitrogen monoxide is formed in car engines and catalyses the oxidation of sulfur dioxide in the atmosphere.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "12(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Explain how nitrogen monoxide is formed in a car engine.",
+            "marks": 2,
+            "command_word": "Explain",
+            "stem_chain": [
+              "Nitrogen monoxide is formed in car engines and catalyses the oxidation of sulfur dioxide in the atmosphere."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 7,
+            "end_page": 7
+          },
+          {
+            "id": "12(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Write two equations to show how NO catalyses the oxidation of SO₂ to SO₃.",
+            "marks": 2,
+            "command_word": "Write",
+            "stem_chain": [
+              "Nitrogen monoxide is formed in car engines and catalyses the oxidation of sulfur dioxide in the atmosphere."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 7,
+            "end_page": 7
+          }
+        ],
+        "figure": null,
+        "start_page": 7,
+        "end_page": 7,
+        "section": "12.1",
+        "topic": "Nitrogen and sulfur",
+        "gap": "NOx formation and catalysis"
+      },
+      {
+        "number": 13,
+        "stem": "But-1-ene and but-2-ene are isomers of C₄H₈.",
+        "total_marks": 5,
+        "items": [
+          {
+            "id": "13(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State what is meant by structural isomers.",
+            "marks": 1,
+            "command_word": "State",
+            "stem_chain": [
+              "But-1-ene and but-2-ene are isomers of C₄H₈."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 8,
+            "end_page": 8
+          },
+          {
+            "id": "13(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Explain why but-2-ene shows cis–trans isomerism but but-1-ene does not.",
+            "marks": 3,
+            "command_word": "Explain",
+            "stem_chain": [
+              "But-1-ene and but-2-ene are isomers of C₄H₈."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 8,
+            "end_page": 8
+          },
+          {
+            "id": "13(c)",
+            "label_path": [
+              "c"
+            ],
+            "text": "State what must be present in a molecule for it to show optical isomerism.",
+            "marks": 1,
+            "command_word": "State",
+            "stem_chain": [
+              "But-1-ene and but-2-ene are isomers of C₄H₈."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 8,
+            "end_page": 8
+          }
+        ],
+        "figure": null,
+        "start_page": 8,
+        "end_page": 8,
+        "section": "13.x",
+        "topic": "Introduction to organic chemistry",
+        "gap": "structural, cis–trans and optical isomerism"
+      },
+      {
+        "number": 14,
+        "stem": "Propene reacts with hydrogen bromide.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "14(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Name the major product and explain why it forms.",
+            "marks": 3,
+            "command_word": "Name",
+            "stem_chain": [
+              "Propene reacts with hydrogen bromide."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 8,
+            "end_page": 8
+          },
+          {
+            "id": "14(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Draw the repeat unit of poly(propene).",
+            "marks": 1,
+            "command_word": "Draw",
+            "stem_chain": [
+              "Propene reacts with hydrogen bromide."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 8,
+            "end_page": 8
+          }
+        ],
+        "figure": null,
+        "start_page": 8,
+        "end_page": 8,
+        "section": "14–15",
+        "topic": "Alkanes and alkenes",
+        "gap": "carbocation stability (Markovnikov) and addition polymerisation"
+      },
+      {
+        "number": 15,
+        "stem": "Bromoethane can be converted into propanoic acid.",
+        "total_marks": 6,
+        "items": [
+          {
+            "id": "15(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State the reagent and conditions for converting bromoethane into propanenitrile.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "Bromoethane can be converted into propanoic acid."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 8,
+            "end_page": 9
+          },
+          {
+            "id": "15(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "State the reagent and conditions for converting propanenitrile into propanoic acid.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "Bromoethane can be converted into propanoic acid."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 9,
+            "end_page": 9
+          },
+          {
+            "id": "15(c)",
+            "label_path": [
+              "c"
+            ],
+            "text": "Explain why iodoethane hydrolyses faster than chloroethane.",
+            "marks": 2,
+            "command_word": "Explain",
+            "stem_chain": [
+              "Bromoethane can be converted into propanoic acid."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 9,
+            "end_page": 9
+          }
+        ],
+        "figure": null,
+        "start_page": 8,
+        "end_page": 9,
+        "section": "16.x",
+        "topic": "Halogenoalkanes",
+        "gap": "nitrile route for chain extension; rate and bond strength"
+      },
+      {
+        "number": 16,
+        "stem": "Alcohols undergo a number of reactions.",
+        "total_marks": 5,
+        "items": [
+          {
+            "id": "16(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State the reagent and conditions for the dehydration of ethanol.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "Alcohols undergo a number of reactions."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 9,
+            "end_page": 9
+          },
+          {
+            "id": "16(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Write the equation for ethane-1,2-diol with excess sodium.",
+            "marks": 1,
+            "command_word": "Write",
+            "stem_chain": [
+              "Alcohols undergo a number of reactions."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 9,
+            "end_page": 9
+          },
+          {
+            "id": "16(c)",
+            "label_path": [
+              "c"
+            ],
+            "text": "Name the ester formed from ethanol and ethanoic acid and state the catalyst.",
+            "marks": 2,
+            "command_word": "Name",
+            "stem_chain": [
+              "Alcohols undergo a number of reactions."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 9,
+            "end_page": 9
+          }
+        ],
+        "figure": null,
+        "start_page": 9,
+        "end_page": 9,
+        "section": "17.x",
+        "topic": "Alcohols",
+        "gap": "dehydration; polyol with sodium; esterification"
+      },
+      {
+        "number": 17,
+        "stem": "Propan-1-ol is converted into butanoic acid in three steps.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "17(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State the reagents and conditions for each step and name the intermediates.",
+            "marks": 4,
+            "command_word": "State",
+            "stem_chain": [
+              "Propan-1-ol is converted into butanoic acid in three steps."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 9,
+            "end_page": 10
+          }
+        ],
+        "figure": null,
+        "start_page": 9,
+        "end_page": 10,
+        "section": "21–22",
+        "topic": "Organic synthesis and analytical techniques",
+        "gap": "multi-step route: reagents and conditions at every step"
+      }
+    ]
+  },
+  "mark_scheme": {
+    "file": "9701_s98_ms_22.pdf",
+    "page_count": 4,
+    "format": "chem_guidance",
+    "columns": [
+      "Question",
+      "Answer",
+      "Marks",
+      "Guidance"
+    ],
+    "total_marks": 74,
+    "rows": [
+      {
+        "id": "1(a)",
+        "marks": 2,
+        "answer_lines": [
+          "ratio 3 : 1 ✓",
+          "³⁵Cl and ³⁷Cl occur naturally in the ratio 3 : 1 ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "1(b)",
+        "marks": 1,
+        "answer_lines": [
+          "[C₂H₅³⁷Cl]⁺ ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": [
+          "do not allow a fragment that has gained two H atoms"
+        ],
+        "page": 2
+      },
+      {
+        "id": "2(a)",
+        "marks": 1,
+        "answer_lines": [
+          "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁶ ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": [
+          "allow [Ar] 3d⁶"
+        ],
+        "page": 2
+      },
+      {
+        "id": "2(b)",
+        "marks": 2,
+        "answer_lines": [
+          "1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁵ ✓",
+          "5 unpaired electrons ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": [
+          "allow [Ar] 3d⁵"
+        ],
+        "page": 2
+      },
+      {
+        "id": "2(c)",
+        "marks": 1,
+        "answer_lines": [
+          "once the 3d subshell is occupied the 4s electrons are higher in energy / the outer electrons ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "3(a)",
+        "marks": 2,
+        "answer_lines": [
+          "the weighted mean mass of an atom of the element ✓",
+          "compared with one-twelfth of the mass of an atom of carbon-12 ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "3(b)",
+        "marks": 2,
+        "answer_lines": [
+          "(24 × 78.6 + 25 × 10.1 + 26 × 11.3) ÷ 100 ✓",
+          "= 24.3 ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "4(a)",
+        "marks": 2,
+        "answer_lines": [
+          "attraction between positive ions ✓",
+          "and delocalised electrons that are free to move ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "4(b)",
+        "marks": 2,
+        "answer_lines": [
+          "each Mg atom contributes two delocalised electrons and the Mg²⁺ ion has a higher charge ✓",
+          "so the attraction between ions and electrons is stronger ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "5(a)",
+        "marks": 2,
+        "answer_lines": [
+          "each C–Cl bond is polar because Cl is more electronegative than C ✓",
+          "the molecule is tetrahedral so the dipoles cancel ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "5(b)",
+        "marks": 1,
+        "answer_lines": [
+          "a dipole moment is a property within a molecule; hydrogen bonding is a force between molecules ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "5(c)",
+        "marks": 2,
+        "answer_lines": [
+          "a covalent bond breaks and both electrons go to one atom, forming a cation and an anion ✓",
+          "Cl₂ → Cl⁺ + Cl⁻ ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "6(a)",
+        "marks": 1,
+        "answer_lines": [
+          "q = mcΔT = 50.0 × 4.18 × 10.0 = 2090 J ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "6(b)",
+        "marks": 2,
+        "answer_lines": [
+          "n(CuSO₄) = 50.0 × 1.00 ÷ 1000 = 0.0500 mol (limiting reagent) ✓",
+          "ΔH = −2.09 ÷ 0.0500 = −41.8 kJ mol⁻¹ ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": [
+          "sign and units required",
+          "allow ecf from the energy value"
+        ],
+        "page": 2
+      },
+      {
+        "id": "7(a)",
+        "marks": 3,
+        "answer_lines": [
+          "P = activation energy of the forward reaction ✓",
+          "Q = enthalpy change of the forward reaction ✓",
+          "R = activation energy of the reverse reaction ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "7(b)",
+        "marks": 2,
+        "answer_lines": [
+          "activation energy of reverse = 60 + 92 = 152 kJ mol⁻¹ ✓",
+          "ΔH of reverse = +92 kJ mol⁻¹ ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": [
+          "sign required"
+        ],
+        "page": 3
+      },
+      {
+        "id": "8(a)",
+        "marks": 1,
+        "answer_lines": [
+          "Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "8(b)",
+        "marks": 2,
+        "answer_lines": [
+          "3CH₃CH₂CH₂OH + Cr₂O₇²⁻ + 8H⁺ → 3CH₃CH₂CHO + 2Cr³⁺ + 7H₂O ✓",
+          "orange to green ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": [
+          "half-equation CH₃CH₂CH₂OH → CH₃CH₂CHO + 2H⁺ + 2e⁻ allowed as working"
+        ],
+        "page": 3
+      },
+      {
+        "id": "9(a)",
+        "marks": 2,
+        "answer_lines": [
+          "Na₂O + H₂O → 2NaOH ✓",
+          "pH 13–14 ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "9(b)",
+        "marks": 2,
+        "answer_lines": [
+          "P₄O₁₀ + 6H₂O → 4H₃PO₄ ✓",
+          "pH 1–2 ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "10(a)",
+        "marks": 2,
+        "answer_lines": [
+          "giant covalent structure ✓",
+          "many strong covalent bonds must be broken ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "10(b)",
+        "marks": 2,
+        "answer_lines": [
+          "simple molecules with instantaneous dipole–induced dipole forces ✓",
+          "larger molecules with more electrons give stronger forces ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "10(c)",
+        "marks": 2,
+        "answer_lines": [
+          "2Ca(NO₃)₂ → 2CaO + 4NO₂ + O₂ ✓",
+          "brown gas (NO₂) ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "11(a)",
+        "marks": 2,
+        "answer_lines": [
+          "NaCl + H₂SO₄ → NaHSO₄ + HCl ✓",
+          "steamy white fumes (of HCl) ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "11(b)",
+        "marks": 3,
+        "answer_lines": [
+          "NaHSO₄ and HBr form first ✓",
+          "HBr reduces H₂SO₄ (S from +6 to +4): 2HBr + H₂SO₄ → Br₂ + SO₂ + 2H₂O ✓",
+          "orange-brown vapour of bromine and a colourless gas ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "12(a)",
+        "marks": 2,
+        "answer_lines": [
+          "high temperature or spark provides the energy ✓",
+          "N₂ + O₂ → 2NO ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "12(b)",
+        "marks": 2,
+        "answer_lines": [
+          "2NO + O₂ → 2NO₂ ✓",
+          "NO₂ + SO₂ → NO + SO₃ ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "13(a)",
+        "marks": 1,
+        "answer_lines": [
+          "same molecular formula but different structural formulae ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "13(b)",
+        "marks": 3,
+        "answer_lines": [
+          "restricted rotation about the C=C bond ✓",
+          "each carbon of the double bond in but-2-ene has two different groups ✓",
+          "in but-1-ene one carbon has two identical H atoms ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 4
+      },
+      {
+        "id": "13(c)",
+        "marks": 1,
+        "answer_lines": [
+          "a chiral centre (a carbon atom with four different groups) ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 4
+      },
+      {
+        "id": "14(a)",
+        "marks": 3,
+        "answer_lines": [
+          "2-bromopropane ✓",
+          "the secondary carbocation is more stable than the primary ✓",
+          "alkyl groups push electron density towards the positive carbon (positive inductive effect) ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 4
+      },
+      {
+        "id": "14(b)",
+        "marks": 1,
+        "answer_lines": [
+          "–CH₂–CH(CH₃)– ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": [
+          "bonds through the chain must be shown"
+        ],
+        "page": 4
+      },
+      {
+        "id": "15(a)",
+        "marks": 2,
+        "answer_lines": [
+          "KCN in ethanol ✓",
+          "reflux ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 4
+      },
+      {
+        "id": "15(b)",
+        "marks": 2,
+        "answer_lines": [
+          "dilute H₂SO₄ (or HCl) ✓",
+          "reflux ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": [
+          "allow dilute NaOH(aq) reflux then acidify"
+        ],
+        "page": 4
+      },
+      {
+        "id": "15(c)",
+        "marks": 2,
+        "answer_lines": [
+          "the C–I bond is weaker than the C–Cl bond ✓",
+          "so it breaks more easily ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 4
+      },
+      {
+        "id": "16(a)",
+        "marks": 2,
+        "answer_lines": [
+          "concentrated H₂SO₄ (or Al₂O₃) ✓",
+          "heat ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 4
+      },
+      {
+        "id": "16(b)",
+        "marks": 1,
+        "answer_lines": [
+          "HOCH₂CH₂OH + 2Na → NaOCH₂CH₂ONa + H₂ ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 4
+      },
+      {
+        "id": "16(c)",
+        "marks": 2,
+        "answer_lines": [
+          "ethyl ethanoate ✓",
+          "concentrated H₂SO₄ ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 4
+      },
+      {
+        "id": "17(a)",
+        "marks": 4,
+        "answer_lines": [
+          "step 1: HBr (or KBr and concentrated H₂SO₄), heat, giving 1-bromopropane ✓",
+          "step 2: KCN in ethanol, reflux, giving butanenitrile ✓",
+          "step 3: dilute H₂SO₄, reflux, giving butanoic acid ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 4
+      }
+    ]
+  },
+  "noise_strings": [
+    "SYNTHETIC FIXTURE - not a Cambridge paper",
+    "9701/22/M/J/98",
+    "[Turn over",
+    "<page number>",
+    "[Total: n]",
+    "answer = ........"
+  ]
+}

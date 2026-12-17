@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en" data-theme="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>biobot</title>
+<meta name="description" content="A local tutor for Cambridge AS Biology, Chemistry and Physics, answering only from past papers and their mark schemes.">
+<link rel="stylesheet" href="/static/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="/static/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><rect width='24' height='24' rx='5' fill='%232c5f2d'/><path d='M6 12.6l3.6 3.6L18.2 7.4' fill='none' stroke='%23fdfcf9' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+</head>
+<body>
+<a class="skip" href="#question">Skip to the question box</a>
+
+<div class="app" id="app">
+
+  <!-- ------------------------------------------------------------ sidebar -->
+  <aside class="sidebar" id="sidebar" aria-label="Workspace">
+    <div class="brand">
+      <span class="mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="26" height="26" fill="none">
+          <path d="M5 3.5h9.6L19 8.1V20.5H5z" fill="var(--panel)" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+          <path d="M14.6 3.5V8.1H19" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+          <path d="M8.4 11.2h6.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity=".45"/>
+          <path d="M8.6 15.9l2.4 2.5 4.9-5.8" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </span>
+      <div class="brand-text">
+        <strong>biobot</strong>
+        <small>Cambridge AS, from the papers</small>
+      </div>
+    </div>
+
+    <button type="button" class="new-chat" id="new-chat">
+      <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg>
+      New conversation
+    </button>
+
+    <section class="panel">
+      <h2 id="subject-label">Subject</h2>
+      <div class="subjects" role="radiogroup" aria-labelledby="subject-label" id="subjects">
+        <button type="button" role="radio" aria-checked="true" data-subject="biology" class="on">Biology<small>9700</small></button>
+        <button type="button" role="radio" aria-checked="false" data-subject="chemistry">Chemistry<small>9701</small></button>
+        <button type="button" role="radio" aria-checked="false" data-subject="physics">Physics<small>9702</small></button>
+      </div>
+      <p class="hint">The subject is the search filter. Answers never come from the other two.</p>
+    </section>
+
+    <section class="panel grow">
+      <h2>Conversations</h2>
+      <div class="search">
+        <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="7" cy="7" r="4.2"/><path d="M10.2 10.2 13.5 13.5"/></svg>
+        <input type="search" id="chat-search" placeholder="Search" aria-label="Search conversations" autocomplete="off">
+      </div>
+      <div class="history" id="chat-list" aria-live="off"></div>
+    </section>
+
+    <section class="panel status" aria-labelledby="system-label">
+      <h2 id="system-label">System</h2>
+      <div id="status" aria-live="polite">
+        <p class="status-loading">Checking the store&hellip;</p>
+      </div>
+      <button type="button" class="link settings-link" id="open-settings">Settings</button>
+    </section>
+  </aside>
+
+  <!-- --------------------------------------------------------------- main -->
+  <main class="main">
+    <header class="topbar">
+      <button type="button" class="icon" id="menu" aria-label="Hide the sidebar" aria-expanded="true" aria-controls="sidebar">
+        <svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M2.5 4.5h11M2.5 8h11M2.5 11.5h11"/></svg>
+      </button>
+      <h1 id="chat-title">New question</h1>
+      <span class="chip" id="corpus">biology &middot; 9700</span>
+      <span class="spacer"></span>
+      <button type="button" class="evidence-toggle" id="toggle-evidence" aria-expanded="false" aria-controls="evidence" hidden>
+        Evidence <span class="ev-badge" id="ev-count">0</span>
+      </button>
+      <button type="button" class="icon" id="theme" aria-label="Colour scheme: follow the system" title="Colour scheme: follow the system">
+        <svg class="t-auto" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="M8 2.5a5.5 5.5 0 0 1 0 11z" fill="currentColor" stroke="none"/></svg>
+        <svg class="t-light" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="8" r="3.2"/><path d="M8 1.4v1.6M8 13v1.6M1.4 8H3M13 8h1.6M3.3 3.3l1.2 1.2M11.5 11.5l1.2 1.2M12.7 3.3l-1.2 1.2M4.5 11.5l-1.2 1.2"/></svg>
+        <svg class="t-dark" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" aria-hidden="true"><path d="M13.2 10.3A5.6 5.6 0 0 1 5.7 2.8 5.6 5.6 0 1 0 13.2 10.3z"/></svg>
+      </button>
+    </header>
+
+    <div class="thread" id="thread" aria-busy="false"></div>
+    <p class="sr" id="announcer" role="status" aria-live="polite"></p>
+
+    <form class="composer" id="composer" autocomplete="off">
+      <label class="sr" for="question">Your question</label>
+      <textarea id="question" rows="1" maxlength="4000" placeholder="Ask a question, or paste a past-paper part&#8230;" required></textarea>
+      <div class="composer-side">
+        <span class="char-count" id="count" hidden>0 / 4000</span>
+        <button type="submit" id="send">Ask</button>
+        <button type="button" id="stop" hidden>Stop</button>
+      </div>
+    </form>
+    <p class="footnote">
+      <span class="keys">Enter to ask &middot; Shift+Enter for a new line</span>
+      <span>Runs on your machine. Coverage thresholds were measured on Biology only.</span>
+    </p>
+  </main>
+
+  <!-- ----------------------------------------------------- evidence rail -->
+  <aside class="evidence" id="evidence" hidden aria-labelledby="evidence-title">
+    <header class="evidence-head">
+      <div>
+        <h2 id="evidence-title">Evidence</h2>
+        <p class="sub" id="evidence-sub">The exact paper text behind each citation.</p>
+      </div>
+      <button type="button" class="icon" id="close-evidence" aria-label="Close the evidence">
+        <svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg>
+      </button>
+    </header>
+    <div class="evidence-body" id="evidence-body"></div>
+  </aside>
+</div>
+
+<div class="scrim" id="scrim" hidden aria-hidden="true"></div>
+
+<!-- ------------------------------------------------------------- settings -->
+<dialog class="sheet" id="settings" aria-labelledby="settings-title">
+  <div class="sheet-head">
+    <h2 id="settings-title">Settings</h2>
+    <button type="button" class="icon" id="close-settings" aria-label="Close settings">
+      <svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg>
+    </button>
+  </div>
+  <div class="sheet-body">
+
+    <section class="set-group">
+      <h3>Colour scheme</h3>
+      <div class="seg" role="radiogroup" aria-label="Colour scheme" id="theme-group">
+        <button type="button" role="radio" aria-checked="false" data-value="light">Light</button>
+        <button type="button" role="radio" aria-checked="true" data-value="auto">System</button>
+        <button type="button" role="radio" aria-checked="false" data-value="dark">Dark</button>
+      </div>
+    </section>
+
+    <section class="set-group">
+      <h3>The store</h3>
+      <dl class="facts" id="set-store"></dl>
+      <p class="note" id="set-store-note"></p>
+    </section>
+
+    <section class="set-group">
+      <h3>The model</h3>
+      <dl class="facts" id="set-model"></dl>
+      <p class="note alert" id="set-model-note" hidden></p>
+    </section>
+
+    <section class="set-group">
+      <h3>Retrieval</h3>
+      <dl class="facts" id="set-retrieval"></dl>
+      <p class="note">These thresholds are settings on the server, measured against the
+        embedding model. Change them in <code>.env</code>, not here &mdash; and changing
+        <code>EMBED_MODEL</code> means measuring them again.</p>
+    </section>
+
+    <section class="set-group">
+      <h3>Saved fixes</h3>
+      <p class="note" id="set-fixes-note">A fix you write is saved as pending and joins the
+        store only once it is approved.</p>
+      <h4>Waiting for approval</h4>
+      <ul class="queue" id="pending-list"><li class="empty">Checking&hellip;</li></ul>
+      <h4>In the store</h4>
+      <ul class="queue approved" id="approved-list"><li class="empty">Checking&hellip;</li></ul>
+    </section>
+
+    <section class="set-group">
+      <h3>About</h3>
+      <p class="note">biobot answers only from the past papers and mark schemes you have
+        indexed, and says so when they do not cover a question. Everything runs on this
+        machine; nothing is sent anywhere.</p>
+    </section>
+
+  </div>
+</dialog>
+
+<!-- ------------------------------------------------------------ templates -->
+
+<template id="tpl-welcome">
+  <div class="welcome">
+    <div class="notices" data-notices></div>
+
+    <p class="eyebrow">Cambridge AS &middot; Biology 9700 &middot; Chemistry 9701 &middot; Physics 9702</p>
+    <h2>Ask a past paper a question.</h2>
+    <p class="lede">
+      Every answer is built from the question papers and mark schemes you have
+      indexed, and cites the paper each point came from. When the papers do not
+      cover a question, biobot says so instead of inventing a mark scheme.
+    </p>
+
+    <section class="key-block">
+      <h3>How each answer is graded</h3>
+      <p class="key-note">The grade is decided before a single word is written, and no prompt can relax it.</p>
+      <dl class="grade-key">
+        <div class="row strong">
+          <dt><span class="shape" aria-hidden="true"></span>close match</dt>
+          <dd>Answers in the mark scheme's own words, and cites it.</dd>
+        </div>
+        <div class="row weak">
+          <dt><span class="shape" aria-hidden="true"></span>loose match</dt>
+          <dd>Answers only the part the papers cover, and says the match is partial.</dd>
+        </div>
+        <div class="row none">
+          <dt><span class="shape" aria-hidden="true"></span>no match</dt>
+          <dd>Says the papers do not cover it, and sends no sources at all.</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="examples-block">
+      <h3>Try one from <span data-corpus>biology</span></h3>
+      <ul class="examples" data-examples></ul>
+    </section>
+  </div>
+</template>
+
+<template id="tpl-answer">
+  <article class="msg assistant">
+    <div class="who">
+      <span class="badge"></span>
+      <span class="tag correction" hidden>used a saved fix</span>
+    </div>
+
+    <div class="verdict" hidden>
+      <div class="scale" aria-hidden="true">
+        <span class="zone z-none"></span>
+        <span class="zone z-weak"></span>
+        <span class="zone z-strong"></span>
+        <span class="tick t-weak"></span>
+        <span class="tick t-strong"></span>
+        <span class="dot"></span>
+      </div>
+      <p class="vnote"></p>
+    </div>
+
+    <div class="body md"></div>
+    <p class="computed" hidden></p>
+    <div class="stream-note" hidden></div>
+
+    <footer class="tools">
+      <div class="cites"></div>
+      <div class="acts">
+        <button type="button" class="icon act copy" aria-label="Copy this answer" title="Copy this answer">
+          <svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" aria-hidden="true"><rect x="5.5" y="5.5" width="8" height="8" rx="1.5"/><path d="M10.5 5.5v-2a1.5 1.5 0 0 0-1.5-1.5H4A1.5 1.5 0 0 0 2.5 3.5V9A1.5 1.5 0 0 0 4 10.5h1.5"/></svg>
+        </button>
+        <button type="button" class="icon thumb up" aria-label="This answer was helpful" aria-pressed="false">
+          <svg viewBox="0 0 16 16" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M2.5 7.2h3.5v5.8H2.5z"/><path d="M6 7.2 8.6 1.9c.2-.4.8-.5 1.1-.1.3.4.3.9.1 1.3L9.6 5.5h3.2c.8 0 1.4.7 1.3 1.5l-.9 4.4c-.1.9-.7 1.6-1.5 1.6H6z"/></svg>
+        </button>
+        <button type="button" class="icon thumb down" aria-label="This answer was wrong" aria-pressed="false">
+          <svg viewBox="0 0 16 16" width="15" height="15" fill="currentColor" aria-hidden="true"><g transform="matrix(1 0 0 -1 0 16)"><path d="M2.5 7.2h3.5v5.8H2.5z"/><path d="M6 7.2 8.6 1.9c.2-.4.8-.5 1.1-.1.3.4.3.9.1 1.3L9.6 5.5h3.2c.8 0 1.4.7 1.3 1.5l-.9 4.4c-.1.9-.7 1.6-1.5 1.6H6z"/></g></svg>
+        </button>
+        <button type="button" class="link fix">Fix this answer</button>
+      </div>
+      <form class="fixer" hidden>
+        <label class="sr" for="fix-text">What it should have said</label>
+        <textarea id="fix-text" rows="3" maxlength="8000" placeholder="What should the answer have said? Use the mark scheme's wording."></textarea>
+        <div class="row">
+          <button type="submit" class="btn">Save the fix</button>
+          <button type="button" class="link cancel">Cancel</button>
+        </div>
+        <p class="note" role="status"></p>
+      </form>
+    </footer>
+  </article>
+</template>
+
+<template id="tpl-user">
+  <article class="msg user">
+    <div class="who">You</div>
+    <div class="body"></div>
+  </article>
+</template>
+
+<script src="/static/vendor/marked.min.js"></script>
+<script src="/static/vendor/purify.min.js"></script>
+<script src="/static/vendor/highlight.min.js"></script>
+<script src="/static/vendor/katex/katex.min.js"></script>
+<script src="/static/vendor/katex/auto-render.min.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>

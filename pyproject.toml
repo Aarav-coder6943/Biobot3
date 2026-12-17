@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "biobot"
+dynamic = ["version"]              # single source: biobot.__version__
+description = "Local RAG tutor for Cambridge AS Biology, Chemistry and Physics, grounded in past papers and mark schemes"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    # PDF parsing
+    "PyMuPDF~=1.26.7",
+    # Vector store
+    "chromadb~=1.5.9",
+    # Embeddings (local)
+    "sentence-transformers~=5.2.0",
+    # LLM (local via Ollama)
+    "langchain-core~=1.6.3",
+    "langchain-ollama~=1.1.0",
+    # Config
+    "python-dotenv~=1.2.2",
+    # Web API and chat/feedback database (new in v3)
+    "fastapi>=0.115",
+    "uvicorn>=0.30",
+    "sqlalchemy>=2.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8",
+    "httpx>=0.27",    # FastAPI's TestClient needs it
+    "reportlab>=4",   # only for regenerating the synthetic fixtures
+]
+openai = ["langchain-openai~=1.6.2"]
+
+[project.scripts]
+biobot = "biobot.cli:main"
+
+[tool.setuptools.dynamic]
+version = {attr = "biobot.__version__"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+biobot = ["tutor/prompts/*.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "tests"]
+addopts = "-ra"

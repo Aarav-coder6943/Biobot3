@@ -1,0 +1,591 @@
+{
+  "paper_id": "9700_dt_written_03",
+  "synthetic": true,
+  "subject": "biology",
+  "syllabus": "9700",
+  "paper_type": "written",
+  "set": 3,
+  "sections": [
+    "2",
+    "6.1",
+    "8.1",
+    "8.2",
+    "8.3",
+    "8.5",
+    "10.1",
+    "11.1",
+    "11.2",
+    "11.3"
+  ],
+  "question_paper": {
+    "file": "9700_dt_written_03_qp.pdf",
+    "page_count": 5,
+    "total_marks": 32,
+    "questions": [
+      {
+        "number": 1,
+        "stem": "Amino acids are the monomers of proteins.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "1(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State the three groups, other than hydrogen, that are bonded to the central carbon atom of an amino acid.",
+            "marks": 3,
+            "command_word": "State",
+            "stem_chain": [
+              "Amino acids are the monomers of proteins."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          },
+          {
+            "id": "1(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "State what makes one amino acid different from another.",
+            "marks": 1,
+            "command_word": "State",
+            "stem_chain": [
+              "Amino acids are the monomers of proteins."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 2,
+        "section": "2",
+        "topic": "Biological molecules: amino acids, peptide bond, protein structure",
+        "gap": "four groups on the central carbon"
+      },
+      {
+        "number": 2,
+        "stem": "DNA helicase acts at the start of replication.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "2(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State the role of DNA helicase.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "DNA helicase acts at the start of replication."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          },
+          {
+            "id": "2(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Explain why both DNA strands can act as templates.",
+            "marks": 1,
+            "command_word": "Explain",
+            "stem_chain": [
+              "DNA helicase acts at the start of replication."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 2,
+        "section": "6.1",
+        "topic": "DNA replication",
+        "gap": "helicase"
+      },
+      {
+        "number": 3,
+        "stem": "Fig. 3.1 shows oxygen dissociation curves for haemoglobin at a normal carbon dioxide concentration (B) and at a high carbon dioxide concentration (C).",
+        "total_marks": 5,
+        "items": [
+          {
+            "id": "3(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State the percentage saturation of haemoglobin at 5.0 kPa for curve B.",
+            "marks": 1,
+            "command_word": "State",
+            "stem_chain": [
+              "Fig. 3.1 shows oxygen dissociation curves for haemoglobin at a normal carbon dioxide concentration (B) and at a high carbon dioxide concentration (C)."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ %",
+            "start_page": 3,
+            "end_page": 3
+          },
+          {
+            "id": "3(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "State the percentage saturation of haemoglobin at 5.0 kPa for curve C.",
+            "marks": 1,
+            "command_word": "State",
+            "stem_chain": [
+              "Fig. 3.1 shows oxygen dissociation curves for haemoglobin at a normal carbon dioxide concentration (B) and at a high carbon dioxide concentration (C)."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ %",
+            "start_page": 3,
+            "end_page": 3
+          },
+          {
+            "id": "3(c)",
+            "label_path": [
+              "c"
+            ],
+            "text": "Explain why curve C lies to the right of curve B.",
+            "marks": 3,
+            "command_word": "Explain",
+            "stem_chain": [
+              "Fig. 3.1 shows oxygen dissociation curves for haemoglobin at a normal carbon dioxide concentration (B) and at a high carbon dioxide concentration (C)."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          }
+        ],
+        "figure": {
+          "label": "Fig. 3.1",
+          "kind": "vector",
+          "page": 3
+        },
+        "start_page": 3,
+        "end_page": 3,
+        "section": "8.1",
+        "topic": "Haemoglobin and oxygen transport",
+        "gap": "reading the curves; Bohr effect"
+      },
+      {
+        "number": 4,
+        "stem": "Hydrogencarbonate ions leave red blood cells.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "4(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Describe the chloride shift.",
+            "marks": 3,
+            "command_word": "Describe",
+            "stem_chain": [
+              "Hydrogencarbonate ions leave red blood cells."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 4
+          }
+        ],
+        "figure": null,
+        "start_page": 3,
+        "end_page": 4,
+        "section": "8.2",
+        "topic": "Carbon dioxide transport and the chloride shift",
+        "gap": "chloride shift"
+      },
+      {
+        "number": 5,
+        "stem": "Atrioventricular valves lie between the atria and the ventricles.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "5(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State the function of the atrioventricular valves.",
+            "marks": 1,
+            "command_word": "State",
+            "stem_chain": [
+              "Atrioventricular valves lie between the atria and the ventricles."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          },
+          {
+            "id": "5(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Explain how the valves are prevented from turning inside out.",
+            "marks": 2,
+            "command_word": "Explain",
+            "stem_chain": [
+              "Atrioventricular valves lie between the atria and the ventricles."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          }
+        ],
+        "figure": null,
+        "start_page": 4,
+        "end_page": 4,
+        "section": "8.3",
+        "topic": "Structure of the heart and blood vessels",
+        "gap": "atrioventricular valves"
+      },
+      {
+        "number": 6,
+        "stem": "The sinoatrial node controls the heartbeat.",
+        "total_marks": 2,
+        "items": [
+          {
+            "id": "6(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State where the sinoatrial node is found and describe its role.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "The sinoatrial node controls the heartbeat."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          }
+        ],
+        "figure": null,
+        "start_page": 4,
+        "end_page": 4,
+        "section": "8.5",
+        "topic": "Control of the heartbeat",
+        "gap": "SAN"
+      },
+      {
+        "number": 7,
+        "stem": "Malaria remains difficult to eradicate.",
+        "total_marks": 2,
+        "items": [
+          {
+            "id": "7(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Suggest two reasons.",
+            "marks": 2,
+            "command_word": "Suggest",
+            "stem_chain": [
+              "Malaria remains difficult to eradicate."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          }
+        ],
+        "figure": null,
+        "start_page": 4,
+        "end_page": 5,
+        "section": "10.1",
+        "topic": "Infectious diseases: malaria and cholera",
+        "gap": "why malaria is hard to control"
+      },
+      {
+        "number": 8,
+        "stem": "A neutrophil destroys a bacterium.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "8(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Describe how the neutrophil destroys the bacterium.",
+            "marks": 4,
+            "command_word": "Describe",
+            "stem_chain": [
+              "A neutrophil destroys a bacterium."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          }
+        ],
+        "figure": null,
+        "start_page": 5,
+        "end_page": 5,
+        "section": "11.1",
+        "topic": "Phagocytes and the non-specific response",
+        "gap": "phagocytosis"
+      },
+      {
+        "number": 9,
+        "stem": "An antibody is a Y-shaped protein.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "9(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Describe the structure of an antibody.",
+            "marks": 3,
+            "command_word": "Describe",
+            "stem_chain": [
+              "An antibody is a Y-shaped protein."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          }
+        ],
+        "figure": null,
+        "start_page": 5,
+        "end_page": 5,
+        "section": "11.2",
+        "topic": "Lymphocytes and antibodies",
+        "gap": "antibody structure"
+      },
+      {
+        "number": 10,
+        "stem": "A child is given a vaccine.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "10(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Explain how vaccination provides long-term immunity.",
+            "marks": 3,
+            "command_word": "Explain",
+            "stem_chain": [
+              "A child is given a vaccine."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          }
+        ],
+        "figure": null,
+        "start_page": 5,
+        "end_page": 5,
+        "section": "11.3",
+        "topic": "Types of immunity, vaccination and herd immunity",
+        "gap": "vaccination"
+      }
+    ]
+  },
+  "mark_scheme": {
+    "file": "9700_dt_written_03_ms.pdf",
+    "page_count": 2,
+    "format": "bio_semicolon",
+    "columns": [
+      "Question",
+      "Answer",
+      "Marks"
+    ],
+    "total_marks": 32,
+    "rows": [
+      {
+        "id": "1(a)",
+        "marks": 3,
+        "answer_lines": [
+          "amine / amino group ;",
+          "carboxyl group ;",
+          "R group / variable side chain ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "1(b)",
+        "marks": 1,
+        "answer_lines": [
+          "the R group ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "2(a)",
+        "marks": 2,
+        "answer_lines": [
+          "breaks the hydrogen bonds between bases ;",
+          "unwinds the double helix, exposing the template strands ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "2(b)",
+        "marks": 1,
+        "answer_lines": [
+          "each strand has bases exposed that can pair with complementary free nucleotides ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "3(a)",
+        "marks": 1,
+        "answer_lines": [
+          "72 (allow 70–74) ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "3(b)",
+        "marks": 1,
+        "answer_lines": [
+          "50 (allow 48–52) ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "3(c)",
+        "marks": 3,
+        "answer_lines": [
+          "Bohr effect ;",
+          "high carbon dioxide / low pH lowers the affinity of haemoglobin for oxygen ;",
+          "so more oxygen is released in respiring tissues ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "4(a)",
+        "marks": 3,
+        "answer_lines": [
+          "hydrogencarbonate ions diffuse out of the red blood cell into the plasma ;",
+          "chloride ions diffuse into the red blood cell ;",
+          "to maintain electrical balance ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "5(a)",
+        "marks": 1,
+        "answer_lines": [
+          "prevent backflow of blood from the ventricles into the atria ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "5(b)",
+        "marks": 2,
+        "answer_lines": [
+          "tendinous cords (heart strings) attached to the valves ;",
+          "are attached to papillary muscles on the ventricle wall ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "6(a)",
+        "marks": 2,
+        "answer_lines": [
+          "in the wall of the right atrium ;",
+          "initiates a wave of excitation that spreads over the atria causing them to contract ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "7(a)",
+        "marks": 2,
+        "answer_lines": [
+          "any two from:",
+          "Plasmodium evolves resistance to antimalarial drugs ;",
+          "mosquitoes evolve resistance to insecticides ;",
+          "Plasmodium changes its antigens ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "8(a)",
+        "marks": 4,
+        "answer_lines": [
+          "moves towards the bacterium by chemotaxis ;",
+          "binds to the bacterium using receptors ;",
+          "engulfs it forming a phagocytic vacuole ;",
+          "lysosomes fuse with the vacuole and enzymes digest the bacterium ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "9(a)",
+        "marks": 3,
+        "answer_lines": [
+          "four polypeptides: two heavy and two light chains ;",
+          "joined by disulfide bonds ;",
+          "variable regions form antigen-binding sites complementary to the antigen ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "10(a)",
+        "marks": 3,
+        "answer_lines": [
+          "the vaccine contains antigens from the pathogen ;",
+          "B cells make plasma cells and memory cells (primary response) ;",
+          "memory cells give a faster and larger response on later exposure ;"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      }
+    ]
+  },
+  "noise_strings": [
+    "SYNTHETIC FIXTURE - not a Cambridge paper",
+    "9700 doubt-topic bank - written 03",
+    "[Turn over",
+    "<page number>",
+    "[Total: n]",
+    "answer = ........"
+  ]
+}

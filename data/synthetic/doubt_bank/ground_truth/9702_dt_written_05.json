@@ -1,0 +1,718 @@
+{
+  "paper_id": "9702_dt_written_05",
+  "synthetic": true,
+  "subject": "physics",
+  "syllabus": "9702",
+  "paper_type": "written",
+  "set": 5,
+  "sections": [
+    "1.1–1.3",
+    "3.1",
+    "3.3",
+    "4.1–4.2",
+    "5.1–5.2",
+    "6.1–6.2",
+    "8.1–8.4",
+    "9.1–9.3",
+    "10.1–10.3",
+    "11.1–11.2"
+  ],
+  "question_paper": {
+    "file": "9702_dt_written_05_qp.pdf",
+    "page_count": 5,
+    "total_marks": 36,
+    "questions": [
+      {
+        "number": 1,
+        "stem": "Two forces of 6.0 N and 8.0 N act at right angles on the same point.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "1(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the magnitude and direction of the resultant force. State the direction relative to the 8.0 N force.",
+            "marks": 3,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "Two forces of 6.0 N and 8.0 N act at right angles on the same point."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          },
+          {
+            "id": "1(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "State the difference between a scalar and a vector quantity.",
+            "marks": 1,
+            "command_word": "State",
+            "stem_chain": [
+              "Two forces of 6.0 N and 8.0 N act at right angles on the same point."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 2,
+        "section": "1.1–1.3",
+        "topic": "Physical quantities, units, errors and uncertainties",
+        "gap": "scalars vs vectors; vector addition"
+      },
+      {
+        "number": 2,
+        "stem": "A book rests on a horizontal table.",
+        "total_marks": 2,
+        "items": [
+          {
+            "id": "2(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State the Newton's third law pair of the weight of the book.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "A book rests on a horizontal table."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 2,
+        "section": "3.1",
+        "topic": "Dynamics: Newton's laws, connected bodies, lifts",
+        "gap": "Newton's third law pairs (forces on different bodies)"
+      },
+      {
+        "number": 3,
+        "stem": "A rifle of mass 4.0 kg fires a bullet of mass 0.020 kg at 300 m s⁻¹. The rifle is brought to rest against the shoulder in 0.10 s.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "3(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the recoil speed of the rifle.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A rifle of mass 4.0 kg fires a bullet of mass 0.020 kg at 300 m s⁻¹. The rifle is brought to rest against the shoulder in 0.10 s."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ m s⁻¹",
+            "start_page": 2,
+            "end_page": 2
+          },
+          {
+            "id": "3(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Calculate the average force on the shoulder.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A rifle of mass 4.0 kg fires a bullet of mass 0.020 kg at 300 m s⁻¹. The rifle is brought to rest against the shoulder in 0.10 s."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ N",
+            "start_page": 2,
+            "end_page": 2
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 2,
+        "section": "3.3",
+        "topic": "Momentum",
+        "gap": "whose momentum change is being found"
+      },
+      {
+        "number": 4,
+        "stem": "A uniform plank of length 4.0 m and weight 80 N rests on supports at its ends. A load of 40 N is placed 1.0 m from the left-hand end.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "4(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the force from each support.",
+            "marks": 3,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A uniform plank of length 4.0 m and weight 80 N rests on supports at its ends. A load of 40 N is placed 1.0 m from the left-hand end."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ N",
+            "start_page": 3,
+            "end_page": 3
+          }
+        ],
+        "figure": null,
+        "start_page": 3,
+        "end_page": 3,
+        "section": "4.1–4.2",
+        "topic": "Turning effects of forces; equilibrium",
+        "gap": "equilibrium: two conditions"
+      },
+      {
+        "number": 5,
+        "stem": "A car has kinetic energy 250 kJ at a speed of 15 m s⁻¹.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "5(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the speed of the car when its kinetic energy is 1.0 MJ.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A car has kinetic energy 250 kJ at a speed of 15 m s⁻¹."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ m s⁻¹",
+            "start_page": 3,
+            "end_page": 3
+          },
+          {
+            "id": "5(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "A skydiver at terminal velocity has balanced forces. Explain why this does not mean that the speed is zero.",
+            "marks": 2,
+            "command_word": "Explain",
+            "stem_chain": [
+              "A car has kinetic energy 250 kJ at a speed of 15 m s⁻¹."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          }
+        ],
+        "figure": null,
+        "start_page": 3,
+        "end_page": 3,
+        "section": "5.1–5.2",
+        "topic": "Work, energy, power",
+        "gap": "KE ∝ v² (square-root rule); forces balanced ≠ speed zero"
+      },
+      {
+        "number": 6,
+        "stem": "A steel wire of original length 1.5 m is under a stress of 1.0 × 10⁸ Pa. The Young modulus of steel is 2.0 × 10¹¹ Pa.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "6(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the strain.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A steel wire of original length 1.5 m is under a stress of 1.0 × 10⁸ Pa. The Young modulus of steel is 2.0 × 10¹¹ Pa."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          },
+          {
+            "id": "6(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Calculate the extension of the wire.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A steel wire of original length 1.5 m is under a stress of 1.0 × 10⁸ Pa. The Young modulus of steel is 2.0 × 10¹¹ Pa."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ m",
+            "start_page": 3,
+            "end_page": 3
+          }
+        ],
+        "figure": null,
+        "start_page": 3,
+        "end_page": 3,
+        "section": "6.1–6.2",
+        "topic": "Deformation of solids",
+        "gap": "chain: stress → strain → extension"
+      },
+      {
+        "number": 7,
+        "stem": "Two torches placed side by side do not produce an interference pattern on a wall.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "7(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State what is meant by coherent sources.",
+            "marks": 1,
+            "command_word": "State",
+            "stem_chain": [
+              "Two torches placed side by side do not produce an interference pattern on a wall."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          },
+          {
+            "id": "7(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Explain why the torches do not produce an observable interference pattern.",
+            "marks": 2,
+            "command_word": "Explain",
+            "stem_chain": [
+              "Two torches placed side by side do not produce an interference pattern on a wall."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          }
+        ],
+        "figure": null,
+        "start_page": 4,
+        "end_page": 4,
+        "section": "8.1–8.4",
+        "topic": "Superposition",
+        "gap": "coherence is a constant phase difference"
+      },
+      {
+        "number": 8,
+        "stem": "A copper wire of length 5.0 m and diameter 0.80 mm has resistivity 1.7 × 10⁻⁸ Ω m.",
+        "total_marks": 2,
+        "items": [
+          {
+            "id": "8(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the resistance of the wire.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A copper wire of length 5.0 m and diameter 0.80 mm has resistivity 1.7 × 10⁻⁸ Ω m."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ Ω",
+            "start_page": 4,
+            "end_page": 4
+          }
+        ],
+        "figure": null,
+        "start_page": 4,
+        "end_page": 4,
+        "section": "9.1–9.3",
+        "topic": "Current electricity",
+        "gap": "R = ρL/A with the area from a diameter"
+      },
+      {
+        "number": 9,
+        "stem": "A cell of e.m.f. 1.5 V is connected to a resistor of resistance 4.0 Ω. The potential difference across the resistor is 1.2 V.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "9(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Define electromotive force (e.m.f.).",
+            "marks": 2,
+            "command_word": "Define",
+            "stem_chain": [
+              "A cell of e.m.f. 1.5 V is connected to a resistor of resistance 4.0 Ω. The potential difference across the resistor is 1.2 V."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          },
+          {
+            "id": "9(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Calculate the internal resistance of the cell.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A cell of e.m.f. 1.5 V is connected to a resistor of resistance 4.0 Ω. The potential difference across the resistor is 1.2 V."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ Ω",
+            "start_page": 4,
+            "end_page": 4
+          }
+        ],
+        "figure": null,
+        "start_page": 4,
+        "end_page": 4,
+        "section": "10.1–10.3",
+        "topic": "D.C. circuits",
+        "gap": "e.m.f. definition; internal resistance with the current first"
+      },
+      {
+        "number": 10,
+        "stem": "A proton consists of two up quarks and one down quark. An up quark has charge +2/3 e and a down quark has charge −1/3 e.",
+        "total_marks": 6,
+        "items": [
+          {
+            "id": "10(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Show that the charge of the proton is +1 e.",
+            "marks": 2,
+            "command_word": "Show",
+            "stem_chain": [
+              "A proton consists of two up quarks and one down quark. An up quark has charge +2/3 e and a down quark has charge −1/3 e."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          },
+          {
+            "id": "10(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Determine the quark composition of a neutron.",
+            "marks": 2,
+            "command_word": "Determine",
+            "stem_chain": [
+              "A proton consists of two up quarks and one down quark. An up quark has charge +2/3 e and a down quark has charge −1/3 e."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          },
+          {
+            "id": "10(c)",
+            "label_path": [
+              "c"
+            ],
+            "text": "State whether a proton is a baryon or a meson. Justify your answer.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "A proton consists of two up quarks and one down quark. An up quark has charge +2/3 e and a down quark has charge −1/3 e."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          }
+        ],
+        "figure": null,
+        "start_page": 4,
+        "end_page": 5,
+        "section": "11.1–11.2",
+        "topic": "Particle and nuclear physics",
+        "gap": "quark composition, charge sums with signs, hadron classification"
+      }
+    ]
+  },
+  "mark_scheme": {
+    "file": "9702_dt_written_05_ms.pdf",
+    "page_count": 2,
+    "format": "phys_marks_codes",
+    "columns": [
+      "Question",
+      "Answer",
+      "Marks"
+    ],
+    "total_marks": 36,
+    "rows": [
+      {
+        "id": "1(a)",
+        "marks": 3,
+        "answer_lines": [
+          "R² = 6.0² + 8.0²",
+          "R = 10.0 N",
+          "θ = tan⁻¹(6.0 / 8.0) = 37° to the 8.0 N force"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "1(b)",
+        "marks": 1,
+        "answer_lines": [
+          "a vector has magnitude and direction; a scalar has magnitude only"
+        ],
+        "mark_codes": [
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "2(a)",
+        "marks": 2,
+        "answer_lines": [
+          "the (gravitational) force of the book on the Earth",
+          "equal in magnitude, opposite in direction and of the same type"
+        ],
+        "mark_codes": [
+          "B1",
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "3(a)",
+        "marks": 2,
+        "answer_lines": [
+          "0 = 0.020 × 300 − 4.0 v",
+          "v = 1.5 m s⁻¹"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "3(b)",
+        "marks": 2,
+        "answer_lines": [
+          "F = Δp / Δt = 4.0 × 1.5 / 0.10",
+          "F = 60 N"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "4(a)",
+        "marks": 3,
+        "answer_lines": [
+          "moments about the left end: R × 4.0 = 80 × 2.0 + 40 × 1.0",
+          "right support = 50 N",
+          "left support = 120 − 50 = 70 N"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "5(a)",
+        "marks": 2,
+        "answer_lines": [
+          "KE ∝ v², energy × 4 so speed × 2",
+          "v = 30 m s⁻¹"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "5(b)",
+        "marks": 2,
+        "answer_lines": [
+          "balanced forces give zero resultant force so zero acceleration",
+          "the velocity is constant (not zero)"
+        ],
+        "mark_codes": [
+          "B1",
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "6(a)",
+        "marks": 2,
+        "answer_lines": [
+          "strain = stress / E = 1.0 × 10⁸ / 2.0 × 10¹¹",
+          "strain = 5.0 × 10⁻⁴"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "6(b)",
+        "marks": 2,
+        "answer_lines": [
+          "extension = strain × original length = 5.0 × 10⁻⁴ × 1.5",
+          "extension = 7.5 × 10⁻⁴ m"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "7(a)",
+        "marks": 1,
+        "answer_lines": [
+          "sources with a constant phase difference"
+        ],
+        "mark_codes": [
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "7(b)",
+        "marks": 2,
+        "answer_lines": [
+          "the light is emitted in random bursts so the phase difference between the sources changes",
+          "so the sources are not coherent"
+        ],
+        "mark_codes": [
+          "B1",
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "8(a)",
+        "marks": 2,
+        "answer_lines": [
+          "A = π(0.80 × 10⁻³)² / 4 = 5.0 × 10⁻⁷ m²",
+          "R = ρL / A = 0.17 Ω"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "9(a)",
+        "marks": 2,
+        "answer_lines": [
+          "energy transferred from other forms to electrical energy",
+          "per unit charge passing through the source"
+        ],
+        "mark_codes": [
+          "B1",
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "9(b)",
+        "marks": 2,
+        "answer_lines": [
+          "I = V / R = 1.2 / 4.0 = 0.30 A",
+          "r = (E − V) / I = (1.5 − 1.2) / 0.30 = 1.0 Ω"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "10(a)",
+        "marks": 2,
+        "answer_lines": [
+          "(+2/3) + (+2/3) + (−1/3)",
+          "= +1 e"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "10(b)",
+        "marks": 2,
+        "answer_lines": [
+          "udd",
+          "charge (+2/3) + 2 × (−1/3) = 0"
+        ],
+        "mark_codes": [
+          "B1",
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "10(c)",
+        "marks": 2,
+        "answer_lines": [
+          "baryon",
+          "made of three quarks"
+        ],
+        "mark_codes": [
+          "B1",
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      }
+    ]
+  },
+  "noise_strings": [
+    "SYNTHETIC FIXTURE - not a Cambridge paper",
+    "9702 doubt-topic bank - written 05",
+    "[Turn over",
+    "<page number>",
+    "[Total: n]",
+    "answer = ........"
+  ]
+}

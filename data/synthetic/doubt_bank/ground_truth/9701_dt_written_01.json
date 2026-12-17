@@ -1,0 +1,808 @@
+{
+  "paper_id": "9701_dt_written_01",
+  "synthetic": true,
+  "subject": "chemistry",
+  "syllabus": "9701",
+  "paper_type": "written",
+  "set": 1,
+  "sections": [
+    "1.2",
+    "1.3–1.4",
+    "3.x",
+    "5.1–5.2",
+    "6.1",
+    "9.2",
+    "11.x",
+    "13.x",
+    "16.x",
+    "17.x"
+  ],
+  "question_paper": {
+    "file": "9701_dt_written_01_qp.pdf",
+    "page_count": 6,
+    "total_marks": 41,
+    "questions": [
+      {
+        "number": 1,
+        "stem": "Fig. 1.1 shows the mass spectrum of chloroethane, C₂H₅Cl. There are peaks at m/z 64 and 66.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "1(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State the ratio of the heights of the peaks at m/z 64 and m/z 66 and explain it.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "Fig. 1.1 shows the mass spectrum of chloroethane, C₂H₅Cl. There are peaks at m/z 64 and 66."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          },
+          {
+            "id": "1(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Identify the species responsible for the peak at m/z 66.",
+            "marks": 1,
+            "command_word": "Identify",
+            "stem_chain": [
+              "Fig. 1.1 shows the mass spectrum of chloroethane, C₂H₅Cl. There are peaks at m/z 64 and 66."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          }
+        ],
+        "figure": {
+          "label": "Fig. 1.1",
+          "kind": "vector",
+          "page": 2
+        },
+        "start_page": 2,
+        "end_page": 2,
+        "section": "1.2",
+        "topic": "Mass spectra and isotopes",
+        "gap": "M and M+2 for one Cl; M+2 is the isotope, not a fragment"
+      },
+      {
+        "number": 2,
+        "stem": "The first ionisation energies of Period 3 elements increase in general but are lower for Al than Mg and for S than P.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "2(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Explain the general increase in first ionisation energy across Period 3.",
+            "marks": 2,
+            "command_word": "Explain",
+            "stem_chain": [
+              "The first ionisation energies of Period 3 elements increase in general but are lower for Al than Mg and for S than P."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          },
+          {
+            "id": "2(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Explain why the first ionisation energy of sulfur is lower than that of phosphorus.",
+            "marks": 2,
+            "command_word": "Explain",
+            "stem_chain": [
+              "The first ionisation energies of Period 3 elements increase in general but are lower for Al than Mg and for S than P."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 3
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 3,
+        "section": "1.3–1.4",
+        "topic": "Electron configuration and ionisation energy",
+        "gap": "trends and the two dips explained"
+      },
+      {
+        "number": 3,
+        "stem": "Ammonia reacts with H⁺ to form the ammonium ion, NH₄⁺. Sulfur forms SF₆.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "3(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State what is meant by a dative covalent bond.",
+            "marks": 1,
+            "command_word": "State",
+            "stem_chain": [
+              "Ammonia reacts with H⁺ to form the ammonium ion, NH₄⁺. Sulfur forms SF₆."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          },
+          {
+            "id": "3(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Describe how the dative bond forms in NH₄⁺.",
+            "marks": 2,
+            "command_word": "Describe",
+            "stem_chain": [
+              "Ammonia reacts with H⁺ to form the ammonium ion, NH₄⁺. Sulfur forms SF₆."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          },
+          {
+            "id": "3(c)",
+            "label_path": [
+              "c"
+            ],
+            "text": "State the number of bonding pairs and lone pairs on sulfur in SF₆.",
+            "marks": 1,
+            "command_word": "State",
+            "stem_chain": [
+              "Ammonia reacts with H⁺ to form the ammonium ion, NH₄⁺. Sulfur forms SF₆."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          }
+        ],
+        "figure": null,
+        "start_page": 3,
+        "end_page": 3,
+        "section": "3.x",
+        "topic": "Chemical bonding",
+        "gap": "dative bonds; expanded octets"
+      },
+      {
+        "number": 4,
+        "stem": "Excess zinc powder is added to 50.0 cm³ of 1.00 mol dm⁻³ copper(II) sulfate solution. The temperature rises by 10.0 K. [density 1.00 g cm⁻³]",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "4(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the heat energy released.",
+            "marks": 1,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "Excess zinc powder is added to 50.0 cm³ of 1.00 mol dm⁻³ copper(II) sulfate solution. The temperature rises by 10.0 K. [density 1.00 g cm⁻³]"
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ J",
+            "start_page": 3,
+            "end_page": 3
+          },
+          {
+            "id": "4(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Calculate the enthalpy change for the reaction, in kJ mol⁻¹, including its sign.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "Excess zinc powder is added to 50.0 cm³ of 1.00 mol dm⁻³ copper(II) sulfate solution. The temperature rises by 10.0 K. [density 1.00 g cm⁻³]"
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ kJ mol⁻¹",
+            "start_page": 3,
+            "end_page": 3
+          }
+        ],
+        "figure": null,
+        "start_page": 3,
+        "end_page": 3,
+        "section": "5.1–5.2",
+        "topic": "Chemical energetics",
+        "gap": "calorimetry: joules, moles of the limiting reagent, sign, kJ mol⁻¹"
+      },
+      {
+        "number": 5,
+        "stem": "Manganate(VII) ions oxidise iron(II) ions: MnO₄⁻ + 8H⁺ + 5Fe²⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "5(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State the oxidation number of manganese in MnO₄⁻ and in Mn²⁺.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "Manganate(VII) ions oxidise iron(II) ions: MnO₄⁻ + 8H⁺ + 5Fe²⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O"
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 4
+          },
+          {
+            "id": "5(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Identify the oxidising agent and the reducing agent. Explain your answer.",
+            "marks": 2,
+            "command_word": "Identify",
+            "stem_chain": [
+              "Manganate(VII) ions oxidise iron(II) ions: MnO₄⁻ + 8H⁺ + 5Fe²⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O"
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          }
+        ],
+        "figure": null,
+        "start_page": 3,
+        "end_page": 4,
+        "section": "6.1",
+        "topic": "Redox",
+        "gap": "oxidation numbers; agent is a reactant"
+      },
+      {
+        "number": 6,
+        "stem": "Aluminium oxide is amphoteric.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "6(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State what is meant by amphoteric.",
+            "marks": 1,
+            "command_word": "State",
+            "stem_chain": [
+              "Aluminium oxide is amphoteric."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          },
+          {
+            "id": "6(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Write equations for the reaction of Al₂O₃ with hydrochloric acid and with excess NaOH(aq).",
+            "marks": 2,
+            "command_word": "Write",
+            "stem_chain": [
+              "Aluminium oxide is amphoteric."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          },
+          {
+            "id": "6(c)",
+            "label_path": [
+              "c"
+            ],
+            "text": "Silicon(IV) oxide does not dissolve in water. State how its acidic nature is shown.",
+            "marks": 1,
+            "command_word": "State",
+            "stem_chain": [
+              "Aluminium oxide is amphoteric."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          }
+        ],
+        "figure": null,
+        "start_page": 4,
+        "end_page": 4,
+        "section": "9.2",
+        "topic": "Period 3",
+        "gap": "Al₂O₃ amphoteric; SiO₂ insoluble but acidic"
+      },
+      {
+        "number": 7,
+        "stem": "Solid sodium chloride and solid sodium bromide are each warmed with concentrated sulfuric acid.",
+        "total_marks": 5,
+        "items": [
+          {
+            "id": "7(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Write the equation for the reaction with sodium chloride and state what is observed.",
+            "marks": 2,
+            "command_word": "Write",
+            "stem_chain": [
+              "Solid sodium chloride and solid sodium bromide are each warmed with concentrated sulfuric acid."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          },
+          {
+            "id": "7(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Describe and explain the reaction with sodium bromide.",
+            "marks": 3,
+            "command_word": "Describe",
+            "stem_chain": [
+              "Solid sodium chloride and solid sodium bromide are each warmed with concentrated sulfuric acid."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 5
+          }
+        ],
+        "figure": null,
+        "start_page": 4,
+        "end_page": 5,
+        "section": "11.x",
+        "topic": "Group 17",
+        "gap": "solid halide + concentrated H₂SO₄: NaHSO₄ never Na₂SO₄"
+      },
+      {
+        "number": 8,
+        "stem": "Organic reactions involve nucleophiles and electrophiles.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "8(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Define nucleophile and electrophile.",
+            "marks": 2,
+            "command_word": "Define",
+            "stem_chain": [
+              "Organic reactions involve nucleophiles and electrophiles."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          },
+          {
+            "id": "8(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Describe how a π bond is formed in ethene.",
+            "marks": 2,
+            "command_word": "Describe",
+            "stem_chain": [
+              "Organic reactions involve nucleophiles and electrophiles."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          }
+        ],
+        "figure": null,
+        "start_page": 5,
+        "end_page": 5,
+        "section": "13.x",
+        "topic": "Introduction to organic chemistry",
+        "gap": "nucleophile = donor; electrophile = acceptor; σ and π bonds"
+      },
+      {
+        "number": 9,
+        "stem": "Bromoethane reacts with aqueous sodium hydroxide.",
+        "total_marks": 5,
+        "items": [
+          {
+            "id": "9(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Describe the mechanism of the reaction.",
+            "marks": 3,
+            "command_word": "Describe",
+            "stem_chain": [
+              "Bromoethane reacts with aqueous sodium hydroxide."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          },
+          {
+            "id": "9(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "State why a tertiary halogenoalkane reacts by SN1.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "Bromoethane reacts with aqueous sodium hydroxide."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          }
+        ],
+        "figure": null,
+        "start_page": 5,
+        "end_page": 6,
+        "section": "16.x",
+        "topic": "Halogenoalkanes",
+        "gap": "SN2 one-step bimolecular; SN1 via a carbocation"
+      },
+      {
+        "number": 10,
+        "stem": "Alcohols undergo a number of reactions.",
+        "total_marks": 5,
+        "items": [
+          {
+            "id": "10(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State the reagent and conditions for the dehydration of ethanol.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "Alcohols undergo a number of reactions."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 6,
+            "end_page": 6
+          },
+          {
+            "id": "10(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Write the equation for ethane-1,2-diol with excess sodium.",
+            "marks": 1,
+            "command_word": "Write",
+            "stem_chain": [
+              "Alcohols undergo a number of reactions."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 6,
+            "end_page": 6
+          },
+          {
+            "id": "10(c)",
+            "label_path": [
+              "c"
+            ],
+            "text": "Name the ester formed from ethanol and ethanoic acid and state the catalyst.",
+            "marks": 2,
+            "command_word": "Name",
+            "stem_chain": [
+              "Alcohols undergo a number of reactions."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 6,
+            "end_page": 6
+          }
+        ],
+        "figure": null,
+        "start_page": 6,
+        "end_page": 6,
+        "section": "17.x",
+        "topic": "Alcohols",
+        "gap": "dehydration; polyol with sodium; esterification"
+      }
+    ]
+  },
+  "mark_scheme": {
+    "file": "9701_dt_written_01_ms.pdf",
+    "page_count": 3,
+    "format": "chem_guidance",
+    "columns": [
+      "Question",
+      "Answer",
+      "Marks",
+      "Guidance"
+    ],
+    "total_marks": 41,
+    "rows": [
+      {
+        "id": "1(a)",
+        "marks": 2,
+        "answer_lines": [
+          "ratio 3 : 1 ✓",
+          "³⁵Cl and ³⁷Cl occur naturally in the ratio 3 : 1 ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "1(b)",
+        "marks": 1,
+        "answer_lines": [
+          "[C₂H₅³⁷Cl]⁺ ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": [
+          "do not allow a fragment that has gained two H atoms"
+        ],
+        "page": 2
+      },
+      {
+        "id": "2(a)",
+        "marks": 2,
+        "answer_lines": [
+          "nuclear charge increases and shielding is about constant ✓",
+          "so greater attraction of the nucleus for the outer electron ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "2(b)",
+        "marks": 2,
+        "answer_lines": [
+          "in sulfur one 3p orbital contains a pair of electrons ✓",
+          "repulsion between the paired electrons makes one easier to remove ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "3(a)",
+        "marks": 1,
+        "answer_lines": [
+          "a shared pair of electrons in which both electrons come from one atom ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "3(b)",
+        "marks": 2,
+        "answer_lines": [
+          "the nitrogen atom donates its lone pair of electrons ✓",
+          "to the H⁺ ion, which has an empty orbital ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "3(c)",
+        "marks": 1,
+        "answer_lines": [
+          "6 bonding pairs and no lone pairs ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": [
+          "sulfur has an expanded octet"
+        ],
+        "page": 2
+      },
+      {
+        "id": "4(a)",
+        "marks": 1,
+        "answer_lines": [
+          "q = mcΔT = 50.0 × 4.18 × 10.0 = 2090 J ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "4(b)",
+        "marks": 2,
+        "answer_lines": [
+          "n(CuSO₄) = 50.0 × 1.00 ÷ 1000 = 0.0500 mol (limiting reagent) ✓",
+          "ΔH = −2.09 ÷ 0.0500 = −41.8 kJ mol⁻¹ ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": [
+          "sign and units required",
+          "allow ecf from the energy value"
+        ],
+        "page": 2
+      },
+      {
+        "id": "5(a)",
+        "marks": 2,
+        "answer_lines": [
+          "+7 ✓",
+          "+2 ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "5(b)",
+        "marks": 2,
+        "answer_lines": [
+          "oxidising agent is MnO₄⁻ (Mn is reduced from +7 to +2) ✓",
+          "reducing agent is Fe²⁺ (oxidised from +2 to +3) ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "6(a)",
+        "marks": 1,
+        "answer_lines": [
+          "reacts with both acids and bases ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "6(b)",
+        "marks": 2,
+        "answer_lines": [
+          "Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O ✓",
+          "Al₂O₃ + 2NaOH + 3H₂O → 2Na[Al(OH)₄] ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "6(c)",
+        "marks": 1,
+        "answer_lines": [
+          "reacts with hot concentrated NaOH: SiO₂ + 2NaOH → Na₂SiO₃ + H₂O ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "7(a)",
+        "marks": 2,
+        "answer_lines": [
+          "NaCl + H₂SO₄ → NaHSO₄ + HCl ✓",
+          "steamy white fumes (of HCl) ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "7(b)",
+        "marks": 3,
+        "answer_lines": [
+          "NaHSO₄ and HBr form first ✓",
+          "HBr reduces H₂SO₄ (S from +6 to +4): 2HBr + H₂SO₄ → Br₂ + SO₂ + 2H₂O ✓",
+          "orange-brown vapour of bromine and a colourless gas ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "8(a)",
+        "marks": 2,
+        "answer_lines": [
+          "nucleophile: electron-pair donor ✓",
+          "electrophile: electron-pair acceptor ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": [
+          "do not allow ‘attracted to’ alone"
+        ],
+        "page": 3
+      },
+      {
+        "id": "8(b)",
+        "marks": 2,
+        "answer_lines": [
+          "sideways overlap of p orbitals ✓",
+          "above and below the plane of the σ bond ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "9(a)",
+        "marks": 3,
+        "answer_lines": [
+          "lone pair on OH⁻ attacks the δ+ carbon from the side opposite the bromine ✓",
+          "curly arrows from the lone pair to carbon and from the C–Br bond to Br ✓",
+          "one step through a transition state (bimolecular, SN2) ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "9(b)",
+        "marks": 2,
+        "answer_lines": [
+          "it forms a stable tertiary carbocation ✓",
+          "rate depends on [halogenoalkane] only (two steps) ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "10(a)",
+        "marks": 2,
+        "answer_lines": [
+          "concentrated H₂SO₄ (or Al₂O₃) ✓",
+          "heat ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "10(b)",
+        "marks": 1,
+        "answer_lines": [
+          "HOCH₂CH₂OH + 2Na → NaOCH₂CH₂ONa + H₂ ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "10(c)",
+        "marks": 2,
+        "answer_lines": [
+          "ethyl ethanoate ✓",
+          "concentrated H₂SO₄ ✓"
+        ],
+        "mark_codes": null,
+        "guidance_lines": null,
+        "page": 3
+      }
+    ]
+  },
+  "noise_strings": [
+    "SYNTHETIC FIXTURE - not a Cambridge paper",
+    "9701 doubt-topic bank - written 01",
+    "[Turn over",
+    "<page number>",
+    "[Total: n]",
+    "answer = ........"
+  ]
+}

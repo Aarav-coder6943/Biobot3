@@ -1,0 +1,808 @@
+{
+  "paper_id": "9702_dt_written_04",
+  "synthetic": true,
+  "subject": "physics",
+  "syllabus": "9702",
+  "paper_type": "written",
+  "set": 4,
+  "sections": [
+    "1.1–1.3",
+    "3.1",
+    "3.3",
+    "4.1–4.2",
+    "5.1–5.2",
+    "6.1–6.2",
+    "7.1–7.3",
+    "8.1–8.4",
+    "10.1–10.3",
+    "11.1–11.2"
+  ],
+  "question_paper": {
+    "file": "9702_dt_written_04_qp.pdf",
+    "page_count": 5,
+    "total_marks": 42,
+    "questions": [
+      {
+        "number": 1,
+        "stem": "The resistivity ρ of a wire is found using ρ = πRd² / 4L. The measured values are R = (12.0 ± 0.3) Ω, d = (0.50 ± 0.01) mm and L = (1.000 ± 0.002) m.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "1(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the percentage uncertainty in ρ.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "The resistivity ρ of a wire is found using ρ = πRd² / 4L. The measured values are R = (12.0 ± 0.3) Ω, d = (0.50 ± 0.01) mm and L = (1.000 ± 0.002) m."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ %",
+            "start_page": 2,
+            "end_page": 2
+          },
+          {
+            "id": "1(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Calculate ρ and state its absolute uncertainty.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "The resistivity ρ of a wire is found using ρ = πRd² / 4L. The measured values are R = (12.0 ± 0.3) Ω, d = (0.50 ± 0.01) mm and L = (1.000 ± 0.002) m."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ Ω m",
+            "start_page": 2,
+            "end_page": 2
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 2,
+        "section": "1.1–1.3",
+        "topic": "Physical quantities, units, errors and uncertainties",
+        "gap": "percentage uncertainties: products, powers, every quantity"
+      },
+      {
+        "number": 2,
+        "stem": "Two masses of 0.45 kg and 0.35 kg are joined by a light string over a smooth pulley and released from rest.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "2(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the acceleration of the masses.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "Two masses of 0.45 kg and 0.35 kg are joined by a light string over a smooth pulley and released from rest."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ m s⁻²",
+            "start_page": 2,
+            "end_page": 2
+          },
+          {
+            "id": "2(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Calculate the time taken for the heavier mass to fall 0.60 m.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "Two masses of 0.45 kg and 0.35 kg are joined by a light string over a smooth pulley and released from rest."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ s",
+            "start_page": 2,
+            "end_page": 2
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 2,
+        "section": "3.1",
+        "topic": "Dynamics: Newton's laws, connected bodies, lifts",
+        "gap": "connected bodies released: s = ½at² with a ≠ g"
+      },
+      {
+        "number": 3,
+        "stem": "A particle A of mass 2.0 kg moving at 3.0 m s⁻¹ collides with a stationary particle B of mass 1.0 kg. After the collision A moves at 2.0 m s⁻¹ at 60° to its original direction.",
+        "total_marks": 5,
+        "items": [
+          {
+            "id": "3(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State the principle of conservation of momentum.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "A particle A of mass 2.0 kg moving at 3.0 m s⁻¹ collides with a stationary particle B of mass 1.0 kg. After the collision A moves at 2.0 m s⁻¹ at 60° to its original direction."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 2,
+            "end_page": 2
+          },
+          {
+            "id": "3(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Calculate the speed of B after the collision.",
+            "marks": 3,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A particle A of mass 2.0 kg moving at 3.0 m s⁻¹ collides with a stationary particle B of mass 1.0 kg. After the collision A moves at 2.0 m s⁻¹ at 60° to its original direction."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ m s⁻¹",
+            "start_page": 2,
+            "end_page": 3
+          }
+        ],
+        "figure": null,
+        "start_page": 2,
+        "end_page": 3,
+        "section": "3.3",
+        "topic": "Momentum",
+        "gap": "conservation of momentum in two dimensions"
+      },
+      {
+        "number": 4,
+        "stem": "A uniform rod is hung from a pivot above its centre and allowed to come to rest.",
+        "total_marks": 3,
+        "items": [
+          {
+            "id": "4(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State what is meant by the centre of gravity of a body.",
+            "marks": 1,
+            "command_word": "State",
+            "stem_chain": [
+              "A uniform rod is hung from a pivot above its centre and allowed to come to rest."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          },
+          {
+            "id": "4(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Explain why the centre of gravity of a freely hanging body is vertically below the pivot.",
+            "marks": 2,
+            "command_word": "Explain",
+            "stem_chain": [
+              "A uniform rod is hung from a pivot above its centre and allowed to come to rest."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 3,
+            "end_page": 3
+          }
+        ],
+        "figure": null,
+        "start_page": 3,
+        "end_page": 3,
+        "section": "4.1–4.2",
+        "topic": "Turning effects of forces; equilibrium",
+        "gap": "centre of gravity: definition and where it sits"
+      },
+      {
+        "number": 5,
+        "stem": "A spring of natural length 0.20 m and spring constant 50 N m⁻¹ is stretched to a length of 0.26 m and then used to launch a trolley of mass 0.10 kg from rest.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "5(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the energy stored in the spring.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A spring of natural length 0.20 m and spring constant 50 N m⁻¹ is stretched to a length of 0.26 m and then used to launch a trolley of mass 0.10 kg from rest."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ J",
+            "start_page": 3,
+            "end_page": 3
+          },
+          {
+            "id": "5(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Calculate the speed of the trolley when the spring returns to its natural length, assuming no friction.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A spring of natural length 0.20 m and spring constant 50 N m⁻¹ is stretched to a length of 0.26 m and then used to launch a trolley of mass 0.10 kg from rest."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ m s⁻¹",
+            "start_page": 3,
+            "end_page": 3
+          }
+        ],
+        "figure": null,
+        "start_page": 3,
+        "end_page": 3,
+        "section": "5.1–5.2",
+        "topic": "Work, energy, power",
+        "gap": "extension from the natural length; KE ∝ v²"
+      },
+      {
+        "number": 6,
+        "stem": "A spring obeys Hooke's law up to a force of 8.0 N, where its extension is 4.0 cm.",
+        "total_marks": 6,
+        "items": [
+          {
+            "id": "6(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the spring constant.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A spring obeys Hooke's law up to a force of 8.0 N, where its extension is 4.0 cm."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ N m⁻¹",
+            "start_page": 3,
+            "end_page": 4
+          },
+          {
+            "id": "6(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Calculate the energy stored in the spring at an extension of 4.0 cm.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A spring obeys Hooke's law up to a force of 8.0 N, where its extension is 4.0 cm."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ J",
+            "start_page": 4,
+            "end_page": 4
+          },
+          {
+            "id": "6(c)",
+            "label_path": [
+              "c"
+            ],
+            "text": "State the difference between the limit of proportionality and the elastic limit.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "A spring obeys Hooke's law up to a force of 8.0 N, where its extension is 4.0 cm."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          }
+        ],
+        "figure": null,
+        "start_page": 3,
+        "end_page": 4,
+        "section": "6.1–6.2",
+        "topic": "Deformation of solids",
+        "gap": "Hooke's law; elastic energy; limits"
+      },
+      {
+        "number": 7,
+        "stem": "Light of frequency 5.0 × 10¹⁴ Hz passes from air into glass.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "7(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State and explain which of frequency, speed and wavelength change.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "Light of frequency 5.0 × 10¹⁴ Hz passes from air into glass."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          },
+          {
+            "id": "7(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "State what is meant by polarisation and which type of wave can be polarised.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "Light of frequency 5.0 × 10¹⁴ Hz passes from air into glass."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 4
+          }
+        ],
+        "figure": null,
+        "start_page": 4,
+        "end_page": 4,
+        "section": "7.1–7.3",
+        "topic": "Waves",
+        "gap": "frequency from the source, speed from the medium; polarisation"
+      },
+      {
+        "number": 8,
+        "stem": "A diffraction grating has 400 lines per mm. Light of wavelength 6.0 × 10⁻⁷ m is incident normally on it.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "8(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the angle of the first-order maximum.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A diffraction grating has 400 lines per mm. Light of wavelength 6.0 × 10⁻⁷ m is incident normally on it."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ °",
+            "start_page": 4,
+            "end_page": 4
+          },
+          {
+            "id": "8(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "Determine the maximum order that can be observed.",
+            "marks": 2,
+            "command_word": "Determine",
+            "stem_chain": [
+              "A diffraction grating has 400 lines per mm. Light of wavelength 6.0 × 10⁻⁷ m is incident normally on it."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 4,
+            "end_page": 5
+          }
+        ],
+        "figure": null,
+        "start_page": 4,
+        "end_page": 5,
+        "section": "8.1–8.4",
+        "topic": "Superposition",
+        "gap": "diffraction grating: d sin θ = nλ; maximum order"
+      },
+      {
+        "number": 9,
+        "stem": "A cell of e.m.f. 12 V and negligible internal resistance is connected across a 6.0 Ω lamp and a 3.0 Ω lamp in parallel. A third lamp of 6.0 Ω is then added in parallel.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "9(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "Calculate the total resistance before and after the third lamp is added.",
+            "marks": 2,
+            "command_word": "Calculate",
+            "stem_chain": [
+              "A cell of e.m.f. 12 V and negligible internal resistance is connected across a 6.0 Ω lamp and a 3.0 Ω lamp in parallel. A third lamp of 6.0 Ω is then added in parallel."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": "answer = ........ Ω",
+            "start_page": 5,
+            "end_page": 5
+          },
+          {
+            "id": "9(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "State and explain the effect on the current in the original 6.0 Ω lamp.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "A cell of e.m.f. 12 V and negligible internal resistance is connected across a 6.0 Ω lamp and a 3.0 Ω lamp in parallel. A third lamp of 6.0 Ω is then added in parallel."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          }
+        ],
+        "figure": null,
+        "start_page": 5,
+        "end_page": 5,
+        "section": "10.1–10.3",
+        "topic": "D.C. circuits",
+        "gap": "adding a branch: what each branch does"
+      },
+      {
+        "number": 10,
+        "stem": "In the α-particle scattering experiment most α-particles pass through a thin gold foil undeviated and a very small fraction are deflected through more than 90°.",
+        "total_marks": 4,
+        "items": [
+          {
+            "id": "10(a)",
+            "label_path": [
+              "a"
+            ],
+            "text": "State the two conclusions about the atom that can be drawn from these observations.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "In the α-particle scattering experiment most α-particles pass through a thin gold foil undeviated and a very small fraction are deflected through more than 90°."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          },
+          {
+            "id": "10(b)",
+            "label_path": [
+              "b"
+            ],
+            "text": "State how the energy spectrum of β particles differs from that of α particles and what this shows.",
+            "marks": 2,
+            "command_word": "State",
+            "stem_chain": [
+              "In the α-particle scattering experiment most α-particles pass through a thin gold foil undeviated and a very small fraction are deflected through more than 90°."
+            ],
+            "answer_space": "dotted_lines",
+            "answer_line": null,
+            "start_page": 5,
+            "end_page": 5
+          }
+        ],
+        "figure": null,
+        "start_page": 5,
+        "end_page": 5,
+        "section": "11.1–11.2",
+        "topic": "Particle and nuclear physics",
+        "gap": "Rutherford scattering conclusions as both halves; α discrete, β continuous"
+      }
+    ]
+  },
+  "mark_scheme": {
+    "file": "9702_dt_written_04_ms.pdf",
+    "page_count": 3,
+    "format": "phys_marks_codes",
+    "columns": [
+      "Question",
+      "Answer",
+      "Marks"
+    ],
+    "total_marks": 42,
+    "rows": [
+      {
+        "id": "1(a)",
+        "marks": 2,
+        "answer_lines": [
+          "%R = 2.5%, %d = 2.0% so 4.0% for d², %L = 0.2%",
+          "total = 6.7% (allow 6.7% to 7%)"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "1(b)",
+        "marks": 2,
+        "answer_lines": [
+          "ρ = π × 12.0 × (0.50 × 10⁻³)² / (4 × 1.000) = 2.36 × 10⁻⁶ Ω m",
+          "absolute uncertainty = 6.7% of ρ = 2 × 10⁻⁷ Ω m"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "2(a)",
+        "marks": 2,
+        "answer_lines": [
+          "(m₁ − m₂)g = (m₁ + m₂)a",
+          "a = 0.10 × 9.81 / 0.80 = 1.2 m s⁻²"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "2(b)",
+        "marks": 2,
+        "answer_lines": [
+          "s = ½at² so t = √(2s / a)",
+          "t = √(1.2 / 1.23) = 0.99 s"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "3(a)",
+        "marks": 2,
+        "answer_lines": [
+          "total momentum of a system of bodies is constant",
+          "provided no external resultant force acts"
+        ],
+        "mark_codes": [
+          "B1",
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "3(b)",
+        "marks": 3,
+        "answer_lines": [
+          "horizontal: 6.0 = 2.0 × 2.0 cos 60° + 1.0 × vₓ so vₓ = 4.0 m s⁻¹",
+          "vertical: v_y = 2.0 × 2.0 sin 60° = 3.46 m s⁻¹",
+          "v = √(vₓ² + v_y²) = 5.29 m s⁻¹"
+        ],
+        "mark_codes": [
+          "C1",
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "4(a)",
+        "marks": 1,
+        "answer_lines": [
+          "the point at which the (entire) weight of the body may be considered to act"
+        ],
+        "mark_codes": [
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "4(b)",
+        "marks": 2,
+        "answer_lines": [
+          "for equilibrium the moment of the weight about the pivot must be zero",
+          "so the line of action of the weight passes through the pivot"
+        ],
+        "mark_codes": [
+          "B1",
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "5(a)",
+        "marks": 2,
+        "answer_lines": [
+          "x = 0.26 − 0.20 = 0.06 m",
+          "E = ½kx² = ½ × 50 × 0.06² = 0.090 J"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "5(b)",
+        "marks": 2,
+        "answer_lines": [
+          "½mv² = E",
+          "v = √(2 × 0.090 / 0.10) = 1.3 m s⁻¹"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "6(a)",
+        "marks": 2,
+        "answer_lines": [
+          "k = F / x = 8.0 / 0.040",
+          "k = 200 N m⁻¹"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "6(b)",
+        "marks": 2,
+        "answer_lines": [
+          "E = ½Fx = ½ × 8.0 × 0.040",
+          "E = 0.16 J"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "6(c)",
+        "marks": 2,
+        "answer_lines": [
+          "beyond the limit of proportionality force is no longer proportional to extension",
+          "beyond the elastic limit the material does not return to its original length when the force is removed"
+        ],
+        "mark_codes": [
+          "B1",
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "7(a)",
+        "marks": 2,
+        "answer_lines": [
+          "frequency is unchanged because it is set by the source",
+          "speed and wavelength decrease (speed depends on the medium; λ = v / f)"
+        ],
+        "mark_codes": [
+          "B1",
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "7(b)",
+        "marks": 2,
+        "answer_lines": [
+          "oscillations restricted to one direction / plane (perpendicular to the direction of travel)",
+          "only transverse waves"
+        ],
+        "mark_codes": [
+          "B1",
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "8(a)",
+        "marks": 2,
+        "answer_lines": [
+          "d = 1 / 400 000 = 2.5 × 10⁻⁶ m",
+          "sin θ = λ / d = 0.24 so θ = 13.9°"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "8(b)",
+        "marks": 2,
+        "answer_lines": [
+          "n = d sin 90° / λ = 4.2",
+          "so the highest order is 4"
+        ],
+        "mark_codes": [
+          "C1",
+          "A1"
+        ],
+        "guidance_lines": null,
+        "page": 2
+      },
+      {
+        "id": "9(a)",
+        "marks": 2,
+        "answer_lines": [
+          "before: 1/R = 1/6.0 + 1/3.0 so R = 2.0 Ω",
+          "after: 1/R = 1/6.0 + 1/3.0 + 1/6.0 so R = 1.5 Ω"
+        ],
+        "mark_codes": [
+          "B1",
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "9(b)",
+        "marks": 2,
+        "answer_lines": [
+          "unchanged (2.0 A)",
+          "the p.d. across each parallel branch is still 12 V"
+        ],
+        "mark_codes": [
+          "B1",
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "10(a)",
+        "marks": 2,
+        "answer_lines": [
+          "most of the atom is empty space",
+          "the nucleus is small, dense and positively charged"
+        ],
+        "mark_codes": [
+          "B1",
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 3
+      },
+      {
+        "id": "10(b)",
+        "marks": 2,
+        "answer_lines": [
+          "α particles have discrete energies; β particles have a continuous range of energies",
+          "another particle (neutrino) shares the energy"
+        ],
+        "mark_codes": [
+          "B1",
+          "B1"
+        ],
+        "guidance_lines": null,
+        "page": 3
+      }
+    ]
+  },
+  "noise_strings": [
+    "SYNTHETIC FIXTURE - not a Cambridge paper",
+    "9702 doubt-topic bank - written 04",
+    "[Turn over",
+    "<page number>",
+    "[Total: n]",
+    "answer = ........"
+  ]
+}
