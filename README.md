@@ -189,3 +189,7 @@ personal. See `.gitignore`.
 Further reading: [`docs/architecture.md`](docs/architecture.md) for how a question
 travels through the system, [`AGENTS.md`](AGENTS.md) for the invariants any change has
 to keep, and [`CHANGES.md`](CHANGES.md) for what moved and why.
+
+---
+
+**About the author:** I'm Aarav, a 15-year-old developer, and this project is one of my self-taught experiments. Found a bug or have an idea? Open an issue â€” I'd love to hear it.
