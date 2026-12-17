@@ -1,4 +1,4 @@
-# biobot
+# Biobot 3
 
 A local tutor for Cambridge AS Biology (9700), Chemistry (9701) and Physics (9702),
 grounded in past papers and their mark schemes.
