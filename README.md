@@ -7,6 +7,11 @@ Everything runs on your own machine: the LLM through [Ollama](https://ollama.com
 embeddings through sentence-transformers. No API key, and no paper text ever leaves the
 laptop.
 
+
+## Screenshots
+
+![biobot - past-paper tutor web app](docs/screenshots/biobot3.png)
+
 ## Why it is built this way
 
 A general chatbot answers AS questions in its own words. An examiner marks against a
